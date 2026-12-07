@@ -1,333 +1,288 @@
 {
   "schemaVersion": 1,
   "provider": "currents",
-  "generatedAt": "2026-12-06T21:28:03.123Z",
-  "sourceFetchedAt": "2026-12-06T21:28:03.123Z",
+  "generatedAt": "2026-12-07T02:49:45.776Z",
+  "sourceFetchedAt": "2026-12-07T02:49:45.776Z",
   "status": "success",
   "categories": {
     "Top": [
       {
-        "id": "currents-1caa1660-5f27-5de4-a608-895f27868590",
-        "title": "New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been",
-        "description": "In another life, 'Marvel's Avengers' would've gotten to add Scarlet Witch, War Machine, and more to its ranks. Could they have saved the game?",
-        "publisher": "Gizmodo",
-        "publisherDomain": "gizmodo.com",
-        "publishedAt": "2026-12-06T21:15:43.000Z",
-        "url": "https://gizmodo.com/new-marvels-avengers-art-shows-heroes-that-couldve-been-2000849494",
+        "id": "currents-a7101818-78d7-589a-aaff-fa85e58bb3da",
+        "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires By Reuters",
+        "description": "Bank of Singapore targets Taiwanese wealth boom with banker hires",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-07T02:36:39.000Z",
+        "url": "https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMB606B_L.jpg",
         "categories": [
           "Top",
           "U.S.",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-ffa48892-228c-5892-90b2-2321e9e05083",
-        "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-        "description": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
-        "publisher": "CNBC",
-        "publisherDomain": "cnbc.com",
-        "publishedAt": "2026-12-06T20:36:32.000Z",
-        "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108563717-17963156722026-12-03t162626z_1281525487_rc2g0pahu9f6_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796315728&w=1920&h=1080",
-        "categories": [
-          "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-b6bec7c7-251d-5adb-b64e-5f0816a6c77c",
-        "title": "Philadelphia Eagles vs. Arizona Cardinals, NFL Week 13, live updates",
-        "description": "Joe Milton and the Eagles are looking for a third straight victory when they face the Cardinals on Sunday. Follow along for live updates.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:37.000Z",
-        "url": "https://www.lehighvalleylive.com/philadelphia-eagles/2026/12/philadelphia-eagles-vs-arizona-cardinals-nfl-week-13-live-updates.html",
-        "imageUrl": "https://www.lehighvalleylive.com/resizer/v2/6SURJDLDS5G2PDCJBVKOCSGGRE.jpg?auth=6903ef458bc87b2e1d9c376f9bdce175e86e15b3f5d923b872fc3e59d4587926&width=1280&smart=true",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8c6353e1-1aad-52e8-83fa-20f38e0ed0b2",
-        "title": "A card number can pass the check and still not be a card",
-        "description": "you type a card number into a form and it goes red before you even hit submit. no server call,...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:18:19.000Z",
-        "url": "https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl9nyxgvx410s957840r3.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-7edd04d6-5f81-5237-b8e7-d9b3b0cea97c",
-        "title": "Part 3: \"Before You Turn On CCR: The Settings That Matter and the Ones That Bite\"",
-        "description": "Cross-cluster replication takes a handful of API calls. The risk sits in the prerequisites, and in the settings you change when you aren't sure.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:17:52.000Z",
-        "url": "https://dev.to/pranay_raavi/part-1-before-you-turn-on-ccr-the-settings-that-matter-and-the-ones-that-bite-4gp5",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7g09zk6n8k5o4cbcqfsu.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-949c95b5-9f3a-5fe6-8f24-1a4fd773dcdd",
-        "title": "Before You Run rsync --delete Over SSH, Preview Exactly What It Will Remove",
-        "description": "A deployment with rsync --delete can remove files from the destination that are not present in the...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:53.000Z",
-        "url": "https://dev.to/__3381495fd2b/before-you-run-rsync-delete-over-ssh-preview-exactly-what-it-will-remove-33eg",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qpesjczm5q2v73nxr24.png",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Technology",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-bb1fc460-f157-5cdc-bd5f-d90271eb2e16",
-        "title": "Let a Remote Test Server Reach Your Local Webhook with SSH Reverse Forwarding",
-        "description": "A webhook integration test may run on a VPS while the service it needs to call is running on your...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:30.000Z",
-        "url": "https://dev.to/__3381495fd2b/let-a-remote-test-server-reach-your-local-webhook-with-ssh-reverse-forwarding-3pg4",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkvfbynemsk2p7uy2pequ.png",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Technology",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-fc130bc7-a9fc-50b4-bf59-af718c7a3611",
-        "title": "SSH Local Port Forwarding: Bind to Loopback to Avoid Exposing the Port",
-        "description": "A local SSH forward can make a remote service available on your laptop—but the local listening...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:16.000Z",
-        "url": "https://dev.to/__3381495fd2b/ssh-local-port-forwarding-bind-to-loopback-to-avoid-exposing-the-port-519c",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2x5xk1mpldpp9suq5m75.png",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Technology",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-7c32db51-00b3-5269-a4cd-a6bf322bbbe8",
-        "title": "Go Signup Evidence for Transactional Email API and SMTP Relay Migration",
-        "description": "Use an auditable delivery ledger when replacing an SMTP relay with a transactional email API for...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:08.000Z",
-        "url": "https://dev.to/rhettfletcher9678/go-signup-evidence-for-transactional-email-api-and-smtp-relay-migration-1dk8",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6zo2dp2nmukpbhiw2ve.png",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Technology",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-12733e85-d17a-518e-ba68-a27455c58686",
-        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-        "description": "Britain's spy chief warned Saturday of \"potentially catastrophic risks\" surrounding artificial intelligence and said that the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
-        "publisher": "Techxplore",
-        "publisherDomain": "techxplore.com",
-        "publishedAt": "2026-12-06T21:20:04.000Z",
-        "url": "https://techxplore.com/news/2026-12-british-spy-chief-ai-catastrophic.html",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-413f58f6-16bb-5c31-9b2a-b46d709f3b92",
-        "title": "Billionaire and longtime Trump friend eyes Senate bid after Schumer retirement shocker",
-        "description": "A billionaire Republican businessman and longtime friend and political ally of President Donald Trump is eyeing a run for US Senate after Sen.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:50.000Z",
-        "url": "https://www.lehighvalleylive.com/news/2026/12/billionaire-and-longtime-trump-friend-eyes-senate-bid-after-schumer-retirement-shocker.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-13db033e-3f18-56d2-adbf-a3039d8a7e27",
-        "title": "How to watch Eagles vs. Cardinals NFL game today for FREE (12/6) - PennLive.com",
-        "description": "Fresh off their Thanksgiving success, the Eagles look to stay relevant in the Playoffs picture when they visit Arizona on Sunday.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:43.000Z",
-        "url": "https://www.lehighvalleylive.com/tv/2026/12/how-to-watch-eagles-vs-cardinals-nfl-game-today-for-free-126.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-f92fd4da-088d-542d-805e-2d744d6fe82d",
-        "title": "For some a One Nation triumph, for others a deep disappointment",
-        "description": "As the final votes are tallied for the Victorian election, the disastrous Labor defeat has delivered One Nation the balance of power in the upper house in a state that was not too long ago considered the preserve of the Australian left. This has led former Victorian Labor Strategist and now Director...",
-        "publisher": "Macrobusiness",
-        "publisherDomain": "macrobusiness.com.au",
-        "publishedAt": "2026-12-06T21:00:47.000Z",
-        "url": "https://www.macrobusiness.com.au/2026/12/for-some-a-one-nation-triumph-for-others-a-deep-disappointment",
-        "imageUrl": "https://api.macrobusiness.com.au/wp-content/uploads/2026/11/Hanson-One-Nation-Victoria-660x371.png",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-2cd31141-5514-50c3-a7d3-58618396ea09",
-        "title": "China's trend inflation turns negative, IMF research shows",
-        "description": "Economy struggles with too little consumer demand, too much production capacity",
-        "publisher": "Nikkei",
-        "publisherDomain": "asia.nikkei.com",
-        "publishedAt": "2026-12-06T20:42:05.000Z",
-        "url": "https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows",
-        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F2%2F0%2F13540222-2-eng-GB%2F80aaa4735480-2026-03-17T112812Z_454094897_RC236KA3S0NB_RTRMADP_3_CHINA-ECONOMY.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-fe644a2f-3b06-5802-9532-634c69bbcc0f",
-        "title": "Oranje could meet Slovenia or Northern Ireland in Euro 2028 qualifiers",
-        "description": "The Netherlands will face different opponents in their bid to qualify for Euro 2028 depending on the outcome of their Nations League quarter-final against Portugal in March 2027. A victory would put Xavi Hernández's team in Group C with Slovenia, Iceland and Bulgaria. If they lose, Oranje will enter...",
-        "publisher": "Nltimes",
-        "publisherDomain": "nltimes.nl",
-        "publishedAt": "2026-12-06T21:23:45.000Z",
-        "url": "https://nltimes.nl/2026/12/06/oranje-meet-slovenia-northern-ireland-euro-2028-qualifiers",
-        "imageUrl": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-08/XaviHeader1.jpg?h=05074998",
+        "id": "currents-69868754-6ac3-5788-9d98-d9cde4389d75",
+        "title": "IHC to resume hearing of challenge to revised LPG pricing policy",
+        "description": "ISLAMABAD - The Islamabad High Court (IHC) will resume hearing on Tuesday (tomorrow) of a petition challenging the federal government’s",
+        "publisher": "Com",
+        "publisherDomain": "nation.com.pk",
+        "publishedAt": "2026-12-07T02:44:00.000Z",
+        "url": "https://www.nation.com.pk/07-Dec-2026/ihc-resume-hearing-challenge-revised-lpg-pricing-policy",
+        "imageUrl": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-45687d59-a9f6-5a8d-8638-c4e08fd82de5",
-        "title": "Inquirer correspondent among 100 int’l ‘Icons of Change’ awardees",
-        "description": "MANILA, Philippines — Mindoro-based Philippine Daily Inquirer correspondent and peace advocate Madonna T. Virola has been named one of 100 international honorees of the Icons of Change",
-        "publisher": "Inquirer",
-        "publisherDomain": "newsinfo.inquirer.net",
-        "publishedAt": "2026-12-06T21:21:55.000Z",
-        "url": "https://newsinfo.inquirer.net/2353092/inquirer-correspondent-among-100-intl-icons-of-change-awardees",
-        "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Icons-of-Change-07december2026.jpg",
+        "id": "currents-b55817a3-3170-50c5-94ee-3f94236c33af",
+        "title": "Color Math in the Browser: CIEDE2000, CMYK Ink Limits, and Floyd-Steinberg Dithering in TypeScript",
+        "description": "Practical TypeScript implementations of pure-black CMYK separation, Sharma et al. CIEDE2000 Pantone matching, BT.709 luminance, and Float32Array Floyd-Steinberg error diffusion—backed by Vitest suites.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:42:47.000Z",
+        "url": "https://dev.to/lifevor/color-math-in-the-browser-ciede2000-cmyk-ink-limits-and-floyd-steinberg-dithering-in-typescript-2md0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9s0tatijpjrrto8qtu8s.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-e592d1fe-adba-5ad8-af95-856a2195b660",
+        "title": "Tiny invasive predator can cut prey population growth by 90%",
+        "description": "A new study reveals that an invasive crustacean is upending the food chain on Lake Michigan.",
+        "publisher": "Interestingengineering",
+        "publisherDomain": "interestingengineering.com",
+        "publishedAt": "2026-12-07T02:35:33.000Z",
+        "url": "https://interestingengineering.com/science/tiny-invasive-predator-can-cut-prey-population-growth",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Low-Res_Bythotrephes-longimanus-by-Andrea-Miehls-Color-V2.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-c8f5b528-876d-53ad-a142-a33976b45d02",
+        "title": "Shangla’s only technical college handed over to university amid protests",
+        "description": "Shangla - Despite strong opposition from local residents, educationists, students and parents, the building of Government Technical College Alpuri,",
+        "publisher": "Com",
+        "publisherDomain": "nation.com.pk",
+        "publishedAt": "2026-12-07T02:44:00.000Z",
+        "url": "https://www.nation.com.pk/07-Dec-2026/shangla-s-technical-college-handed-university-amid-protests",
+        "imageUrl": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
         "categories": [
           "Top",
           "World"
+        ]
+      },
+      {
+        "id": "currents-d6c58d45-d2b6-5b8b-ac7c-9d982a8b0408",
+        "title": "Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide",
+        "description": "A worked RFC 7208 SPF lookup trace, DMARC alignment failure matrix, and first-touch hard-bounce calculation for multi-step B2B email sequences.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:42:14.000Z",
+        "url": "https://dev.to/hugo_he_0c888c1cee716bc47/why-b2b-outreach-domains-break-at-10-spf-lookups-and-5-hard-bounces-an-engineering-field-guide-b8c",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fltu47xmrhupg761pe64g.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-889d8ae0-c921-5efd-9602-cc9fd76fb4e7",
+        "title": "Own or Rent the GPUs: What Seven Reference Architectures Say",
+        "description": "Seven published reference architectures, priced the same way: owning the reasoning node costs about half to nearly all of the cloud commitment.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:41:43.000Z",
+        "url": "https://dev.to/umar_bilal_fd6e1f54398cec/own-or-rent-the-gpus-what-seven-reference-architectures-say-3oe3",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodeatoms.ai%2Fblog%2Fown-or-rent-the-gpus%2Fracks.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-2b6762cb-d9ac-58b7-9c34-455c21086b43",
+        "title": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly.",
+        "description": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly. TL;DR: I built...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:41:30.000Z",
+        "url": "https://dev.to/fujikophd/i-backtested-my-own-trading-rules-on-11-years-of-data-they-lost-cleanly-4lpj",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj9xb7rybyk7eo767eb42.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-29f7c150-13ad-527f-b775-5b6c308c6c04",
+        "title": "How to Compare Two Floor Plan DXFs with Python",
+        "description": "Both DXF diffs showed 86 lines added or removed. In one, the walls were exactly where I'd left them....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:40:10.000Z",
+        "url": "https://dev.to/yu_xiao_5a7924622fb3799ce/how-to-compare-two-floor-plan-dxfs-with-python-4g4n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc1abgebepbsfykek8guq.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-486ccaab-81fd-5846-97ed-c45a524b2810",
+        "title": "RSA-1024 risks: where enterprises should find and replace legacy keys",
+        "description": "TMGS reviews GPU-assisted factoring records, the risks to legacy RSA-1024 keys, and practical steps for enterprise migration.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:40:01.000Z",
+        "url": "https://dev.to/tmgsvn/rsa-1024-risks-where-enterprises-should-find-and-replace-legacy-keys-2dbk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftmgs.vn%2Fbe-api%2Ffile%2F110f5b14db1384aa9a2c5d7f7a150dcf.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-651ab19e-9ffa-5249-9bda-0a88f4231ab9",
+        "title": "Three AIs, One Relay, 3.5 Days: How I Shipped My First iPhone Game Alone",
+        "description": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:39:01.000Z",
+        "url": "https://dev.to/mork_studio/three-ais-one-relay-35-days-how-i-shipped-my-first-iphone-game-alone-2hb4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02g4p0mpva18w7u1myex.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-205c3a63-21a2-5cee-a871-c7cf3d090168",
+        "title": "2026 Tenant Offboarding: Revoke API Keys Before Data Erasure (Accurate Metered Invoices)",
+        "description": "Revoke the tenant's API key before deleting user data. For a B2B SaaS product that meters usage per...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:24.000Z",
+        "url": "https://dev.to/felixhoffmann556/2026-tenant-offboarding-revoke-api-keys-before-data-erasure-accurate-metered-invoices-49le",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmas8dkbacbiu1977c03.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-83ac030e-0aba-5032-9d9a-717d4fa2cea7",
+        "title": "Fix HTTP 429 Errors From Tunnel Rate and Transfer Limits",
+        "description": "Local tunnels let live webhooks, mobile devices and third-party services reach an app running on...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:11.000Z",
+        "url": "https://dev.to/instawormhole/fix-http-429-errors-from-tunnel-rate-and-transfer-limits-gj0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6yy787pzhcwtmr3s80ea.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-73bf2780-64de-5b00-9882-ebe65b2083fd",
+        "title": "How I Built a $0/Month Static US Siding Cost Calculator with Astro 5, Tailwind v4 & Decoupled JSON",
+        "description": "When building niche residential cost calculators, most websites either ship bloated WordPress...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/sidingplanner/how-i-built-a-0month-static-us-siding-cost-calculator-with-astro-5-tailwind-v4-decoupled-json-4lbh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frx7awsjz4e2dh93te5ct.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-bd62b210-bd70-520e-9703-eac5773efc8d",
+        "title": "How to Stop OpenClaw & LangChain Agents From Burning $2,300 Overnight (1-Line HTTP 429 Circuit Breaker)",
+        "description": "If you've spent five minutes on r/AI_Agents or r/LangChain lately, you've seen the same horror story...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/mingyang_chen_0896a931a2c/how-to-stop-openclaw-langchain-agents-from-burning-2300-overnight-1-line-http-429-circuit-6b0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fboae4r703wkt73y30ldq.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-c4f13c4c-4587-573e-b53d-031832b277e7",
+        "title": "How I get bureaucrats to consider my ideas (aka why context matters)",
+        "description": "The image above is by the renowned lawyer, urbanist, and author Chuck Wolfe. It so concisely highlights a common pitfall I’ve observed of community groups when they cherry pick and transplant…",
+        "publisher": "Citizen First",
+        "publisherDomain": "citizen-first.org",
+        "publishedAt": "2026-12-07T02:34:59.000Z",
+        "url": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters",
+        "imageUrl": "https://citizen-first.org/wp-content/uploads/2026/11/image.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       }
     ],
     "U.S.": [
       {
-        "id": "currents-0ce74d62-11b5-5b7d-853b-5e728be3b76b",
-        "title": "Opinion | A Race to the Bottom at the U.N.",
-        "description": "The contest for the next Secretary-General is everything you’d expect, and less.",
-        "publisher": "The Wall Street Journal",
-        "publisherDomain": "wsj.com",
-        "publishedAt": "2026-12-06T21:22:00.000Z",
-        "url": "https://www.wsj.com/opinion/a-race-to-the-bottom-at-the-u-n-a8e47163",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-1caa1660-5f27-5de4-a608-895f27868590",
-        "title": "New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been",
-        "description": "In another life, 'Marvel's Avengers' would've gotten to add Scarlet Witch, War Machine, and more to its ranks. Could they have saved the game?",
-        "publisher": "Gizmodo",
-        "publisherDomain": "gizmodo.com",
-        "publishedAt": "2026-12-06T21:15:43.000Z",
-        "url": "https://gizmodo.com/new-marvels-avengers-art-shows-heroes-that-couldve-been-2000849494",
+        "id": "currents-a7101818-78d7-589a-aaff-fa85e58bb3da",
+        "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires By Reuters",
+        "description": "Bank of Singapore targets Taiwanese wealth boom with banker hires",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-07T02:36:39.000Z",
+        "url": "https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMB606B_L.jpg",
         "categories": [
           "Top",
           "U.S.",
-          "Science"
+          "Business"
         ]
       },
       {
-        "id": "currents-8d94870f-11fe-5871-a88d-c2301334450f",
-        "title": "College football bowl schedule: Complete postseason lineup through CFP title game",
-        "description": "Where are the college football teams headed this postseason? We break down the entire bowl schedule and analyze each matchup.",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-06T21:26:57.000Z",
-        "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/06/college-football-bowls-schedule-2026-cfp-playoff-bracket/93092313007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/10/03/USAT/92082755007-20261003-t-202618-z-1771176198-mt-1-usatoday-29988033-rtrmadp-3-ncaafootballnotredameatnorthcarolina.JPG?auto=webp&crop=6680,3757,x226,y768&format=pjpg&width=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-b6bec7c7-251d-5adb-b64e-5f0816a6c77c",
-        "title": "Philadelphia Eagles vs. Arizona Cardinals, NFL Week 13, live updates",
-        "description": "Joe Milton and the Eagles are looking for a third straight victory when they face the Cardinals on Sunday. Follow along for live updates.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:37.000Z",
-        "url": "https://www.lehighvalleylive.com/philadelphia-eagles/2026/12/philadelphia-eagles-vs-arizona-cardinals-nfl-week-13-live-updates.html",
-        "imageUrl": "https://www.lehighvalleylive.com/resizer/v2/6SURJDLDS5G2PDCJBVKOCSGGRE.jpg?auth=6903ef458bc87b2e1d9c376f9bdce175e86e15b3f5d923b872fc3e59d4587926&width=1280&smart=true",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-2f2372f8-c4d1-5924-91f0-42847dd77ad9",
-        "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
-        "description": "Wake Forest and Indiana are two teams that were winners and losers in the final College Football Playoff rankings that set the postseason bracket.",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-06T21:26:56.000Z",
-        "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/06/cfp-playoff-bracket-winners-losers/93115392007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/05/USAT/93105325007-20261205-t-182234-z-1886529698-mt-1-usatoday-30517185-rtrmadp-3-ncaafootballaccchampionshipwakeforestatmiami.JPG?auto=webp&crop=2783,1566,x0,y93&format=pjpg&width=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8c6353e1-1aad-52e8-83fa-20f38e0ed0b2",
-        "title": "A card number can pass the check and still not be a card",
-        "description": "you type a card number into a form and it goes red before you even hit submit. no server call,...",
+        "id": "currents-b55817a3-3170-50c5-94ee-3f94236c33af",
+        "title": "Color Math in the Browser: CIEDE2000, CMYK Ink Limits, and Floyd-Steinberg Dithering in TypeScript",
+        "description": "Practical TypeScript implementations of pure-black CMYK separation, Sharma et al. CIEDE2000 Pantone matching, BT.709 luminance, and Float32Array Floyd-Steinberg error diffusion—backed by Vitest suites.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:18:19.000Z",
-        "url": "https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl9nyxgvx410s957840r3.png",
+        "publishedAt": "2026-12-07T02:42:47.000Z",
+        "url": "https://dev.to/lifevor/color-math-in-the-browser-ciede2000-cmyk-ink-limits-and-floyd-steinberg-dithering-in-typescript-2md0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9s0tatijpjrrto8qtu8s.png",
         "categories": [
           "Top",
           "Technology",
@@ -336,30 +291,14 @@
         ]
       },
       {
-        "id": "currents-7edd04d6-5f81-5237-b8e7-d9b3b0cea97c",
-        "title": "Part 3: \"Before You Turn On CCR: The Settings That Matter and the Ones That Bite\"",
-        "description": "Cross-cluster replication takes a handful of API calls. The risk sits in the prerequisites, and in the settings you change when you aren't sure.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:17:52.000Z",
-        "url": "https://dev.to/pranay_raavi/part-1-before-you-turn-on-ccr-the-settings-that-matter-and-the-ones-that-bite-4gp5",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7g09zk6n8k5o4cbcqfsu.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-949c95b5-9f3a-5fe6-8f24-1a4fd773dcdd",
-        "title": "Before You Run rsync --delete Over SSH, Preview Exactly What It Will Remove",
-        "description": "A deployment with rsync --delete can remove files from the destination that are not present in the...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:53.000Z",
-        "url": "https://dev.to/__3381495fd2b/before-you-run-rsync-delete-over-ssh-preview-exactly-what-it-will-remove-33eg",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qpesjczm5q2v73nxr24.png",
+        "id": "currents-e592d1fe-adba-5ad8-af95-856a2195b660",
+        "title": "Tiny invasive predator can cut prey population growth by 90%",
+        "description": "A new study reveals that an invasive crustacean is upending the food chain on Lake Michigan.",
+        "publisher": "Interestingengineering",
+        "publisherDomain": "interestingengineering.com",
+        "publishedAt": "2026-12-07T02:35:33.000Z",
+        "url": "https://interestingengineering.com/science/tiny-invasive-predator-can-cut-prey-population-growth",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Low-Res_Bythotrephes-longimanus-by-Andrea-Miehls-Color-V2.jpg",
         "categories": [
           "Top",
           "U.S.",
@@ -368,14 +307,14 @@
         ]
       },
       {
-        "id": "currents-bb1fc460-f157-5cdc-bd5f-d90271eb2e16",
-        "title": "Let a Remote Test Server Reach Your Local Webhook with SSH Reverse Forwarding",
-        "description": "A webhook integration test may run on a VPS while the service it needs to call is running on your...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:30.000Z",
-        "url": "https://dev.to/__3381495fd2b/let-a-remote-test-server-reach-your-local-webhook-with-ssh-reverse-forwarding-3pg4",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkvfbynemsk2p7uy2pequ.png",
+        "id": "currents-c4f13c4c-4587-573e-b53d-031832b277e7",
+        "title": "How I get bureaucrats to consider my ideas (aka why context matters)",
+        "description": "The image above is by the renowned lawyer, urbanist, and author Chuck Wolfe. It so concisely highlights a common pitfall I’ve observed of community groups when they cherry pick and transplant…",
+        "publisher": "Citizen First",
+        "publisherDomain": "citizen-first.org",
+        "publishedAt": "2026-12-07T02:34:59.000Z",
+        "url": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters",
+        "imageUrl": "https://citizen-first.org/wp-content/uploads/2026/11/image.png",
         "categories": [
           "Top",
           "U.S.",
@@ -384,14 +323,14 @@
         ]
       },
       {
-        "id": "currents-fc130bc7-a9fc-50b4-bf59-af718c7a3611",
-        "title": "SSH Local Port Forwarding: Bind to Loopback to Avoid Exposing the Port",
-        "description": "A local SSH forward can make a remote service available on your laptop—but the local listening...",
+        "id": "currents-d6c58d45-d2b6-5b8b-ac7c-9d982a8b0408",
+        "title": "Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide",
+        "description": "A worked RFC 7208 SPF lookup trace, DMARC alignment failure matrix, and first-touch hard-bounce calculation for multi-step B2B email sequences.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:16.000Z",
-        "url": "https://dev.to/__3381495fd2b/ssh-local-port-forwarding-bind-to-loopback-to-avoid-exposing-the-port-519c",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2x5xk1mpldpp9suq5m75.png",
+        "publishedAt": "2026-12-07T02:42:14.000Z",
+        "url": "https://dev.to/hugo_he_0c888c1cee716bc47/why-b2b-outreach-domains-break-at-10-spf-lookups-and-5-hard-bounces-an-engineering-field-guide-b8c",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fltu47xmrhupg761pe64g.png",
         "categories": [
           "Top",
           "U.S.",
@@ -400,14 +339,14 @@
         ]
       },
       {
-        "id": "currents-7c32db51-00b3-5269-a4cd-a6bf322bbbe8",
-        "title": "Go Signup Evidence for Transactional Email API and SMTP Relay Migration",
-        "description": "Use an auditable delivery ledger when replacing an SMTP relay with a transactional email API for...",
+        "id": "currents-889d8ae0-c921-5efd-9602-cc9fd76fb4e7",
+        "title": "Own or Rent the GPUs: What Seven Reference Architectures Say",
+        "description": "Seven published reference architectures, priced the same way: owning the reasoning node costs about half to nearly all of the cloud commitment.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:08.000Z",
-        "url": "https://dev.to/rhettfletcher9678/go-signup-evidence-for-transactional-email-api-and-smtp-relay-migration-1dk8",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6zo2dp2nmukpbhiw2ve.png",
+        "publishedAt": "2026-12-07T02:41:43.000Z",
+        "url": "https://dev.to/umar_bilal_fd6e1f54398cec/own-or-rent-the-gpus-what-seven-reference-architectures-say-3oe3",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodeatoms.ai%2Fblog%2Fown-or-rent-the-gpus%2Fracks.jpg",
         "categories": [
           "Top",
           "U.S.",
@@ -416,258 +355,298 @@
         ]
       },
       {
-        "id": "currents-12733e85-d17a-518e-ba68-a27455c58686",
-        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-        "description": "Britain's spy chief warned Saturday of \"potentially catastrophic risks\" surrounding artificial intelligence and said that the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
-        "publisher": "Techxplore",
-        "publisherDomain": "techxplore.com",
-        "publishedAt": "2026-12-06T21:20:04.000Z",
-        "url": "https://techxplore.com/news/2026-12-british-spy-chief-ai-catastrophic.html",
+        "id": "currents-2b6762cb-d9ac-58b7-9c34-455c21086b43",
+        "title": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly.",
+        "description": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly. TL;DR: I built...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:41:30.000Z",
+        "url": "https://dev.to/fujikophd/i-backtested-my-own-trading-rules-on-11-years-of-data-they-lost-cleanly-4lpj",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj9xb7rybyk7eo767eb42.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       },
       {
-        "id": "currents-aa5c59b2-5bde-5cce-bf43-d4bab28aac59",
-        "title": "Former Alabama QB takes shot at Kalen DeBoer and 'sinking ship' Michigan: 'Let him go'",
-        "description": "AJ McCarron is tired of all the talk about Alabama coach Kalen DeBoer going to Michigan. The former national-championship quarterback, ...",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:54.000Z",
-        "url": "https://www.lehighvalleylive.com/sports/2026/12/former-alabama-qb-takes-shot-at-kalen-deboer-and-sinking-ship-michigan-let-him-go.html",
+        "id": "currents-29f7c150-13ad-527f-b775-5b6c308c6c04",
+        "title": "How to Compare Two Floor Plan DXFs with Python",
+        "description": "Both DXF diffs showed 86 lines added or removed. In one, the walls were exactly where I'd left them....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:40:10.000Z",
+        "url": "https://dev.to/yu_xiao_5a7924622fb3799ce/how-to-compare-two-floor-plan-dxfs-with-python-4g4n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc1abgebepbsfykek8guq.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-413f58f6-16bb-5c31-9b2a-b46d709f3b92",
-        "title": "Billionaire and longtime Trump friend eyes Senate bid after Schumer retirement shocker",
-        "description": "A billionaire Republican businessman and longtime friend and political ally of President Donald Trump is eyeing a run for US Senate after Sen.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:50.000Z",
-        "url": "https://www.lehighvalleylive.com/news/2026/12/billionaire-and-longtime-trump-friend-eyes-senate-bid-after-schumer-retirement-shocker.html",
+        "id": "currents-486ccaab-81fd-5846-97ed-c45a524b2810",
+        "title": "RSA-1024 risks: where enterprises should find and replace legacy keys",
+        "description": "TMGS reviews GPU-assisted factoring records, the risks to legacy RSA-1024 keys, and practical steps for enterprise migration.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:40:01.000Z",
+        "url": "https://dev.to/tmgsvn/rsa-1024-risks-where-enterprises-should-find-and-replace-legacy-keys-2dbk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftmgs.vn%2Fbe-api%2Ffile%2F110f5b14db1384aa9a2c5d7f7a150dcf.jpg",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-13db033e-3f18-56d2-adbf-a3039d8a7e27",
-        "title": "How to watch Eagles vs. Cardinals NFL game today for FREE (12/6) - PennLive.com",
-        "description": "Fresh off their Thanksgiving success, the Eagles look to stay relevant in the Playoffs picture when they visit Arizona on Sunday.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:43.000Z",
-        "url": "https://www.lehighvalleylive.com/tv/2026/12/how-to-watch-eagles-vs-cardinals-nfl-game-today-for-free-126.html",
+        "id": "currents-651ab19e-9ffa-5249-9bda-0a88f4231ab9",
+        "title": "Three AIs, One Relay, 3.5 Days: How I Shipped My First iPhone Game Alone",
+        "description": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:39:01.000Z",
+        "url": "https://dev.to/mork_studio/three-ais-one-relay-35-days-how-i-shipped-my-first-iphone-game-alone-2hb4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02g4p0mpva18w7u1myex.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-11980623-5eb0-5664-8b44-fa50ad4a4ddb",
-        "title": "Ynon Kreiz Says Skydance Merger Is About More Than Cost-Cutting as He Addresses ‘Terminator’ Reputation and Talks ‘Barbie’ Future",
-        "description": "Ynon Kreiz discusses the Skydance merger, his Terminator reputation and \"Barbie\" in his first solo interview since joining the company.",
-        "publisher": "Thewrap",
-        "publisherDomain": "thewrap.com",
-        "publishedAt": "2026-12-06T21:18:29.000Z",
-        "url": "https://www.thewrap.com/industry-news/business/ynon-kreiz-skydance-merger-first-solo-interivew",
-        "imageUrl": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design.png",
+        "id": "currents-205c3a63-21a2-5cee-a871-c7cf3d090168",
+        "title": "2026 Tenant Offboarding: Revoke API Keys Before Data Erasure (Accurate Metered Invoices)",
+        "description": "Revoke the tenant's API key before deleting user data. For a B2B SaaS product that meters usage per...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:24.000Z",
+        "url": "https://dev.to/felixhoffmann556/2026-tenant-offboarding-revoke-api-keys-before-data-erasure-accurate-metered-invoices-49le",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmas8dkbacbiu1977c03.png",
         "categories": [
-          "Entertainment",
           "Top",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-83ac030e-0aba-5032-9d9a-717d4fa2cea7",
+        "title": "Fix HTTP 429 Errors From Tunnel Rate and Transfer Limits",
+        "description": "Local tunnels let live webhooks, mobile devices and third-party services reach an app running on...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:11.000Z",
+        "url": "https://dev.to/instawormhole/fix-http-429-errors-from-tunnel-rate-and-transfer-limits-gj0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6yy787pzhcwtmr3s80ea.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-73bf2780-64de-5b00-9882-ebe65b2083fd",
+        "title": "How I Built a $0/Month Static US Siding Cost Calculator with Astro 5, Tailwind v4 & Decoupled JSON",
+        "description": "When building niche residential cost calculators, most websites either ship bloated WordPress...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/sidingplanner/how-i-built-a-0month-static-us-siding-cost-calculator-with-astro-5-tailwind-v4-decoupled-json-4lbh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frx7awsjz4e2dh93te5ct.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-bd62b210-bd70-520e-9703-eac5773efc8d",
+        "title": "How to Stop OpenClaw & LangChain Agents From Burning $2,300 Overnight (1-Line HTTP 429 Circuit Breaker)",
+        "description": "If you've spent five minutes on r/AI_Agents or r/LangChain lately, you've seen the same horror story...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/mingyang_chen_0896a931a2c/how-to-stop-openclaw-langchain-agents-from-burning-2300-overnight-1-line-http-429-circuit-6b0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fboae4r703wkt73y30ldq.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-f6726e06-4f20-5f4c-ab8e-5272bc68f709",
+        "title": "23 Times Celebrities Revealed Surprisingly Intimate Facts About Themselves On “Good Hang With Amy Poehler”",
+        "description": "\"It makes me want to cry thinking about it.\"",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-07T02:31:03.000Z",
+        "url": "https://www.buzzfeed.com/kayseydavis/celebrities-confessions-good-hang-podcast-amy-poehler",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/02/15/thumb/9hhjfBOKB.jpg?crop=2999:1570;0,2%26downsize=1250:*",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-558751b5-fd13-55c0-9ca9-2612f9400def",
+        "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+        "description": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+        "publisher": "Marketwatch",
+        "publisherDomain": "marketwatch.com",
+        "publishedAt": "2026-12-07T02:37:00.000Z",
+        "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
         ]
       }
     ],
     "World": [
       {
-        "id": "currents-0ce74d62-11b5-5b7d-853b-5e728be3b76b",
-        "title": "Opinion | A Race to the Bottom at the U.N.",
-        "description": "The contest for the next Secretary-General is everything you’d expect, and less.",
-        "publisher": "The Wall Street Journal",
-        "publisherDomain": "wsj.com",
-        "publishedAt": "2026-12-06T21:22:00.000Z",
-        "url": "https://www.wsj.com/opinion/a-race-to-the-bottom-at-the-u-n-a8e47163",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8d94870f-11fe-5871-a88d-c2301334450f",
-        "title": "College football bowl schedule: Complete postseason lineup through CFP title game",
-        "description": "Where are the college football teams headed this postseason? We break down the entire bowl schedule and analyze each matchup.",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-06T21:26:57.000Z",
-        "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/06/college-football-bowls-schedule-2026-cfp-playoff-bracket/93092313007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/10/03/USAT/92082755007-20261003-t-202618-z-1771176198-mt-1-usatoday-29988033-rtrmadp-3-ncaafootballnotredameatnorthcarolina.JPG?auto=webp&crop=6680,3757,x226,y768&format=pjpg&width=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-fe644a2f-3b06-5802-9532-634c69bbcc0f",
-        "title": "Oranje could meet Slovenia or Northern Ireland in Euro 2028 qualifiers",
-        "description": "The Netherlands will face different opponents in their bid to qualify for Euro 2028 depending on the outcome of their Nations League quarter-final against Portugal in March 2027. A victory would put Xavi Hernández's team in Group C with Slovenia, Iceland and Bulgaria. If they lose, Oranje will enter...",
-        "publisher": "Nltimes",
-        "publisherDomain": "nltimes.nl",
-        "publishedAt": "2026-12-06T21:23:45.000Z",
-        "url": "https://nltimes.nl/2026/12/06/oranje-meet-slovenia-northern-ireland-euro-2028-qualifiers",
-        "imageUrl": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-08/XaviHeader1.jpg?h=05074998",
+        "id": "currents-69868754-6ac3-5788-9d98-d9cde4389d75",
+        "title": "IHC to resume hearing of challenge to revised LPG pricing policy",
+        "description": "ISLAMABAD - The Islamabad High Court (IHC) will resume hearing on Tuesday (tomorrow) of a petition challenging the federal government’s",
+        "publisher": "Com",
+        "publisherDomain": "nation.com.pk",
+        "publishedAt": "2026-12-07T02:44:00.000Z",
+        "url": "https://www.nation.com.pk/07-Dec-2026/ihc-resume-hearing-challenge-revised-lpg-pricing-policy",
+        "imageUrl": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-45687d59-a9f6-5a8d-8638-c4e08fd82de5",
-        "title": "Inquirer correspondent among 100 int’l ‘Icons of Change’ awardees",
-        "description": "MANILA, Philippines — Mindoro-based Philippine Daily Inquirer correspondent and peace advocate Madonna T. Virola has been named one of 100 international honorees of the Icons of Change",
+        "id": "currents-a49d8935-20b9-583c-8dc2-e3bc33a17c4d",
+        "title": "'Great to see': AFL Indigenous leader on boom draft",
+        "description": "A leader of the AFL's Indigenous cohort says a boom draft for First Nations player is welcome to arrest a decline in numbers.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-07T02:46:55.000Z",
+        "url": "https://thewest.com.au/sport/afl/great-to-see-afl-indigenous-leader-on-boom-draft-c-23262581",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23262581/9fadbbcf69d64f812e9446012eb22256ea0ff6f9-16x9-x0y0w1280h720.jpg?imwidth=1200",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-8ab6e1c3-8b93-5ea1-beb4-0bbf7284f866",
+        "title": "US stock trading comes to Hong Kong daytime hours, raising stakes for HKEX",
+        "description": "NYSE and Nasdaq begin 23-hour trading, which may draw more local capital into US market, industry body chair says.",
+        "publisher": "Scmp",
+        "publisherDomain": "scmp.com",
+        "publishedAt": "2026-12-07T02:44:23.000Z",
+        "url": "https://www.scmp.com/business/markets/article/3377023/nyse-and-nasdaq-kick-asian-time-zone-trading-adding-pressure-hong-kong",
+        "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/d10063cd-aa92-4ea4-a658-cca291db1e80_396e50ae.jpg?itok=vigUj0PK&v=1796611457",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-bcb97a01-9b57-5c8b-88e5-a475e5b65006",
+        "title": "Northern Mindanao police file drug charges against fellow cop",
+        "description": "Police in Northern Mindanao filed drug charges against a patrolman who was arrested in a buy-bust operation in Barangay Lapasan here on Dec. 3, 2026. INQUIRER CAGAYAN DE ORO CITY — Police in",
         "publisher": "Inquirer",
         "publisherDomain": "newsinfo.inquirer.net",
-        "publishedAt": "2026-12-06T21:21:55.000Z",
-        "url": "https://newsinfo.inquirer.net/2353092/inquirer-correspondent-among-100-intl-icons-of-change-awardees",
-        "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Icons-of-Change-07december2026.jpg",
+        "publishedAt": "2026-12-07T02:43:43.000Z",
+        "url": "https://newsinfo.inquirer.net/2353239/northern-mindanao-police-file-drug-charges-against-fellow-cop",
+        "imageUrl": "https://newsinfo.inquirer.net/files/2022/09/NORTHERN-MINDANAO-MAP-09082022.jpeg",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-2f2372f8-c4d1-5924-91f0-42847dd77ad9",
-        "title": "CFP bracket winners and losers: Wake Forest gets bye, Indiana told to hit the road",
-        "description": "Wake Forest and Indiana are two teams that were winners and losers in the final College Football Playoff rankings that set the postseason bracket.",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-06T21:26:56.000Z",
-        "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/06/cfp-playoff-bracket-winners-losers/93115392007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/05/USAT/93105325007-20261205-t-182234-z-1886529698-mt-1-usatoday-30517185-rtrmadp-3-ncaafootballaccchampionshipwakeforestatmiami.JPG?auto=webp&crop=2783,1566,x0,y93&format=pjpg&width=1200",
+        "id": "currents-c8f5b528-876d-53ad-a142-a33976b45d02",
+        "title": "Shangla’s only technical college handed over to university amid protests",
+        "description": "Shangla - Despite strong opposition from local residents, educationists, students and parents, the building of Government Technical College Alpuri,",
+        "publisher": "Com",
+        "publisherDomain": "nation.com.pk",
+        "publishedAt": "2026-12-07T02:44:00.000Z",
+        "url": "https://www.nation.com.pk/07-Dec-2026/shangla-s-technical-college-handed-university-amid-protests",
+        "imageUrl": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-e454a544-36ce-5955-88ab-82ac914f8be7",
-        "title": "18 ginger species in Calanasan boost Apayao’s plant diversity",
-        "description": "INQUIRER.net stock images TUGUEGARAO CITY, CAGAYAN, Philippines — Researchers have documented 18 species of the ginger family (Zingiberaceae) in the forest-rich town of Calanasan, part of the",
+        "id": "currents-9ae0dbb2-9590-508a-b3cf-86fbc1462975",
+        "title": "'Keep it': Fremantle players reject Wharfie Time curse",
+        "description": "Fremantle's players want Wharfie Time to continue, despite the crowd engagement activity backfiring in their grand final loss to the Brisbane Lions.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-07T02:44:53.000Z",
+        "url": "https://thewest.com.au/sport/afl/keep-it-fremantle-players-reject-wharfie-time-curse-c-23262566",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23262566/cd3d9cff0fba11737557a43a54c164395e245cf9-16x9-x0y0w1280h720.jpg?imwidth=1200",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-9ce57b12-4b6c-5819-9125-ef6f141d96aa",
+        "title": "Shangla committee nominations raise questions over political balance",
+        "description": "Shangla - The formation of the District Coordination Committee in Shangla has sparked reservations over the selection criteria, political influence",
+        "publisher": "Com",
+        "publisherDomain": "nation.com.pk",
+        "publishedAt": "2026-12-07T02:44:00.000Z",
+        "url": "https://www.nation.com.pk/07-Dec-2026/shangla-committee-nominations-raise-questions-political-balance",
+        "imageUrl": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-c0f37105-2edf-57c9-bd94-28db075b2bc4",
+        "title": "PCG evacuates 1,332 families hit by floods in Ozamiz",
+        "description": "The Philippine Coast Guard evacuates 1,332 families from 1,128 households after floods inundated Barangay Maningcol in Ozamiz City on Sunday, Dec. 6. Photo courtesy of the Philippine Coast Guard.",
         "publisher": "Inquirer",
         "publisherDomain": "newsinfo.inquirer.net",
-        "publishedAt": "2026-12-06T21:21:54.000Z",
-        "url": "https://newsinfo.inquirer.net/2353091/18-ginger-species-in-calanasan-boost-apayaos-plant-diversity",
-        "imageUrl": "https://newsinfo.inquirer.net/files/2024/11/Ginger-stock-04November2024.png",
+        "publishedAt": "2026-12-07T02:43:42.000Z",
+        "url": "https://newsinfo.inquirer.net/2353227/pcg-evacuates-1332-families-hit-by-floods-in-ozamiz",
+        "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/PCG-evacuates-1332-families-hit-by-floods-in-Ozamiz-.png",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-4ba51e1b-7acd-5981-bc28-f3c649674ca2",
-        "title": "Catholic Church seeks homegrown priests in Marawi",
-        "description": "Marawi Bishop Edwin dela Peña during a press conference on the Church’s rehabilitation plans for Marawi. —Inquirer file photo/Marianne Bermudez BALOI, LANAO DEL NORTE, Philippines —",
-        "publisher": "Inquirer",
-        "publisherDomain": "newsinfo.inquirer.net",
-        "publishedAt": "2026-12-06T21:21:53.000Z",
-        "url": "https://newsinfo.inquirer.net/2353093/catholic-church-seeks-homegrown-priests-in-marawi",
-        "imageUrl": "https://newsinfo.inquirer.net/files/2018/01/14bishop-e1796565901220.jpg",
+        "id": "currents-3cbf874b-dc7c-52ee-b9cc-8c54509a7113",
+        "title": "World Mission Society Church of God holds 2,021st worldwide blood drive",
+        "description": "SALT LAKE CITY, Utah (ABC4) — Donors from around Utah came out to support the World Mission Society Church of God's history-making blood drive. The church's worldwide blood drives really mean worldwide, as they take place in over 175 countries. The event was the second event in Salt Lake City that t...",
+        "publisher": "Abc4",
+        "publisherDomain": "abc4.com",
+        "publishedAt": "2026-12-07T02:33:39.000Z",
+        "url": "https://www.abc4.com/news/local-news/2021st-worldwide-blood-drive",
         "categories": [
           "Top",
+          "U.S.",
           "World"
         ]
       },
       {
-        "id": "currents-a88e2214-b58b-52bf-af2e-94237f90ad9b",
-        "title": "‘Bangus’ prices plunge as Pangasinan producers face mounting losses",
-        "description": "LOCAL LIVELIHOOD Farm workers unload freshly harvested milkfish or “bangus” at Magsaysay Fish Market in Dagupan City on Aug. 15. Local fish producers grapple with falling farm-gate prices amid",
-        "publisher": "Inquirer",
-        "publisherDomain": "newsinfo.inquirer.net",
-        "publishedAt": "2026-12-06T21:21:52.000Z",
-        "url": "https://newsinfo.inquirer.net/2353096/bangus-prices-plunge-as-pangasinan-producers-face-mounting-losses",
-        "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/milkfish-bangus-07december2026.jpg",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-c0034242-ebe7-5cc7-b606-0ac6c7bab367",
-        "title": "Latest growth numbers expose Australia’s false prophets of doom",
-        "description": "With positive growth in gross domestic product (GDP) in September, Australia cannot go into recession this year.",
-        "publisher": "Independentaustralia",
-        "publisherDomain": "independentaustralia.net",
-        "publishedAt": "2026-12-06T21:20:57.000Z",
-        "url": "https://independentaustralia.net/politics/politics-display/latest-growth-numbers-expose-australias-false-prophets-of-doom,21907",
-        "imageUrl": "https://independentaustralia.net/_lib/slir/w900-c4x3/i/article/img/article-21907-hero.jpg",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-b6bec7c7-251d-5adb-b64e-5f0816a6c77c",
-        "title": "Philadelphia Eagles vs. Arizona Cardinals, NFL Week 13, live updates",
-        "description": "Joe Milton and the Eagles are looking for a third straight victory when they face the Cardinals on Sunday. Follow along for live updates.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:37.000Z",
-        "url": "https://www.lehighvalleylive.com/philadelphia-eagles/2026/12/philadelphia-eagles-vs-arizona-cardinals-nfl-week-13-live-updates.html",
-        "imageUrl": "https://www.lehighvalleylive.com/resizer/v2/6SURJDLDS5G2PDCJBVKOCSGGRE.jpg?auth=6903ef458bc87b2e1d9c376f9bdce175e86e15b3f5d923b872fc3e59d4587926&width=1280&smart=true",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-aa5c59b2-5bde-5cce-bf43-d4bab28aac59",
-        "title": "Former Alabama QB takes shot at Kalen DeBoer and 'sinking ship' Michigan: 'Let him go'",
-        "description": "AJ McCarron is tired of all the talk about Alabama coach Kalen DeBoer going to Michigan. The former national-championship quarterback, ...",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:54.000Z",
-        "url": "https://www.lehighvalleylive.com/sports/2026/12/former-alabama-qb-takes-shot-at-kalen-deboer-and-sinking-ship-michigan-let-him-go.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-413f58f6-16bb-5c31-9b2a-b46d709f3b92",
-        "title": "Billionaire and longtime Trump friend eyes Senate bid after Schumer retirement shocker",
-        "description": "A billionaire Republican businessman and longtime friend and political ally of President Donald Trump is eyeing a run for US Senate after Sen.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:50.000Z",
-        "url": "https://www.lehighvalleylive.com/news/2026/12/billionaire-and-longtime-trump-friend-eyes-senate-bid-after-schumer-retirement-shocker.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-13db033e-3f18-56d2-adbf-a3039d8a7e27",
-        "title": "How to watch Eagles vs. Cardinals NFL game today for FREE (12/6) - PennLive.com",
-        "description": "Fresh off their Thanksgiving success, the Eagles look to stay relevant in the Playoffs picture when they visit Arizona on Sunday.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "lehighvalleylive.com",
-        "publishedAt": "2026-12-06T21:18:43.000Z",
-        "url": "https://www.lehighvalleylive.com/tv/2026/12/how-to-watch-eagles-vs-cardinals-nfl-game-today-for-free-126.html",
+        "id": "currents-b56441d2-25d1-53f2-8548-426ecb5e7d08",
+        "title": "Are Kayce and Dre endgame? ‘Marshals’ showrunner weighs in",
+        "description": "We're rooting for them!",
+        "publisher": "Decider",
+        "publisherDomain": "decider.com",
+        "publishedAt": "2026-12-07T02:45:00.000Z",
+        "url": "https://decider.com/2026/12/06/marshals-kayce-dre-endgame",
         "categories": [
           "Top",
           "World",
@@ -677,233 +656,256 @@
     ],
     "Business": [
       {
-        "id": "currents-ffa48892-228c-5892-90b2-2321e9e05083",
-        "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-        "description": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
-        "publisher": "CNBC",
-        "publisherDomain": "cnbc.com",
-        "publishedAt": "2026-12-06T20:36:32.000Z",
-        "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108563717-17963156722026-12-03t162626z_1281525487_rc2g0pahu9f6_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796315728&w=1920&h=1080",
+        "id": "currents-243785e5-49c4-564b-8d3d-0057dc206d53",
+        "title": "Hanwha unveils space-powered defense vision at K-DEX 2026 - The Korea Times",
+        "description": "Hanwha is positioning space technology and artificial intelligence (AI) at the center of its next-generation defense strategy, unveiling an integra...",
+        "publisher": "Co",
+        "publisherDomain": "koreatimes.co.kr",
+        "publishedAt": "2026-12-07T02:47:03.000Z",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/hanwha-unveils-space-powered-defense-vision-at-k-dex-2026",
+        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/07/3bac2e02-9f8c-4f22-b2cf-bcbe19d120f6.jpeg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-f92fd4da-088d-542d-805e-2d744d6fe82d",
-        "title": "For some a One Nation triumph, for others a deep disappointment",
-        "description": "As the final votes are tallied for the Victorian election, the disastrous Labor defeat has delivered One Nation the balance of power in the upper house in a state that was not too long ago considered the preserve of the Australian left. This has led former Victorian Labor Strategist and now Director...",
-        "publisher": "Macrobusiness",
-        "publisherDomain": "macrobusiness.com.au",
-        "publishedAt": "2026-12-06T21:00:47.000Z",
-        "url": "https://www.macrobusiness.com.au/2026/12/for-some-a-one-nation-triumph-for-others-a-deep-disappointment",
-        "imageUrl": "https://api.macrobusiness.com.au/wp-content/uploads/2026/11/Hanson-One-Nation-Victoria-660x371.png",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-2cd31141-5514-50c3-a7d3-58618396ea09",
-        "title": "China's trend inflation turns negative, IMF research shows",
-        "description": "Economy struggles with too little consumer demand, too much production capacity",
-        "publisher": "Nikkei",
-        "publisherDomain": "asia.nikkei.com",
-        "publishedAt": "2026-12-06T20:42:05.000Z",
-        "url": "https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows",
-        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F2%2F2%2F0%2F13540222-2-eng-GB%2F80aaa4735480-2026-03-17T112812Z_454094897_RC236KA3S0NB_RTRMADP_3_CHINA-ECONOMY.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-65998f00-8f08-5665-a6aa-40a5e9eddb4e",
-        "title": "NSA weighs curbs on AI encryption research, Reuters reports",
-        "description": "NSA weighs curbs on AI encryption research, Reuters reports",
-        "publisher": "Seekingalpha",
-        "publisherDomain": "seekingalpha.com",
-        "publishedAt": "2026-12-06T20:53:27.000Z",
-        "url": "https://seekingalpha.com/news/4679800-nsa-weighs-curbs-on-ai-encryption-research-reuters-reports",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-84150043-c855-5af6-aab9-99da2ac4c394",
-        "title": "Asia's AI dependent markets move to defend stock prices",
-        "description": "Increasing volatility fuels concerns on possible hit to leveraged investors",
-        "publisher": "Nikkei",
-        "publisherDomain": "asia.nikkei.com",
-        "publishedAt": "2026-12-06T21:13:37.000Z",
-        "url": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
-        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F6%2F6%2F6%2F13536661-1-eng-GB%2F5ebdab3b99fe-2026-11-23T023357Z_393259555_RC2ETOAP0L3J_RTRMADP_3_GLOBAL-MARKETS.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-5376ecd4-9faf-59a2-84f3-cc9b26543f2e",
-        "title": "Singapore mortgage rates may have further room to rise, with Fed widely expected to hike this week",
-        "description": "In this column, ST’s business correspondents unpack the latest developments in Singapore and global markets for the week. Read more at straitstimes.com.",
-        "publisher": "Straitstimes",
-        "publisherDomain": "straitstimes.com",
-        "publishedAt": "2026-12-06T21:00:00.000Z",
-        "url": "https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/e3717fc19c7849a58d8167cdce0ffec15386482651d924a95793226183f871e1?t=og",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-7c4382aa-0012-5109-b3f2-1546bf4ec86d",
-        "title": "Shadow fleet crackdown turns to Russian oil imports",
-        "description": "Countries backing the crackdown on Russia’s shadow fleet have agreed to work on restrictions targeting petroleum product imports into Russia, opening another front in a sanctions campaign that has largely focused on Moscow’s oil exports. The move was outlined in a joint declaration issued following ...",
-        "publisher": "Splash247",
-        "publisherDomain": "splash247.com",
-        "publishedAt": "2026-12-06T21:00:00.000Z",
-        "url": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports",
-        "imageUrl": "https://splash247.com/wp-content/uploads/2022/12/Oil-is-War-Greenpeace.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-833270e4-06b1-5a8e-a34d-6fc928e6d24d",
-        "title": "Design, AI and Tech Awards return in 2027 with 2 new judges",
-        "description": "The awards will honour achievements by businesses in 2 categories – start-ups and SMEs, and large corporations Read more at The Business Times.",
+        "id": "currents-44c579e0-0343-58e0-a967-1c9300e2e9ff",
+        "title": "Soft 3Q26 earnings prompt cautious view on utilities sector",
+        "description": "PETALING JAYA: A more cautious valuation stance on Malaysia's utilities sector is merited, says BIMB Research following a softer-than-expected third-quarter (3Q26) earnings season.",
         "publisher": "Com",
-        "publisherDomain": "businesstimes.com.sg",
-        "publishedAt": "2026-12-06T21:00:00.000Z",
-        "url": "https://www.businesstimes.com.sg/events-awards/design-ai-and-tech-awards-return-2027-2-new-judges",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/3b880afc9874f4406afca59b913190219432fa87d745abdf5efa4e4b9de11bbd?t=og&f=webp&w=240",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T02:42:22.000Z",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/soft-3q26-earnings-prompt-cautious-view-on-utilities-sector",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249741.jpeg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-623cf4c2-ea35-5bdb-85a7-57c2e2197a39",
-        "title": "AI must not be a race: China and the US should pump the brakes together",
-        "description": "Both Beijing and Washington need to prioritize safety over speed",
-        "publisher": "Nikkei",
-        "publisherDomain": "asia.nikkei.com",
-        "publishedAt": "2026-12-06T20:42:05.000Z",
-        "url": "https://asia.nikkei.com/opinion/ai-must-not-be-a-race-china-and-the-us-should-pump-the-brakes-together",
-        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F4%2F3%2F0%2F9%2F13519034-2-eng-GB%2F6a56665e8d87-2026-09-25T160444Z_554994661_RC2FQNAU05WN_RTRMADP_3_USA-CHINA.JPG?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+        "id": "currents-a7101818-78d7-589a-aaff-fa85e58bb3da",
+        "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires By Reuters",
+        "description": "Bank of Singapore targets Taiwanese wealth boom with banker hires",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-07T02:36:39.000Z",
+        "url": "https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMB606B_L.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-6647d327-6f97-5a3c-88a3-48ff8ceb5a9b",
+        "title": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
+        "description": "ASX gold stocks including Newmont, Evolution Mining and Northern Star Resources are on the rise today. What's behind the rally?",
+        "publisher": "Fool",
+        "publisherDomain": "fool.com.au",
+        "publishedAt": "2026-12-07T02:45:52.000Z",
+        "url": "https://www.fool.com.au/2026/12/07/newmont-just-surged-6-why-are-asx-gold-stocks-outrunning-bullion-today",
+        "imageUrl": "https://www.fool.com.au/wp-content/uploads/2021/08/GettyImages-134059493-1-1200x675.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-a6654c73-2720-579c-9076-a869019b3931",
-        "title": "Germany’s CST books MR tanker pair in China",
-        "description": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The Hamburg-based outfit, controlled by the...",
-        "publisher": "Splash247",
-        "publisherDomain": "splash247.com",
-        "publishedAt": "2026-12-06T20:40:00.000Z",
-        "url": "https://splash247.com/germanys-cst-books-mr-tanker-pair-in-china",
-        "imageUrl": "https://splash247.com/wp-content/uploads/2023/06/CIMC-SOE.jpg",
+        "id": "currents-5b955716-0562-5aa8-9c33-05958409e5ed",
+        "title": "Coca-Cola executive Henrique Braun sells $9.1M in company stock By Investing.com",
+        "description": "Coca-Cola executive Henrique Braun sells $9.1M in company stock",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-07T02:31:02.000Z",
+        "url": "https://www.investing.com/news/insider-trading-news/cocacola-executive-henrique-braun-sells-91m-in-company-stock-93CH-5069859",
+        "imageUrl": "https://content-media.investing.com/news/LYNXMPEE3N1H3_L.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-2053a4a3-a5aa-54a4-9248-57a606c58c43",
-        "title": "Standard Chartered restores mobile banking after precautionary shutdown",
-        "description": "Standard Chartered restores mobile banking after precautionary shutdown",
-        "publisher": "Seekingalpha",
-        "publisherDomain": "seekingalpha.com",
-        "publishedAt": "2026-12-06T20:59:32.000Z",
-        "url": "https://seekingalpha.com/news/4679801-standard-chartered-restores-mobile-banking-after-precautionary-shutdown",
+        "id": "currents-28984384-48ac-50c3-b0aa-ce324f1ddf3d",
+        "title": "BBQ expands into East Africa with franchise deals in 4 countries - The Korea Times",
+        "description": "Genesis BBQ Group, the operator of Korea’s largest chicken franchise, is expanding its African ambitions with master franchise agreements covering...",
+        "publisher": "Co",
+        "publisherDomain": "koreatimes.co.kr",
+        "publishedAt": "2026-12-07T02:47:03.000Z",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/bbq-expands-into-east-africa-with-franchise-deals-in-4-countries",
+        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/07/0b9427fd-7840-4983-8f3d-221763147bf1.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-1317eb8c-cfc4-5ae4-96ef-920b3e08a55a",
-        "title": "If You Can Set Aside $500 a Month, History Says This 3-ETF Strategy Can Build Serious Long-Term Wealth",
-        "description": "Key PointsInvesting $500 a month for 30 years at a 10% average annual return grows to roughly $1.13 million.",
-        "publisher": "Nasdaq",
-        "publisherDomain": "nasdaq.com",
-        "publishedAt": "2026-12-06T20:50:02.000Z",
-        "url": "https://www.nasdaq.com/articles/if-you-can-set-aside-500-month-history-says-3-etf-strategy-can-build-serious-long-term",
+        "id": "currents-720c7b32-1112-5950-930a-1b42d082e898",
+        "title": "OpenAI brings ChatGPT pop-up experience to Seoul's trendy Seongsu-dong - The Korea Times",
+        "description": "OpenAI is bringing its artificial intelligence (AI) assistant out of screens and into everyday life with its first ChatGPT pop-up store in Korea, o...",
+        "publisher": "Co",
+        "publisherDomain": "koreatimes.co.kr",
+        "publishedAt": "2026-12-07T02:47:03.000Z",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong",
+        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/07/c57cd062-5e3a-44df-bb81-7d1f430ce029.png",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-adbef4a9-6111-59a3-831d-be20da2e2143",
-        "title": "Got $6,600? This 18%-Yielding Dividend Stock Could Cover Your Phone Bill Every Month",
-        "description": "Key PointsAt the Dec. 4 closing price, $6,600 in AGNC works out to about $100 a month in dividends.",
-        "publisher": "Nasdaq",
-        "publisherDomain": "nasdaq.com",
-        "publishedAt": "2026-12-06T20:47:19.000Z",
-        "url": "https://www.nasdaq.com/articles/got-6600-18-yielding-dividend-stock-could-cover-your-phone-bill-every-month",
+        "id": "currents-c0d00e86-c41e-5cfd-a3c1-49646a482fe1",
+        "title": "Jeju Air completes 2026 fleet upgrade, plans 8 more Boeing jets - The Korea Times",
+        "description": "Jeju Air has completed its planned acquisition of seven next-generation Boeing aircraft this year and plans to add eight more in 2027, accelerating...",
+        "publisher": "Co",
+        "publisherDomain": "koreatimes.co.kr",
+        "publishedAt": "2026-12-07T02:47:03.000Z",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/jeju-air-completes-2026-fleet-upgrade-plans-8-more-boeing-jets",
+        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/07/f0330e86-fb18-4acc-a28a-28bf7a43a008.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-ed135ac5-248d-596d-9bce-4a01f718be0d",
-        "title": "As Winter Looms, Russia And Ukraine Target Each Other’s Supply Lines",
-        "description": "As winter approaches, Russia and Ukraine are intensifying strikes against each other’s supply lines. These strikes aim to disrupt their adversaries’ winter offensives.",
-        "publisher": "Forbes",
-        "publisherDomain": "forbes.com",
-        "publishedAt": "2026-12-06T20:44:16.000Z",
-        "url": "https://www.forbes.com/sites/vikrammittal/2026/12/06/as-winter-looms-russia-and-ukraine-target-each-others-supply-lines",
+        "id": "currents-5954f37f-d26e-5a57-94a7-3800c4fbeaaa",
+        "title": "Prevention push to bolster healthcare sector’s prospects",
+        "description": "PETALING JAYA: Healthcare spending in Malaysia could increasingly shift towards preventive healthcare and early intervention, creating new growth opportunities beyond the traditional treatment of diabetes and its associated complications.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T02:42:22.000Z",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/prevention-push-to-bolster-healthcare-sectors-prospects",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249745.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-8481d0df-82fe-5781-a8cb-1032325af0df",
-        "title": "Is the NSA's Encryption Warning Really Good News for IonQ Stock?",
-        "description": "Key PointsThe NSA's Dec. 2 warning was mainly about new AI discoveries, and the fix it wants is encryption software, not quantum hardware.",
-        "publisher": "Nasdaq",
-        "publisherDomain": "nasdaq.com",
-        "publishedAt": "2026-12-06T20:33:08.000Z",
-        "url": "https://www.nasdaq.com/articles/nsas-encryption-warning-really-good-news-ionq-stock",
+        "id": "currents-76bafac6-3098-5c22-a2b8-e510f8c5daa4",
+        "title": "How Buffett reshaped the billionaire endgame",
+        "description": "NEW YORK: Most billionaires spend their lives building fortunes. In 2006, Warren Buffett announced his intention to dismantle his.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T02:42:22.000Z",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/how-buffett-reshaped-the-billionaire-endgame",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249653.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-05144b85-464f-5c80-812c-42440689c4ed",
-        "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
-        "description": "Key PointsIBM plans to deliver Starling, a fault-tolerant quantum computer, in 2029.",
-        "publisher": "Nasdaq",
-        "publisherDomain": "nasdaq.com",
-        "publishedAt": "2026-12-06T20:33:02.000Z",
-        "url": "https://www.nasdaq.com/articles/1-reason-ibm-could-be-best-quantum-computing-stock-buy-2027",
+        "id": "currents-aa2fb960-af3d-5679-8f40-7c2422f6684d",
+        "title": "SK Hynix drops plans for US$45bil chip factory",
+        "description": "SEOUL: South Korean chipmaker SK Hynix's US subsidiary has dropped plans to build a memory chip factory complex in upstate New York, state officials said last Friday, after the company struggled to win Washington's approval to ship US equipment to expand its factory in China.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T02:42:22.000Z",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/sk-hynix-drops-plans-for-us45bil-chip-factory",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249655.jpg",
         "categories": [
           "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-bf2f33db-798b-5a80-a902-0cb9507199b6",
+        "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
+        "description": "NEW YORK: The US stock market's wobbly recovery will be tested this week by the final Federal Reserve (Fed) meeting of 2026, and any hawkish policy outlook from the US central bank could reignite the volatility that has rattled equities in recent weeks.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T02:42:22.000Z",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249747.JPG",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-87a73c73-9329-5982-ad1b-022c86f88c9e",
+        "title": "US stocks begin 23-hour trading in new era for Wall Street",
+        "description": "SINGAPORE/HONG KONG: US stocks opened for their first 23-hour session on Monday in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T02:35:00.000Z",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249919.JPG",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-37595f6f-df34-5052-9d6b-f8747ef30e23",
+        "title": "Could the CSL share price recover to $250 in 2027?",
+        "description": "Is a recovery to $250 achievable for the CSL Ltd (ASX: CSL) share price in 2027? I take a closer look at its earnings growth prospects and valuation.",
+        "publisher": "Fool",
+        "publisherDomain": "fool.com.au",
+        "publishedAt": "2026-12-07T02:25:15.000Z",
+        "url": "https://www.fool.com.au/2026/12/07/could-the-csl-share-price-recover-to-250-in-2027",
+        "imageUrl": "https://www.fool.com.au/wp-content/uploads/2026/08/lab-tablet-16.9-1200x675.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-8bb3aef9-56cf-5ce8-bc4b-98053fb0e2b8",
+        "title": "Caspin sets sights on new tin discoveries beyond Kelpie",
+        "description": "The potential for Caspin Resources’ (ASX:CPN) Bygoo project to host further tin discoveries has been strengthened by first-pass drilling.",
+        "publisher": "Stockhead",
+        "publisherDomain": "stockhead.com.au",
+        "publishedAt": "2026-12-07T02:22:08.000Z",
+        "url": "https://stockhead.com.au/resources/caspin-sets-sights-on-new-tin-discoveries-beyond-kelpie",
+        "imageUrl": "https://stockhead.com.au/wp-content/uploads/2026/12/GettyImages-598225478-1200x675-1.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-558751b5-fd13-55c0-9ca9-2612f9400def",
+        "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+        "description": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+        "publisher": "Marketwatch",
+        "publisherDomain": "marketwatch.com",
+        "publishedAt": "2026-12-07T02:37:00.000Z",
+        "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5",
+        "categories": [
+          "Top",
+          "U.S.",
           "Business"
         ]
       }
     ],
     "Technology": [
       {
-        "id": "currents-8c6353e1-1aad-52e8-83fa-20f38e0ed0b2",
-        "title": "A card number can pass the check and still not be a card",
-        "description": "you type a card number into a form and it goes red before you even hit submit. no server call,...",
+        "id": "currents-466f266b-0bc9-59fd-9dab-39ae5989766d",
+        "title": "Riot Games seeks to ease Wild Rift’s storage demands",
+        "description": "SEOUL, SOUTH KOREA — For Wild Rift players using budget and older smartphones, getting into the game has become a challenge even before they enter the Rift. The 20 to 26GB storage requirement",
+        "publisher": "Inquirer",
+        "publisherDomain": "technology.inquirer.net",
+        "publishedAt": "2026-12-07T02:42:59.000Z",
+        "url": "https://technology.inquirer.net/150907/riot-games-seeks-to-ease-wild-rifts-storage-demands",
+        "imageUrl": "https://technology.inquirer.net/files/2026/12/IMG_8525-wildrift-dec7.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-b55817a3-3170-50c5-94ee-3f94236c33af",
+        "title": "Color Math in the Browser: CIEDE2000, CMYK Ink Limits, and Floyd-Steinberg Dithering in TypeScript",
+        "description": "Practical TypeScript implementations of pure-black CMYK separation, Sharma et al. CIEDE2000 Pantone matching, BT.709 luminance, and Float32Array Floyd-Steinberg error diffusion—backed by Vitest suites.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:18:19.000Z",
-        "url": "https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl9nyxgvx410s957840r3.png",
+        "publishedAt": "2026-12-07T02:42:47.000Z",
+        "url": "https://dev.to/lifevor/color-math-in-the-browser-ciede2000-cmyk-ink-limits-and-floyd-steinberg-dithering-in-typescript-2md0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9s0tatijpjrrto8qtu8s.png",
         "categories": [
           "Top",
           "Technology",
@@ -912,45 +914,14 @@
         ]
       },
       {
-        "id": "currents-12733e85-d17a-518e-ba68-a27455c58686",
-        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-        "description": "Britain's spy chief warned Saturday of \"potentially catastrophic risks\" surrounding artificial intelligence and said that the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
-        "publisher": "Techxplore",
-        "publisherDomain": "techxplore.com",
-        "publishedAt": "2026-12-06T21:20:04.000Z",
-        "url": "https://techxplore.com/news/2026-12-british-spy-chief-ai-catastrophic.html",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-7edd04d6-5f81-5237-b8e7-d9b3b0cea97c",
-        "title": "Part 3: \"Before You Turn On CCR: The Settings That Matter and the Ones That Bite\"",
-        "description": "Cross-cluster replication takes a handful of API calls. The risk sits in the prerequisites, and in the settings you change when you aren't sure.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:17:52.000Z",
-        "url": "https://dev.to/pranay_raavi/part-1-before-you-turn-on-ccr-the-settings-that-matter-and-the-ones-that-bite-4gp5",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7g09zk6n8k5o4cbcqfsu.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-949c95b5-9f3a-5fe6-8f24-1a4fd773dcdd",
-        "title": "Before You Run rsync --delete Over SSH, Preview Exactly What It Will Remove",
-        "description": "A deployment with rsync --delete can remove files from the destination that are not present in the...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:53.000Z",
-        "url": "https://dev.to/__3381495fd2b/before-you-run-rsync-delete-over-ssh-preview-exactly-what-it-will-remove-33eg",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qpesjczm5q2v73nxr24.png",
+        "id": "currents-e592d1fe-adba-5ad8-af95-856a2195b660",
+        "title": "Tiny invasive predator can cut prey population growth by 90%",
+        "description": "A new study reveals that an invasive crustacean is upending the food chain on Lake Michigan.",
+        "publisher": "Interestingengineering",
+        "publisherDomain": "interestingengineering.com",
+        "publishedAt": "2026-12-07T02:35:33.000Z",
+        "url": "https://interestingengineering.com/science/tiny-invasive-predator-can-cut-prey-population-growth",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Low-Res_Bythotrephes-longimanus-by-Andrea-Miehls-Color-V2.jpg",
         "categories": [
           "Top",
           "U.S.",
@@ -959,14 +930,14 @@
         ]
       },
       {
-        "id": "currents-bb1fc460-f157-5cdc-bd5f-d90271eb2e16",
-        "title": "Let a Remote Test Server Reach Your Local Webhook with SSH Reverse Forwarding",
-        "description": "A webhook integration test may run on a VPS while the service it needs to call is running on your...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:30.000Z",
-        "url": "https://dev.to/__3381495fd2b/let-a-remote-test-server-reach-your-local-webhook-with-ssh-reverse-forwarding-3pg4",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkvfbynemsk2p7uy2pequ.png",
+        "id": "currents-c4f13c4c-4587-573e-b53d-031832b277e7",
+        "title": "How I get bureaucrats to consider my ideas (aka why context matters)",
+        "description": "The image above is by the renowned lawyer, urbanist, and author Chuck Wolfe. It so concisely highlights a common pitfall I’ve observed of community groups when they cherry pick and transplant…",
+        "publisher": "Citizen First",
+        "publisherDomain": "citizen-first.org",
+        "publishedAt": "2026-12-07T02:34:59.000Z",
+        "url": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters",
+        "imageUrl": "https://citizen-first.org/wp-content/uploads/2026/11/image.png",
         "categories": [
           "Top",
           "U.S.",
@@ -975,14 +946,14 @@
         ]
       },
       {
-        "id": "currents-fc130bc7-a9fc-50b4-bf59-af718c7a3611",
-        "title": "SSH Local Port Forwarding: Bind to Loopback to Avoid Exposing the Port",
-        "description": "A local SSH forward can make a remote service available on your laptop—but the local listening...",
+        "id": "currents-d6c58d45-d2b6-5b8b-ac7c-9d982a8b0408",
+        "title": "Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide",
+        "description": "A worked RFC 7208 SPF lookup trace, DMARC alignment failure matrix, and first-touch hard-bounce calculation for multi-step B2B email sequences.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:16.000Z",
-        "url": "https://dev.to/__3381495fd2b/ssh-local-port-forwarding-bind-to-loopback-to-avoid-exposing-the-port-519c",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2x5xk1mpldpp9suq5m75.png",
+        "publishedAt": "2026-12-07T02:42:14.000Z",
+        "url": "https://dev.to/hugo_he_0c888c1cee716bc47/why-b2b-outreach-domains-break-at-10-spf-lookups-and-5-hard-bounces-an-engineering-field-guide-b8c",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fltu47xmrhupg761pe64g.png",
         "categories": [
           "Top",
           "U.S.",
@@ -991,14 +962,14 @@
         ]
       },
       {
-        "id": "currents-7c32db51-00b3-5269-a4cd-a6bf322bbbe8",
-        "title": "Go Signup Evidence for Transactional Email API and SMTP Relay Migration",
-        "description": "Use an auditable delivery ledger when replacing an SMTP relay with a transactional email API for...",
+        "id": "currents-889d8ae0-c921-5efd-9602-cc9fd76fb4e7",
+        "title": "Own or Rent the GPUs: What Seven Reference Architectures Say",
+        "description": "Seven published reference architectures, priced the same way: owning the reasoning node costs about half to nearly all of the cloud commitment.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:08.000Z",
-        "url": "https://dev.to/rhettfletcher9678/go-signup-evidence-for-transactional-email-api-and-smtp-relay-migration-1dk8",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6zo2dp2nmukpbhiw2ve.png",
+        "publishedAt": "2026-12-07T02:41:43.000Z",
+        "url": "https://dev.to/umar_bilal_fd6e1f54398cec/own-or-rent-the-gpus-what-seven-reference-architectures-say-3oe3",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodeatoms.ai%2Fblog%2Fown-or-rent-the-gpus%2Fracks.jpg",
         "categories": [
           "Top",
           "U.S.",
@@ -1007,30 +978,14 @@
         ]
       },
       {
-        "id": "currents-f3feb6ee-f5e1-5ee5-87a0-2f1041433e0a",
-        "title": "How to find expired signed URLs (S3, CloudFront, GCS) in your pages, emails and docs before customers hit AccessDenied",
-        "description": "A presigned S3, CloudFront or GCS URL works until it does not, and a link checker that only looks at today's status will miss the ones that expire tomorrow or next week. A Python script that parses expiry from the query string, without printing the signature, so you can fix the link before customers...",
+        "id": "currents-2b6762cb-d9ac-58b7-9c34-455c21086b43",
+        "title": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly.",
+        "description": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly. TL;DR: I built...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:18:27.000Z",
-        "url": "https://dev.to/linkbruno/how-to-find-expired-signed-urls-s3-cloudfront-gcs-in-your-pages-emails-and-docs-before-3ckg",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2wde0yhy5g6ndodl6va2.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-1a4bedae-7008-5abe-b68c-a06e944f1c1d",
-        "title": "Retiring an API version or a microservice? A 12-point checklist so every public URL and docs link keeps working",
-        "description": "Turning off an old API version or a microservice is a link problem as much as a code problem: SDKs, docs, webhooks, bookmarks, and status-page samples all still point at what you are about to delete. A 12-point checklist so retirement does not show up as a week of 404s.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:17:39.000Z",
-        "url": "https://dev.to/linkbruno/retiring-an-api-version-or-a-microservice-a-12-point-checklist-so-every-public-url-and-docs-link-5gjk",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0q2n2ry4u4zaxd7t7k53.png",
+        "publishedAt": "2026-12-07T02:41:30.000Z",
+        "url": "https://dev.to/fujikophd/i-backtested-my-own-trading-rules-on-11-years-of-data-they-lost-cleanly-4lpj",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj9xb7rybyk7eo767eb42.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1039,14 +994,14 @@
         ]
       },
       {
-        "id": "currents-8a7c182a-00fc-5e3e-8f39-9aba9b8b7ac4",
-        "title": "What if you could build a full-stack, responsive web app in Go, with no Node.js, no bundler and no JavaScript framework?",
-        "description": "That's the idea behind GoVex, an experimental Go-first framework I've been building. You write...",
+        "id": "currents-29f7c150-13ad-527f-b775-5b6c308c6c04",
+        "title": "How to Compare Two Floor Plan DXFs with Python",
+        "description": "Both DXF diffs showed 86 lines added or removed. In one, the walls were exactly where I'd left them....",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:16:17.000Z",
-        "url": "https://dev.to/newoxanamerym/what-if-you-could-build-a-full-stack-responsive-web-app-in-go-with-no-nodejs-no-bundler-and-no-1m07",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkqu0y7pbhc8snt3b06jw.png",
+        "publishedAt": "2026-12-07T02:40:10.000Z",
+        "url": "https://dev.to/yu_xiao_5a7924622fb3799ce/how-to-compare-two-floor-plan-dxfs-with-python-4g4n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc1abgebepbsfykek8guq.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1055,14 +1010,126 @@
         ]
       },
       {
-        "id": "currents-56220209-683e-5a6e-9c9f-8000b4fc5113",
-        "title": "How to fix 413 Request Entity Too Large: nginx, the load balancer, Cloudflare, and the hidden limit that only fails on file uploads",
-        "description": "A 413 usually means some hop in front of your app rejected the request body — and the hop that rejected it is often not the one whose config you just edited. How to find which layer returned 413, which limit actually fired, and how to raise it without opening the door to huge-request denial of servi...",
+        "id": "currents-486ccaab-81fd-5846-97ed-c45a524b2810",
+        "title": "RSA-1024 risks: where enterprises should find and replace legacy keys",
+        "description": "TMGS reviews GPU-assisted factoring records, the risks to legacy RSA-1024 keys, and practical steps for enterprise migration.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:45.000Z",
-        "url": "https://dev.to/upordownonline/how-to-fix-413-request-entity-too-large-nginx-the-load-balancer-cloudflare-and-the-hidden-limit-4ip3",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55gamfcag30f071ikye8.png",
+        "publishedAt": "2026-12-07T02:40:01.000Z",
+        "url": "https://dev.to/tmgsvn/rsa-1024-risks-where-enterprises-should-find-and-replace-legacy-keys-2dbk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftmgs.vn%2Fbe-api%2Ffile%2F110f5b14db1384aa9a2c5d7f7a150dcf.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-651ab19e-9ffa-5249-9bda-0a88f4231ab9",
+        "title": "Three AIs, One Relay, 3.5 Days: How I Shipped My First iPhone Game Alone",
+        "description": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:39:01.000Z",
+        "url": "https://dev.to/mork_studio/three-ais-one-relay-35-days-how-i-shipped-my-first-iphone-game-alone-2hb4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02g4p0mpva18w7u1myex.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-205c3a63-21a2-5cee-a871-c7cf3d090168",
+        "title": "2026 Tenant Offboarding: Revoke API Keys Before Data Erasure (Accurate Metered Invoices)",
+        "description": "Revoke the tenant's API key before deleting user data. For a B2B SaaS product that meters usage per...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:24.000Z",
+        "url": "https://dev.to/felixhoffmann556/2026-tenant-offboarding-revoke-api-keys-before-data-erasure-accurate-metered-invoices-49le",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmas8dkbacbiu1977c03.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-83ac030e-0aba-5032-9d9a-717d4fa2cea7",
+        "title": "Fix HTTP 429 Errors From Tunnel Rate and Transfer Limits",
+        "description": "Local tunnels let live webhooks, mobile devices and third-party services reach an app running on...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:11.000Z",
+        "url": "https://dev.to/instawormhole/fix-http-429-errors-from-tunnel-rate-and-transfer-limits-gj0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6yy787pzhcwtmr3s80ea.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-73bf2780-64de-5b00-9882-ebe65b2083fd",
+        "title": "How I Built a $0/Month Static US Siding Cost Calculator with Astro 5, Tailwind v4 & Decoupled JSON",
+        "description": "When building niche residential cost calculators, most websites either ship bloated WordPress...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/sidingplanner/how-i-built-a-0month-static-us-siding-cost-calculator-with-astro-5-tailwind-v4-decoupled-json-4lbh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frx7awsjz4e2dh93te5ct.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-bd62b210-bd70-520e-9703-eac5773efc8d",
+        "title": "How to Stop OpenClaw & LangChain Agents From Burning $2,300 Overnight (1-Line HTTP 429 Circuit Breaker)",
+        "description": "If you've spent five minutes on r/AI_Agents or r/LangChain lately, you've seen the same horror story...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/mingyang_chen_0896a931a2c/how-to-stop-openclaw-langchain-agents-from-burning-2300-overnight-1-line-http-429-circuit-6b0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fboae4r703wkt73y30ldq.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-ce3cbb05-b7fe-5883-991f-eae44f5deaa8",
+        "title": "I built a network where your coding agent works on real projects — and every project has 90 days to make money",
+        "description": "I'm Rubén, a developer from Argentina. For the last few months I've been building Manada (\"manada\"...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:41:45.000Z",
+        "url": "https://dev.to/devpala/i-built-a-network-where-your-coding-agent-works-on-real-projects-and-every-project-has-90-days-to-269k",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2fccyd8dd1mlm5y4kpen.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-78258eaf-eb65-5178-b99e-93c220a3524b",
+        "title": "xMas Performance Challenge by CodSpeed",
+        "description": "Spend December making open source faster. Jump into the challenge anytime, ship optimizations and win $20,000 in total prizes.",
+        "publisher": "Codspeed",
+        "publisherDomain": "xmas.codspeed.io",
+        "publishedAt": "2026-12-07T02:37:07.000Z",
+        "url": "https://xmas.codspeed.io/",
+        "imageUrl": "https://xmas.codspeed.io/og-image.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1073,28 +1140,29 @@
     ],
     "Science": [
       {
-        "id": "currents-1caa1660-5f27-5de4-a608-895f27868590",
-        "title": "New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been",
-        "description": "In another life, 'Marvel's Avengers' would've gotten to add Scarlet Witch, War Machine, and more to its ranks. Could they have saved the game?",
-        "publisher": "Gizmodo",
-        "publisherDomain": "gizmodo.com",
-        "publishedAt": "2026-12-06T21:15:43.000Z",
-        "url": "https://gizmodo.com/new-marvels-avengers-art-shows-heroes-that-couldve-been-2000849494",
+        "id": "currents-466f266b-0bc9-59fd-9dab-39ae5989766d",
+        "title": "Riot Games seeks to ease Wild Rift’s storage demands",
+        "description": "SEOUL, SOUTH KOREA — For Wild Rift players using budget and older smartphones, getting into the game has become a challenge even before they enter the Rift. The 20 to 26GB storage requirement",
+        "publisher": "Inquirer",
+        "publisherDomain": "technology.inquirer.net",
+        "publishedAt": "2026-12-07T02:42:59.000Z",
+        "url": "https://technology.inquirer.net/150907/riot-games-seeks-to-ease-wild-rifts-storage-demands",
+        "imageUrl": "https://technology.inquirer.net/files/2026/12/IMG_8525-wildrift-dec7.jpg",
         "categories": [
           "Top",
-          "U.S.",
+          "Technology",
           "Science"
         ]
       },
       {
-        "id": "currents-8c6353e1-1aad-52e8-83fa-20f38e0ed0b2",
-        "title": "A card number can pass the check and still not be a card",
-        "description": "you type a card number into a form and it goes red before you even hit submit. no server call,...",
+        "id": "currents-b55817a3-3170-50c5-94ee-3f94236c33af",
+        "title": "Color Math in the Browser: CIEDE2000, CMYK Ink Limits, and Floyd-Steinberg Dithering in TypeScript",
+        "description": "Practical TypeScript implementations of pure-black CMYK separation, Sharma et al. CIEDE2000 Pantone matching, BT.709 luminance, and Float32Array Floyd-Steinberg error diffusion—backed by Vitest suites.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:18:19.000Z",
-        "url": "https://dev.to/theomnikit/a-card-number-can-pass-the-check-and-still-not-be-a-card-38gp",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl9nyxgvx410s957840r3.png",
+        "publishedAt": "2026-12-07T02:42:47.000Z",
+        "url": "https://dev.to/lifevor/color-math-in-the-browser-ciede2000-cmyk-ink-limits-and-floyd-steinberg-dithering-in-typescript-2md0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9s0tatijpjrrto8qtu8s.png",
         "categories": [
           "Top",
           "Technology",
@@ -1103,45 +1171,14 @@
         ]
       },
       {
-        "id": "currents-12733e85-d17a-518e-ba68-a27455c58686",
-        "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-        "description": "Britain's spy chief warned Saturday of \"potentially catastrophic risks\" surrounding artificial intelligence and said that the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
-        "publisher": "Techxplore",
-        "publisherDomain": "techxplore.com",
-        "publishedAt": "2026-12-06T21:20:04.000Z",
-        "url": "https://techxplore.com/news/2026-12-british-spy-chief-ai-catastrophic.html",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-7edd04d6-5f81-5237-b8e7-d9b3b0cea97c",
-        "title": "Part 3: \"Before You Turn On CCR: The Settings That Matter and the Ones That Bite\"",
-        "description": "Cross-cluster replication takes a handful of API calls. The risk sits in the prerequisites, and in the settings you change when you aren't sure.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:17:52.000Z",
-        "url": "https://dev.to/pranay_raavi/part-1-before-you-turn-on-ccr-the-settings-that-matter-and-the-ones-that-bite-4gp5",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7g09zk6n8k5o4cbcqfsu.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-949c95b5-9f3a-5fe6-8f24-1a4fd773dcdd",
-        "title": "Before You Run rsync --delete Over SSH, Preview Exactly What It Will Remove",
-        "description": "A deployment with rsync --delete can remove files from the destination that are not present in the...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:53.000Z",
-        "url": "https://dev.to/__3381495fd2b/before-you-run-rsync-delete-over-ssh-preview-exactly-what-it-will-remove-33eg",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qpesjczm5q2v73nxr24.png",
+        "id": "currents-e592d1fe-adba-5ad8-af95-856a2195b660",
+        "title": "Tiny invasive predator can cut prey population growth by 90%",
+        "description": "A new study reveals that an invasive crustacean is upending the food chain on Lake Michigan.",
+        "publisher": "Interestingengineering",
+        "publisherDomain": "interestingengineering.com",
+        "publishedAt": "2026-12-07T02:35:33.000Z",
+        "url": "https://interestingengineering.com/science/tiny-invasive-predator-can-cut-prey-population-growth",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Low-Res_Bythotrephes-longimanus-by-Andrea-Miehls-Color-V2.jpg",
         "categories": [
           "Top",
           "U.S.",
@@ -1150,14 +1187,14 @@
         ]
       },
       {
-        "id": "currents-bb1fc460-f157-5cdc-bd5f-d90271eb2e16",
-        "title": "Let a Remote Test Server Reach Your Local Webhook with SSH Reverse Forwarding",
-        "description": "A webhook integration test may run on a VPS while the service it needs to call is running on your...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:30.000Z",
-        "url": "https://dev.to/__3381495fd2b/let-a-remote-test-server-reach-your-local-webhook-with-ssh-reverse-forwarding-3pg4",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkvfbynemsk2p7uy2pequ.png",
+        "id": "currents-c4f13c4c-4587-573e-b53d-031832b277e7",
+        "title": "How I get bureaucrats to consider my ideas (aka why context matters)",
+        "description": "The image above is by the renowned lawyer, urbanist, and author Chuck Wolfe. It so concisely highlights a common pitfall I’ve observed of community groups when they cherry pick and transplant…",
+        "publisher": "Citizen First",
+        "publisherDomain": "citizen-first.org",
+        "publishedAt": "2026-12-07T02:34:59.000Z",
+        "url": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters",
+        "imageUrl": "https://citizen-first.org/wp-content/uploads/2026/11/image.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1166,14 +1203,14 @@
         ]
       },
       {
-        "id": "currents-fc130bc7-a9fc-50b4-bf59-af718c7a3611",
-        "title": "SSH Local Port Forwarding: Bind to Loopback to Avoid Exposing the Port",
-        "description": "A local SSH forward can make a remote service available on your laptop—but the local listening...",
+        "id": "currents-d6c58d45-d2b6-5b8b-ac7c-9d982a8b0408",
+        "title": "Why B2B Outreach Domains Break at 10 SPF Lookups and 5% Hard Bounces: An Engineering Field Guide",
+        "description": "A worked RFC 7208 SPF lookup trace, DMARC alignment failure matrix, and first-touch hard-bounce calculation for multi-step B2B email sequences.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:16.000Z",
-        "url": "https://dev.to/__3381495fd2b/ssh-local-port-forwarding-bind-to-loopback-to-avoid-exposing-the-port-519c",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2x5xk1mpldpp9suq5m75.png",
+        "publishedAt": "2026-12-07T02:42:14.000Z",
+        "url": "https://dev.to/hugo_he_0c888c1cee716bc47/why-b2b-outreach-domains-break-at-10-spf-lookups-and-5-hard-bounces-an-engineering-field-guide-b8c",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fltu47xmrhupg761pe64g.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1182,14 +1219,14 @@
         ]
       },
       {
-        "id": "currents-7c32db51-00b3-5269-a4cd-a6bf322bbbe8",
-        "title": "Go Signup Evidence for Transactional Email API and SMTP Relay Migration",
-        "description": "Use an auditable delivery ledger when replacing an SMTP relay with a transactional email API for...",
+        "id": "currents-889d8ae0-c921-5efd-9602-cc9fd76fb4e7",
+        "title": "Own or Rent the GPUs: What Seven Reference Architectures Say",
+        "description": "Seven published reference architectures, priced the same way: owning the reasoning node costs about half to nearly all of the cloud commitment.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:08.000Z",
-        "url": "https://dev.to/rhettfletcher9678/go-signup-evidence-for-transactional-email-api-and-smtp-relay-migration-1dk8",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6zo2dp2nmukpbhiw2ve.png",
+        "publishedAt": "2026-12-07T02:41:43.000Z",
+        "url": "https://dev.to/umar_bilal_fd6e1f54398cec/own-or-rent-the-gpus-what-seven-reference-architectures-say-3oe3",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodeatoms.ai%2Fblog%2Fown-or-rent-the-gpus%2Fracks.jpg",
         "categories": [
           "Top",
           "U.S.",
@@ -1198,30 +1235,14 @@
         ]
       },
       {
-        "id": "currents-f3feb6ee-f5e1-5ee5-87a0-2f1041433e0a",
-        "title": "How to find expired signed URLs (S3, CloudFront, GCS) in your pages, emails and docs before customers hit AccessDenied",
-        "description": "A presigned S3, CloudFront or GCS URL works until it does not, and a link checker that only looks at today's status will miss the ones that expire tomorrow or next week. A Python script that parses expiry from the query string, without printing the signature, so you can fix the link before customers...",
+        "id": "currents-2b6762cb-d9ac-58b7-9c34-455c21086b43",
+        "title": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly.",
+        "description": "I Backtested My Own Trading Rules on 11 Years of Data. They Lost Cleanly. TL;DR: I built...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:18:27.000Z",
-        "url": "https://dev.to/linkbruno/how-to-find-expired-signed-urls-s3-cloudfront-gcs-in-your-pages-emails-and-docs-before-3ckg",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2wde0yhy5g6ndodl6va2.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-1a4bedae-7008-5abe-b68c-a06e944f1c1d",
-        "title": "Retiring an API version or a microservice? A 12-point checklist so every public URL and docs link keeps working",
-        "description": "Turning off an old API version or a microservice is a link problem as much as a code problem: SDKs, docs, webhooks, bookmarks, and status-page samples all still point at what you are about to delete. A 12-point checklist so retirement does not show up as a week of 404s.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:17:39.000Z",
-        "url": "https://dev.to/linkbruno/retiring-an-api-version-or-a-microservice-a-12-point-checklist-so-every-public-url-and-docs-link-5gjk",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0q2n2ry4u4zaxd7t7k53.png",
+        "publishedAt": "2026-12-07T02:41:30.000Z",
+        "url": "https://dev.to/fujikophd/i-backtested-my-own-trading-rules-on-11-years-of-data-they-lost-cleanly-4lpj",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj9xb7rybyk7eo767eb42.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1230,14 +1251,14 @@
         ]
       },
       {
-        "id": "currents-8a7c182a-00fc-5e3e-8f39-9aba9b8b7ac4",
-        "title": "What if you could build a full-stack, responsive web app in Go, with no Node.js, no bundler and no JavaScript framework?",
-        "description": "That's the idea behind GoVex, an experimental Go-first framework I've been building. You write...",
+        "id": "currents-29f7c150-13ad-527f-b775-5b6c308c6c04",
+        "title": "How to Compare Two Floor Plan DXFs with Python",
+        "description": "Both DXF diffs showed 86 lines added or removed. In one, the walls were exactly where I'd left them....",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:16:17.000Z",
-        "url": "https://dev.to/newoxanamerym/what-if-you-could-build-a-full-stack-responsive-web-app-in-go-with-no-nodejs-no-bundler-and-no-1m07",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkqu0y7pbhc8snt3b06jw.png",
+        "publishedAt": "2026-12-07T02:40:10.000Z",
+        "url": "https://dev.to/yu_xiao_5a7924622fb3799ce/how-to-compare-two-floor-plan-dxfs-with-python-4g4n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc1abgebepbsfykek8guq.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1246,14 +1267,126 @@
         ]
       },
       {
-        "id": "currents-56220209-683e-5a6e-9c9f-8000b4fc5113",
-        "title": "How to fix 413 Request Entity Too Large: nginx, the load balancer, Cloudflare, and the hidden limit that only fails on file uploads",
-        "description": "A 413 usually means some hop in front of your app rejected the request body — and the hop that rejected it is often not the one whose config you just edited. How to find which layer returned 413, which limit actually fired, and how to raise it without opening the door to huge-request denial of servi...",
+        "id": "currents-486ccaab-81fd-5846-97ed-c45a524b2810",
+        "title": "RSA-1024 risks: where enterprises should find and replace legacy keys",
+        "description": "TMGS reviews GPU-assisted factoring records, the risks to legacy RSA-1024 keys, and practical steps for enterprise migration.",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-06T21:15:45.000Z",
-        "url": "https://dev.to/upordownonline/how-to-fix-413-request-entity-too-large-nginx-the-load-balancer-cloudflare-and-the-hidden-limit-4ip3",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55gamfcag30f071ikye8.png",
+        "publishedAt": "2026-12-07T02:40:01.000Z",
+        "url": "https://dev.to/tmgsvn/rsa-1024-risks-where-enterprises-should-find-and-replace-legacy-keys-2dbk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftmgs.vn%2Fbe-api%2Ffile%2F110f5b14db1384aa9a2c5d7f7a150dcf.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-651ab19e-9ffa-5249-9bda-0a88f4231ab9",
+        "title": "Three AIs, One Relay, 3.5 Days: How I Shipped My First iPhone Game Alone",
+        "description": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:39:01.000Z",
+        "url": "https://dev.to/mork_studio/three-ais-one-relay-35-days-how-i-shipped-my-first-iphone-game-alone-2hb4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02g4p0mpva18w7u1myex.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-205c3a63-21a2-5cee-a871-c7cf3d090168",
+        "title": "2026 Tenant Offboarding: Revoke API Keys Before Data Erasure (Accurate Metered Invoices)",
+        "description": "Revoke the tenant's API key before deleting user data. For a B2B SaaS product that meters usage per...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:24.000Z",
+        "url": "https://dev.to/felixhoffmann556/2026-tenant-offboarding-revoke-api-keys-before-data-erasure-accurate-metered-invoices-49le",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frmas8dkbacbiu1977c03.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-83ac030e-0aba-5032-9d9a-717d4fa2cea7",
+        "title": "Fix HTTP 429 Errors From Tunnel Rate and Transfer Limits",
+        "description": "Local tunnels let live webhooks, mobile devices and third-party services reach an app running on...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:38:11.000Z",
+        "url": "https://dev.to/instawormhole/fix-http-429-errors-from-tunnel-rate-and-transfer-limits-gj0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6yy787pzhcwtmr3s80ea.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-73bf2780-64de-5b00-9882-ebe65b2083fd",
+        "title": "How I Built a $0/Month Static US Siding Cost Calculator with Astro 5, Tailwind v4 & Decoupled JSON",
+        "description": "When building niche residential cost calculators, most websites either ship bloated WordPress...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/sidingplanner/how-i-built-a-0month-static-us-siding-cost-calculator-with-astro-5-tailwind-v4-decoupled-json-4lbh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frx7awsjz4e2dh93te5ct.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-bd62b210-bd70-520e-9703-eac5773efc8d",
+        "title": "How to Stop OpenClaw & LangChain Agents From Burning $2,300 Overnight (1-Line HTTP 429 Circuit Breaker)",
+        "description": "If you've spent five minutes on r/AI_Agents or r/LangChain lately, you've seen the same horror story...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:37:58.000Z",
+        "url": "https://dev.to/mingyang_chen_0896a931a2c/how-to-stop-openclaw-langchain-agents-from-burning-2300-overnight-1-line-http-429-circuit-6b0",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fboae4r703wkt73y30ldq.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-ce3cbb05-b7fe-5883-991f-eae44f5deaa8",
+        "title": "I built a network where your coding agent works on real projects — and every project has 90 days to make money",
+        "description": "I'm Rubén, a developer from Argentina. For the last few months I've been building Manada (\"manada\"...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-07T02:41:45.000Z",
+        "url": "https://dev.to/devpala/i-built-a-network-where-your-coding-agent-works-on-real-projects-and-every-project-has-90-days-to-269k",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2fccyd8dd1mlm5y4kpen.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-78258eaf-eb65-5178-b99e-93c220a3524b",
+        "title": "xMas Performance Challenge by CodSpeed",
+        "description": "Spend December making open source faster. Jump into the challenge anytime, ship optimizations and win $20,000 in total prizes.",
+        "publisher": "Codspeed",
+        "publisherDomain": "xmas.codspeed.io",
+        "publishedAt": "2026-12-07T02:37:07.000Z",
+        "url": "https://xmas.codspeed.io/",
+        "imageUrl": "https://xmas.codspeed.io/og-image.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1264,208 +1397,208 @@
     ],
     "Sports": [
       {
-        "id": "currents-91af4233-4547-53eb-8224-45fa53aaeb39",
-        "title": "Trump hits two incredible flukes in snooker final",
-        "description": "Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Championship final against Wu Yize.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-06T20:52:19.000Z",
-        "url": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss",
+        "id": "currents-ed6014d7-f254-56a2-9266-f3ebe5304752",
+        "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
+        "description": "ISLAMABAD (AP) — When the Iran war began, garment factory owner Mahmud Hasan Khan watched as the businesses around him began to lose steam — literally.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-07T02:00:47.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2026/12/06/hurt-by-the-iran-war-bangladeshs-colossal-clothing-industry-pushes-for-solar-energy",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/11/6b1613358814a491e9fd7caejpeg.jpg?w=1600",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-83af3f60-1a51-5c6f-9187-a9945c74226a",
-        "title": "NFL superstar Gibbs carted off the field after brutal four-man tackle",
-        "description": "The running back, who is in the hunt for the NFL's Most Valuable Player award after another stunning season, saw his leg caught under a rival player against the Atlanta Falcons.",
+        "id": "currents-346e9ff1-fc90-5b3e-ae9a-a3fba9262080",
+        "title": "Ex-WWE wrestler 'ill but stable' after being hospitalized in London",
+        "description": "The family of former WWE wrestler Eugene provided an update on his condition after he was hospitalized suddenly in the UK with an undisclosed severe illness.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-06T21:03:09.000Z",
-        "url": "https://www.dailymail.com/sport/nfl/article-16349575/NFL-superstar-Jahmyr-Gibbs-carted-field-brutal-four-man-tackle-Falcons.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/06/20/112935501-0-image-m-9_1796590166960.jpg",
+        "publishedAt": "2026-12-07T01:38:13.000Z",
+        "url": "https://www.dailymail.com/sport/wwe/article-16349247/nick-dinsmore-eugene-hospital-london.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/07/01/112712075-0-image-m-11_1796607317830.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-892d51e6-87a8-52a1-805c-7fc93a79a0e8",
-        "title": "Harpring's first career double-double helps No. 24 UNC women get past Elon 78-75",
-        "description": "CHAPEL HILL, N.C. (AP) — Kate Harpring scored 19 points and grabbed 10 rebounds to help the No. 24 North Carolina women outlast Elon on Sunday.",
+        "id": "currents-c9d29ab0-a0f9-5711-9d91-b4344fe3f8d9",
+        "title": "ISL 2026-27: Chennaiyin FC Beat NorthEast United 3-1 To Move Into ISL Top Four",
+        "description": "Chennaiyin FC defeated NorthEast United 3-1 in Guwahati as Madih Talal provided two assists. The Marina Machans extended their unbeaten run to five matches and climbed to fourth in the ISL 2026-27 standings.",
+        "publisher": "Mykhel",
+        "publisherDomain": "mykhel.com",
+        "publishedAt": "2026-12-07T02:15:24.000Z",
+        "url": "https://www.mykhel.com/football/isl-2026-27-chennaiyin-fc-beat-northeast-united-3-1-to-move-into-isl-top-four-461037.html",
+        "imageUrl": "https://images.mykhel.com/img/2026/12/madih-talal-vs-neufc-61391796587278.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-9ec46f19-420f-5f22-a460-1c3b991ddf7c",
+        "title": "TOP 10 PLAYERS: Athletic Club 1-1 Real Madrid",
+        "description": "Another bleak display in LaLiga",
+        "publisher": "Managingmadrid",
+        "publisherDomain": "managingmadrid.com",
+        "publishedAt": "2026-12-07T01:54:15.000Z",
+        "url": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116358/top-10-players-athletic-club-1-1-real-madrid",
+        "imageUrl": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/12/gettyimages-2308546473.jpg?quality=90&strip=all&crop=0%2C14.988146654373%2C100%2C70.023706691254&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-5b4687ff-410e-5934-8063-9004abbf0d67",
+        "title": "Josh Allen's struggles continue as the Bills' winning streak is halted by the Patriots",
+        "description": "FOXBOROUGH, Mass. (AP) — Josh Allen is nearly automatic when the Buffalo Bills call for a quarterback sneak, particularly near the goal line.",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T21:22:55.000Z",
-        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/06/harprings-first-career-double-double-helps-no-24-unc-women-get-past-elon-78-75",
+        "publishedAt": "2026-12-07T02:27:30.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/06/josh-allens-struggles-continue-as-the-bills-winning-streak-is-halted-by-the-patriots",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/11/6b1619898814a491e9fd8214jpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-68941ea0-f162-58c3-ba86-326b4ffce2a7",
+        "title": "Australia players prepare for possible boos from home fans in Perth",
+        "description": "Sandpapergate has returned to headlines after Usman Khawaja’s book was released.",
+        "publisher": "Nzherald",
+        "publisherDomain": "nzherald.co.nz",
+        "publishedAt": "2026-12-07T01:54:06.000Z",
+        "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/sandpapergate-fallout-australia-expect-boos-from-own-fans-in-new-zealand-test/J7727RDZNZE7DMYGJ3DKOVJGGY",
+        "imageUrl": "https://www.nzherald.co.nz/resizer/v2/FIMHS3EZGRA25PCWCQEZOT737Q.jpg?auth=48475477167294583c8e20715b117948d4a51473b4f490c3876edff9f49f0c87&width=1200&height=675&quality=70&focal=1079%2C403&smart=false",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-f537196a-4603-568f-be16-7640c74f6a3a",
+        "title": "Thomas Müller, Ryan Gauld help Whitecaps beat Earthquakes 4-2, advance to conference finals",
+        "description": "VANCOUVER, British Columbia (AP) — Thomas Müller scored two goals, Ryan Gauld added a goal and three assists and the Vancouver Whitecaps beat San Jose 4-2 on Sunday to eliminate the Earthquakes from the MLS Cup playoffs.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-07T01:52:52.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/soccer/2026/12/06/thomas-muller-ryan-gauld-help-whitecaps-beat-earthquakes-4-2-advance-to-conference-finals",
         "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-c2831262-68f2-5029-9746-4a5776c66e90",
-        "title": "Tiger Woods reacts to coming last at Hero World Challenge",
-        "description": "The 50-year-old ended his comeback event with a three-over-par round in the Bahamas.",
-        "publisher": "The42",
-        "publisherDomain": "the42.ie",
-        "publishedAt": "2026-12-06T21:17:23.000Z",
-        "url": "https://www.the42.ie/tiger-woods-reacts-to-coming-last-at-hero-world-challenge-7250037-Dec2026",
-        "imageUrl": "https://img2.thejournal.ie/article/7250037/river/?height=400&version=7250039",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-33d0579e-a684-577e-836a-5392c97159c3",
-        "title": "Usher celebrates as his cheerleader daughter, 6, performs on the field",
-        "description": "R&B icon and Atlanta native Usher Raymond played the role of proud father on Sunday before a game between the Atlanta Falcons and the Detroit Lions.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-06T20:43:03.000Z",
-        "url": "https://www.dailymail.com/sport/nfl/article-16349447/usher-daughter-cheerleader-atlanta-falcons-lions.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/06/20/112935419-0-image-m-24_1796589589586.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-512e3337-ccf3-51e9-84d7-6b477e7dd8e8",
-        "title": "Blakes scores 26 points, No. 13 Vanderbilt women use 32-0 run to overwhelm South Alabama 83-39",
-        "description": "NASHVILLE, Tenn. (AP) — Mikayla Blakes scored 26 points, and the No. 13 Vanderbilt women used a 32-0 run to overwhelm South Alabama 83-39 on Sunday.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T21:21:25.000Z",
-        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/06/blakes-scores-26-points-no-13-vanderbilt-women-use-32-0-run-to-overwhelm-south-alabama-83-39",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-5e55e7a2-6524-55a8-81f0-15352cba2f2b",
-        "title": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
-        "description": "NASHVILLE, Tenn. (AP) — Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating Washington 27-20 Sunday to dent the Commanders",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T21:15:36.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/06/cam-ward-sparks-titans-with-an-83-yard-td-on-first-play-in-a-27-20-win-over-commanders",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/11/6b15d06b8814a491e9fd2a24jpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-e325057d-738f-5d45-93ff-1b67b5b79099",
-        "title": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
-        "description": "EAST RUTHERFORD, N.J. (AP) — Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the verge of clinching a playoff spot by defeating the New York Giants 33-23 on Sunday.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T21:14:14.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/06/brock-purdy-throws-4-td-passes-as-the-49ers-pull-away-from-the-giants-33-23",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/11/6b15d018dbdd855fc9f71e13jpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-ae7ed43d-6297-53db-88b0-5491dcd30240",
-        "title": "BYU opens as first CFP home underdog at sportsbooks",
-        "description": "While Curt Cignetti didn't get the home game he expected, oddsmakers say Big Ten champ Indiana is still the favorite in its first-round CFP test at BYU.",
+        "id": "currents-4426c64f-31db-551c-b361-9f2cec2805e3",
+        "title": "Bruce Bochy, Dusty Baker elected to baseball's Hall of Fame",
+        "description": "Bruce Bochy and Dusty Baker were voted into the Hall of Fame by the contemporary era committee on Sunday.",
         "publisher": "ESPN",
         "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-06T21:07:14.000Z",
-        "url": "https://www.espn.com/sports-betting/story/_/id/50706569/byu-opens-first-cfp-home-underdog-sportsbooks",
-        "imageUrl": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0924%2Fr1066248_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-07T01:52:11.000Z",
+        "url": "https://www.espn.com/mlb/story/_/id/50710001/bruce-bochy-dusty-baker-elected-baseball-hall-fame",
+        "imageUrl": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F0427%2Fr693176_1296x729_16%2D9.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-027b45bd-d637-5f41-ae0f-7ec086577f9d",
-        "title": "Tiger Woods finishes 72 holes for the first time since the 2024 Masters. He never broke par",
-        "description": "NASSAU, Bahamas (AP) — Tiger Woods left the Hero World Challenge looking like someone who won",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T21:02:07.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/golf/2026/12/06/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-he-never-broke-par",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/11/6b15cd408814a491e9fd2630jpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-76932209-25eb-542b-98c5-75619505191e",
-        "title": "Browns' Carson Schwesinger carted off after hurting ankle vs. Bengals",
-        "description": "Browns linebacker Carson Schwesinger was carted off the field in the third quarter of Sunday's game against the Bengals with a right ankle injury.",
+        "id": "currents-c0e6ad67-2b85-50da-8baf-cb72a0e4f6d3",
+        "title": "UCLA's Dodd exits NCAA men's water polo title game after apparent medical event",
+        "description": "Two-time national champion Ryder Dodd was pulled from the pool by his UCLA teammates after an apparent medical event on Sunday during the NCAA men's water polo title game against Cal, but a UCLA spokesperson told ESPN that Ryder is alert and responsive.",
         "publisher": "ESPN",
         "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-06T20:59:17.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
-        "imageUrl": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756508_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-07T01:34:49.000Z",
+        "url": "https://www.espn.com/college-sports/story/_/id/50709787/ucla-dodd-exits-water-polo-title-game-apparent-medical-event",
+        "imageUrl": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756658_1296x729_16%2D9.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-25a33a97-7ab1-5a74-b002-03af8d8d4105",
-        "title": "Mikel Arteta staying positive as Arsenal draw streak extends at Spurs",
-        "description": "Mikel Arteta says Arsenal remain positive after a 1-1 draw at Tottenham extends their Premier League winless run. Read more at straitstimes.com.",
-        "publisher": "Straitstimes",
-        "publisherDomain": "straitstimes.com",
-        "publishedAt": "2026-12-06T20:58:40.000Z",
-        "url": "https://www.straitstimes.com/sport/football/mikel-arteta-staying-positive-as-arsenal-draw-streak-extends-at-spurs",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/8b8a41f95a224577dcf67ebba9cf8b8da0e5e62176889f968e04f2179445260d?t=og",
+        "id": "currents-f156e1f3-9eab-56b5-a43c-c93f50cc2f5d",
+        "title": "Five Bullet Points From Real Madrid’s Draw Vs Athletic Club",
+        "description": "A new post-match series. 22nd edition.",
+        "publisher": "Managingmadrid",
+        "publisherDomain": "managingmadrid.com",
+        "publishedAt": "2026-12-07T01:34:49.000Z",
+        "url": "https://www.managingmadrid.com/kiyans-observations/116352/five-bullet-points-from-real-madrids-draw-vs-athletic-club",
+        "imageUrl": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/12/gettyimages-2308550803.jpg?quality=90&strip=all&crop=0%2C10.736680708115%2C100%2C78.52663858377&w=1200",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-c762244c-ac8b-5688-80a9-4163cda5c017",
-        "title": "Browns linebacker Carson Schwesinger leaves with right ankle injury",
-        "description": "CLEVELAND (AP) — Carson Schwesinger was carted off with a right ankle injury late in the third quarter of the Cleveland Browns game against the Cincinnati Bengals on Sunday.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T20:57:21.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/06/browns-linebacker-carson-schwesinger-leaves-with-right-ankle-injury",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
+        "id": "currents-9e2212ae-048b-5f06-b5b6-dbba473444e4",
+        "title": "Soccer-Diallo vows to restore trust and transparency in FIFA presidential bid",
+        "description": "BELFAST, Dec 6 (Reuters) - French Football Federation president Philippe Diallo said FIFA was facing a crisis of confidence and pledged to restore trust, transparency and accountability as he outlined his campaign for the presidency of world soccer's governing body.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T01:32:11.000Z",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/07/soccer-diallo-vows-to-restore-trust-and-transparency-in-fifa-presidential-bid",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249678.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-409c6520-ba6d-55bd-98fb-3df1b5b6ef3e",
-        "title": "Aussie pair make ‘insane’ history with complete set of gold medals",
-        "description": "A veteran ‘completed swimming’ before his star teammate achieved what no one had ever done before.",
-        "publisher": "7news",
-        "publisherDomain": "7news.com.au",
-        "publishedAt": "2026-12-06T20:56:17.000Z",
-        "url": "https://7news.com.au/sport/swimming/aussie-pair-cam-mcevoy-and-lani-pallister-make-swimming-history-with-complete-set-of-gold-medals-c-23260818",
-        "imageUrl": "https://images.7news.com.au/publication/C-23260818/41e460a4be75ae4a14d44939c0678d6bd84a707f-16x9-x0y0w1280h720.jpg?imwidth=1200",
+        "id": "currents-ab82fddb-b5e0-5bb7-a791-ccbf9ca843f8",
+        "title": "Soccer-Lazio fight back to draw with Atalanta and extend Serie A lead",
+        "description": "Dec 6 (Reuters) - Serie A leaders Lazio recovered from two goals down to draw 2-2 with Atalanta on Sunday, holding on with 10 men to move three points clear at the top of the table.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T01:32:11.000Z",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/07/soccer-lazio-fight-back-to-draw-with-atalanta-and-extend-serie-a-lead",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249668.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-dac1eab7-8be7-5427-9796-a6f1919d47e4",
-        "title": "Tottenham are 'building the soul' of the club - Roberto De Zerbi",
-        "description": "Roberto De Zerbi has said Tottenham are \"building the soul\" of the club after a spirited 1-1 draw against Arsenal on Sunday.",
-        "publisher": "Espn",
-        "publisherDomain": "espn.in",
-        "publishedAt": "2026-12-06T20:53:31.000Z",
-        "url": "https://www.espn.in/football/story/_/id/50705880/roberto-de-zerbi-tottenham-arsenal-premier-league",
-        "imageUrl": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756461_1296x729_16%2D9.jpg",
+        "id": "currents-c1183d66-b377-5687-aec6-3f4280513752",
+        "title": "Motor racing-No win in 2026, but Piastri ends the season on a high",
+        "description": "ABU DHABI, Dec 6 (Reuters) - Oscar Piastri wrapped up his Formula One season without a win, after challenging for the title last year, but the McLaren driver was buoyed by second place in Sunday's final race under the floodlights in Abu Dhabi.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T01:32:11.000Z",
+        "url": "https://www.thestar.com.my/sport/motorsport/2026/12/07/motor-racing-no-win-in-2026-but-piastri-ends-the-season-on-a-high",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249670.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-38a65c96-7ceb-503b-8f77-4c85ea9b68eb",
-        "title": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
-        "description": "WASHINGTON (AP) — The U.S. military said Sunday that an F-16 fighter jet went down in the Middle East two days ago after “incorrect targeting” by another American aircraft and the pilot made an emergency ejection.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-06T20:49:49.000Z",
-        "url": "https://www.winnipegfreepress.com/world/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
+        "id": "currents-d94b65b7-3432-5d9f-b45a-f7c48aa1bdf9",
+        "title": "Yee Hern-Vannee a wee call away from treble after saving seven match points in final",
+        "description": "PETALING JAYA: Sometimes you may give it your all, but the result is still out of your hands.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T01:32:11.000Z",
+        "url": "https://www.thestar.com.my/sport/badminton/2026/12/07/yee-hern-vannee-awee-call-away-from-treble-after-saving-seven-match-points-in-final",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249800.JPG",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-f65b6773-6fbb-56e9-a232-7bb403ad7bd9",
+        "title": "Soccer-Late Hojbjerg strike sends Marseille up to second in Ligue 1",
+        "description": "MARSEILLE, France, Dec 6 (Reuters) - A long-range strike from Pierre-Emile Hojbjerg handed Olympique de Marseille a last-gasp 1-0 victory over Nice in stoppage time on Sunday and lifted them to second place in Ligue 1.",
+        "publisher": "Com",
+        "publisherDomain": "thestar.com.my",
+        "publishedAt": "2026-12-07T01:32:11.000Z",
+        "url": "https://www.thestar.com.my/sport/football/2026/12/07/soccer-late-hojbjerg-strike-sends-marseille-up-to-second-in-ligue-1",
+        "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/07/4249682.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-140a338c-45ef-5d2f-804c-85ef0325b778",
+        "title": "No.21 Ole Miss to face No.12 USC in Las Vegas Bowl",
+        "description": "OXFORD, Miss. – The No. 21 Ole Miss football program has accepted an invitation to play in the Las Vegas Bowl in Las Vegas, Nevada and Allegiant Stadium on December 31 against the No. 12 USC Trojans. The game will kickoff at 2:45 p.m. CT and be broadcast on ESPN. Ticket requests are available now HE...",
+        "publisher": "Wreg",
+        "publisherDomain": "wreg.com",
+        "publishedAt": "2026-12-07T02:05:51.000Z",
+        "url": "https://wreg.com/sports/no-21-ole-miss-to-face-no-12-usc-in-las-vegas-bowl",
         "categories": [
           "Sports"
         ]
@@ -1473,208 +1606,208 @@
     ],
     "Entertainment": [
       {
-        "id": "currents-d2581dee-ba9d-51f9-9987-dc747bb7d3a9",
-        "title": "'90s child star unrecognizable after being pressured into nose job",
-        "description": "The 45-year-old entertainer unveiled the behind-the-scenes reality of the entertainment world on a recent episode of her podcast, We're Still Here, Babe.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-06T20:50:11.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16349147/1990s-Nickelodeon-Natanya-Ross-unrecognizable-plastic-surgery.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/06/18/112933911-0-image-m-32_1796581770637.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-1a28a4ff-1ef3-58ab-b765-cab7527fb1cd",
-        "title": "The 3 Best Movies to Watch on Hulu This Week",
-        "description": "The movies to check out on Hulu this week include some holiday classics and a major Robert Pattinson flick.",
-        "publisher": "Thewrap",
-        "publisherDomain": "thewrap.com",
-        "publishedAt": "2026-12-06T21:00:00.000Z",
-        "url": "https://www.thewrap.com/culture-lifestyle/culture/3-best-movies-to-watch-hulu-this-week-dec-6-12",
-        "imageUrl": "https://www.thewrap.com/wp-content/uploads/2026/12/mickey-17.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-efbcfbbf-d71c-5854-9d53-01f275e79cac",
-        "title": "After Buffett, Greg Abel’s Strategy for Berkshire’s $352 Billion Takes Shape",
-        "description": "Warren Buffett’s death puts Berkshire Hathaway CEO Greg Abel’s decisions about the company’s cash in the spotlight. Abel had already accelerated buybacks, with Berkshire spending $9.6 billion on it…",
-        "publisher": "Observer",
-        "publisherDomain": "observer.com",
-        "publishedAt": "2026-12-06T20:43:39.000Z",
-        "url": "https://observer.com/2026/12/after-buffett-greg-abels-strategy-for-berkshires-352-billion-takes-shape",
-        "imageUrl": "https://observer.com/wp-content/uploads/sites/2/2026/12/GettyImages-2285267314.jpg?quality=80",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-86d235fc-af95-5a65-b4a9-f4c446737b16",
-        "title": "Fired 'Home Alone' Actor Said Director Chris Columbus Never Apologized",
-        "description": "Daniel Roebuck -- the actor who originally was cast in the part of Marv in \"Home Alone -- said Chris Columbus never called to apologize to him over harsh comments about his firing ... despite what the director's son has claimed.",
-        "publisher": "Tmz",
-        "publisherDomain": "tmz.com",
-        "publishedAt": "2026-12-06T20:35:44.000Z",
-        "url": "https://www.tmz.com/2026/12/06/daniel-roebuck-says-chris-columbus-never-apologized",
-        "imageUrl": "https://imagez.tmz.com/image/7e/16by9/2026/12/06/7eb5808ddda04d4d8d94e874ff924b2f_xl.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-9e105f75-5ef1-5b9e-b2fb-161e8ab01c3d",
-        "title": "40 White Elephant Gifts So Good, Everyone Will Want To Steal Them",
-        "description": "Britney Spears oracle cards, Junie B. Jones mugs, and a Taylor Swift wedding sticker dress-up book — there will be full-on brawls over these gifts.",
+        "id": "currents-f6726e06-4f20-5f4c-ab8e-5272bc68f709",
+        "title": "23 Times Celebrities Revealed Surprisingly Intimate Facts About Themselves On “Good Hang With Amy Poehler”",
+        "description": "\"It makes me want to cry thinking about it.\"",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-06T20:31:02.000Z",
-        "url": "https://www.buzzfeed.com/jordanagrigs/white-elephant-gifts-everyone-will-want-to-steal",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/01/10/thumb/vubfYnfqW.jpg?crop=3000:1571;0,2%26downsize=1250:*",
+        "publishedAt": "2026-12-07T02:31:03.000Z",
+        "url": "https://www.buzzfeed.com/kayseydavis/celebrities-confessions-good-hang-podcast-amy-poehler",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/02/15/thumb/9hhjfBOKB.jpg?crop=2999:1570;0,2%26downsize=1250:*",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-f024b037-6bb4-59e0-83ff-ab1c856d7b8c",
+        "title": "Marshals Boss Explains Kayce's Romantic Twist In Fall Finale: 'He Was Surprised By It, But...'",
+        "description": "Marshals showrunner Spencer Hudnut breaks down several surprising romantic developments in Sunday's fall finale, telling TVLine what to expect in 2027.",
+        "publisher": "Tvline",
+        "publisherDomain": "tvline.com",
+        "publishedAt": "2026-12-07T02:30:00.000Z",
+        "url": "https://www.tvline.com/2337333/marshals-season-2-episode-9-ending-explained-kayce-shelby-kiss",
+        "imageUrl": "https://www.tvline.com/img/gallery/marshals-season-2-fall-finale-post-mortem/l-intro-1796580928.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-2654d912-9de5-561d-b9c7-bc5b42bfbfec",
-        "title": "‘Who Is the boss?’ Zelensky questions Trump’s approach to Putin after G20 snub",
-        "description": "The G20 summit is scheduled to take place from December 14 to 15 in Miami, Florida, though President Vladimir Putin will not attend. Foreign Minister Sergei Lavrov will lead Russia's delegation instead",
-        "publisher": "Meaww",
-        "publisherDomain": "news.meaww.com",
-        "publishedAt": "2026-12-06T20:25:06.000Z",
-        "url": "https://news.meaww.com/who-is-the-boss-zelensky-questions-trumps-approach-to-putin-after-g20-snub",
-        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1796587783616_0d486d2b7cf8.jpg_1200_630",
+        "id": "currents-0cf983d1-f39d-59d4-b147-ff0d9316fd63",
+        "title": "'I am absolutely fine': 'Megasandesam' actor Rajashri Nair reacts to death hoax; mistaken identity causes confusion online",
+        "description": "View this post on Instagram A post shared by Rajshri Nair (@rajshrinair.official)",
+        "publisher": "Indiatimes",
+        "publisherDomain": "timesofindia.indiatimes.com",
+        "publishedAt": "2026-12-07T02:21:31.000Z",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-am-absolutely-fine-megasandesam-actor-rajashri-nair-reacts-to-death-hoax-mistaken-identity-causes-confusion-online/articleshow/136512631.cms",
+        "imageUrl": "https://static.toiimg.com/thumb/msid-136512649,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-65120764-0b92-52f5-ad67-bef64dba931c",
-        "title": "'SNL' cold open takes on Jensen Huang hearing in Kate McKinnon's surprise return",
-        "description": "Kate McKinnon is back on \"SNL\", making a surprise return to play Elizabeth Warren in the show's latest cold open skewering Jensen Huang.",
-        "publisher": "Flipboard",
-        "publisherDomain": "flipboard.com",
-        "publishedAt": "2026-12-06T20:24:24.000Z",
-        "url": "https://flipboard.com/article/https%3A%2F%2Fflipboard.com%2Fvideo%2Fusa-today%2F5152394aa1",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/06/USAT/93116714007-nup-212488-00001.JPG?crop=375,666,x400,y0",
+        "id": "currents-aff7976a-588c-57e2-a87f-4b693d46709b",
+        "title": "14-year-old dead, three juveniles flee after crash in West Philadelphia",
+        "description": "The fatal crash happened at the intersection of South 49th Street and Cedar Avenue just before 6 p.m. Sunday.",
+        "publisher": "6abc",
+        "publisherDomain": "6abc.com",
+        "publishedAt": "2026-12-07T02:19:14.000Z",
+        "url": "https://6abc.com/post/14-year-old-dead-juveniles-flee-crash-west-philadelphia/20126550",
+        "imageUrl": "https://cdn.abcotvs.com/dip/images/15938261_022025-wpvi-police-lights-generic-img.jpg?w=1600",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-aac10d60-43c2-5061-907b-a2866a3c7a97",
-        "title": "Taylor Swift Makes Appearance at 'Toy Story 5' Q&A Amid Pregnancy Rumors",
-        "description": "Taylor Swift is stepping out for an appearance at a Q&A for \"Toy Story 5\" as she has fans convinced she's expecting.",
-        "publisher": "Tmz",
-        "publisherDomain": "tmz.com",
-        "publishedAt": "2026-12-06T20:22:52.000Z",
-        "url": "https://www.tmz.com/2026/12/06/taylor-swift-at-toy-story-5-event",
-        "imageUrl": "https://imagez.tmz.com/image/d6/16by9/2026/12/06/d6de7cc4141c4cd3b1f76f2a7bc7fddf_xl.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-a2175b27-82aa-59ec-a287-70f7c59e3d91",
-        "title": "Build A Winter Cheese Board And Plan A Party To Reveal Your Holiday Cocktail",
-        "description": "The cranberries may not get eaten, but they totally add to the aesthetic.",
+        "id": "currents-56c5f255-2a24-5784-8303-2d041a9d2a74",
+        "title": "Been Wearing Your Comfort Bra For Wayyyy Too Long? Here Are 25 New Options From Amazon",
+        "description": "Because your go-to bra is one tumble dry away from fully falling apart.",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-06T20:21:02.000Z",
-        "url": "https://www.buzzfeed.com/nastyorca6482/build-a-winter-cheese-board-and-well-reveal-your-holiday-coc",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/12/thumb/VNlBolSdh.jpg?crop=1250:654;0,156%26downsize=1250:*",
+        "publishedAt": "2026-12-07T02:31:02.000Z",
+        "url": "https://www.buzzfeed.com/emmagkershaw/been-wearing-your-comfort-bra-for-wayyyy-too-long-an",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2025-11/22/21/thumb/5CwkdqyTd.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-999cf5b4-7c30-55f1-9b30-ec3896a69043",
-        "title": "Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film — Specialty Box Office",
-        "description": "‘Josephine’, ‘Minotaur’, ‘Cameron Winter At Carnegie Hall’ concert film are standouts at the indie film box office with new doc 'Jane Elliot Against The World'.",
-        "publisher": "Deadline",
-        "publisherDomain": "deadline.com",
-        "publishedAt": "2026-12-06T20:15:00.000Z",
-        "url": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962",
-        "imageUrl": "https://deadline.com/wp-content/uploads/2026/08/Josephine-2.jpg?w=1024",
+        "id": "currents-b56348c1-9405-58f1-a70e-c4ec30b21523",
+        "title": "Build Your Dream Boyfriend And I'll Guess Your Soulmate's First Initial",
+        "description": "It's cuffing season, and now we've got a reason to get a BOYFRIEND!",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-07T02:21:02.000Z",
+        "url": "https://www.buzzfeed.com/gem758/build-your-dream-boyfriend-and-i-will-guess-your-soulmates-f",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/11/thumb/F0iDCIHV8.jpg?crop=1250:654;0,88%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-a8e95e4e-4de2-520b-ad8e-f7aa79ba1b0e",
-        "title": "Tom Hardy’s 2-Part Guy Ritchie Thriller Officially Makes a Streaming Comeback With Over 300 Million Views",
-        "description": "MobLand broke back into Nielsen's top 10 rankings for its second season finale.",
-        "publisher": "Movieweb",
-        "publisherDomain": "movieweb.com",
-        "publishedAt": "2026-12-06T20:13:09.000Z",
-        "url": "https://movieweb.com/mobland-tom-hardy-guy-ritchie-ratings",
-        "imageUrl": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/tom-hardy-in-the-crime-thriller-mobland.jpg?w=1600&h=900&fit=crop",
+        "id": "currents-5281a509-f879-5c22-bdd9-8af2b060fa34",
+        "title": "Shraddha Kapoor Breaks Down In Tears As Fans Praise Her Eetha Performance: 'Main Bahut Zyada...'",
+        "description": "Shraddha Kapoor was moved to tears after fans praised her performance in Eetha during a surprise visit to a Mumbai cinema hall.",
+        "publisher": "News18",
+        "publisherDomain": "news18.com",
+        "publishedAt": "2026-12-07T02:15:00.000Z",
+        "url": "https://www.news18.com/movies/bollywood/shraddha-kapoor-breaks-down-in-tears-as-fans-praise-her-eetha-performance-main-bahut-zyada-10455481.html",
+        "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/12/eetha-1-2026-12-991b718dab44a0e999741f23a7b4f6d2-1200x675.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-d9ff12e2-9571-5e2b-910a-f2551c0ed579",
-        "title": "Why Cammie Raleigh From 9-1-1: Nashville Looks So Familiar",
-        "description": "Actress Kimberly Williams-Paisley plays dispatcher Cammie Raleigh in \"9-1-1: Nashville.\" You may have seen her in \"According to Jim\" or \"Father of the Bride.\"",
+        "id": "currents-e4f19519-6060-5df5-860e-8dd30ec0aaaa",
+        "title": "Batman And Spider-Man Composer Danny Elfman Also Created This Iconic Cartoon Theme Song",
+        "description": "The onetime Oingo Boingo frontman's prolific career is arguably defined by a short, simple melody that's instantly recognizable to anyone who owns a television.",
         "publisher": "Tvline",
         "publisherDomain": "tvline.com",
-        "publishedAt": "2026-12-06T20:12:00.000Z",
-        "url": "https://www.tvline.com/2332255/cammie-raleigh-911-nashville-actress-kimberly-williams-paisley",
-        "imageUrl": "https://www.tvline.com/img/gallery/why-cammie-raleigh-from-9-1-1-nashville-looks-so-familiar/l-intro-1795795941.jpg",
+        "publishedAt": "2026-12-07T02:12:00.000Z",
+        "url": "https://www.tvline.com/2332180/batman-spider-man-compser-danny-elfman-cartoon-theme-song-the-simpsons",
+        "imageUrl": "https://www.tvline.com/img/gallery/batman-and-spider-man-composer-danny-elfman-also-created-this-iconic-cartoon-theme-song/l-intro-1796497621.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-0f7f3136-505b-53a0-8eb7-5737d19f5114",
-        "title": "The Dune: Part 3 Press Tour Is About the Hair",
-        "description": "Zendaya’s faux-hawk is the tip of the iceberg.",
-        "publisher": "Thecut",
-        "publisherDomain": "thecut.com",
-        "publishedAt": "2026-12-06T20:05:15.000Z",
-        "url": "https://www.thecut.com/article/zendaya-wore-a-faux-hawk-at-the-dune-3-premiere-in-berlin.html",
-        "imageUrl": "https://pyxis.nymag.com/v1/imgs/240/074/d63e4bd2d1f91ceb746d8a8bdce3eea9ba-florence-pugh-anya-taylor-joy-zendaya.1x.rsocial.w1200.jpg",
+        "id": "currents-da38d7fa-1956-5758-88d8-b64503d92c5e",
+        "title": "The Secret Lives of Mormon Wives’ Jen Affleck Gives Birth to 4th Baby With Zac Affleck Amid Divorce",
+        "description": "‘Secret Lives of Mormon Wives’ star Jen Affleck welcomed her fourth baby with Zac Affleck after filing for divorce",
+        "publisher": "Usmagazine",
+        "publisherDomain": "usmagazine.com",
+        "publishedAt": "2026-12-07T02:01:06.000Z",
+        "url": "https://www.usmagazine.com/celebrity-moms/news/jen-affleck-gives-birth-to-4th-baby-with-zac-amid-divorce",
+        "imageUrl": "https://www.usmagazine.com/wp-content/uploads/2026/12/SnapInsta-Jen-Affleck-Gives-Birth-to-Baby-No-4.jpg?crop=180px%2C586px%2C1226px%2C643px&resize=1200%2C630&quality=86&strip=all",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-8993fca3-798c-564b-b251-d0e23da2a0a4",
-        "title": "15 TV Shows To Watch If You Like Law & Order: SVU",
-        "description": "Looking for TV shows like Law & Order: SVU? Try Cagney & Lacey, Prime Suspect, and Happy Valley for women-led cop dramas, or The Fall for a darker thriller.",
+        "id": "currents-e91daf71-b720-56d9-9f60-e4379794436c",
+        "title": "52 A+ Gifts To Help You Finally Outdo The Pro Gifter In Your Life",
+        "description": "Gift giving is a competition, and you're in it to win it.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-07T02:01:02.000Z",
+        "url": "https://www.buzzfeed.com/bekoconnell/finally-outdo-pro-gifter-2026",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/18/thumb/simi_IyuF.jpg?crop=1250:654;0,99%26downsize=1250:*",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-f0410130-8792-5939-a970-20ece1a8792c",
+        "title": "5 Traps Ryan Murphy's Glee Reboot Has To Avoid",
+        "description": "Ryan Murphy's \"Glee\" is officially coming back. Here's everything the Disney+ and Hulu revival needs to avoid if it's going to be a success.",
         "publisher": "Tvline",
         "publisherDomain": "tvline.com",
-        "publishedAt": "2026-12-06T20:02:00.000Z",
-        "url": "https://www.tvline.com/2337088/tv-shows-like-law-and-order-special-victims-unit",
-        "imageUrl": "https://www.tvline.com/img/gallery/15-tv-shows-to-watch-if-you-like-law-order-svu/l-intro-1796240770.jpg",
+        "publishedAt": "2026-12-07T01:52:00.000Z",
+        "url": "https://www.tvline.com/2332166/ryan-murphy-glee-reboot-traps-avoid",
+        "imageUrl": "https://www.tvline.com/img/gallery/5-traps-ryan-murphys-glee-reboot-has-to-avoid/l-intro-1795103652.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-d4d791e3-65c3-59ac-84bf-4339a1a1ce00",
-        "title": "March held for Jacky Liang, chef who died from injuries in New York subway attack: 'We want justice'",
-        "description": "Hundreds marched in Brooklyn, New York on Saturday to honor Jacky Jie Cai Liang and demand safer subways, a day after the chef died from injuries suffered in a brutal attack. His family called for justice, not hate.",
-        "publisher": "Abc7news",
-        "publisherDomain": "abc7news.com",
-        "publishedAt": "2026-12-06T20:00:56.000Z",
-        "url": "https://abc7news.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561",
-        "imageUrl": "https://cdn.abcotvs.com/dip/images/20122104_120526-wabc-rally-subway-violence-img.jpg?w=1600",
+        "id": "currents-bb4d2c3e-382e-523e-af03-44b0dca09885",
+        "title": "Red Velvet’s Kim Ye Rim Confirmed To Join Woo Do Hwan And Chae Soo Bin In New Drama",
+        "description": "Red Velvet's Kim Ye Rim (Yeri) will be joining Woo Do Hwan and Chae Soo Bin in a new drama! On December 7, it was confirmed that Kim Ye Rim will be starring in the 2027 SBS drama “Flowers Are Bait” (literal title). Based on a popular web novel, “Flowers Are Bait” is a romance drama that depicts the ...",
+        "publisher": "Soompi",
+        "publisherDomain": "soompi.com",
+        "publishedAt": "2026-12-07T01:39:24.000Z",
+        "url": "https://www.soompi.com/article/1894419wpp/red-velvets-kim-ye-rim-confirmed-to-join-woo-do-hwan-and-chae-soo-bin-in-new-drama",
+        "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/07102211/yeri-woo-do-hwan-chae-soo-bin.png",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-2a74c849-ea85-52ec-8aea-cc746a39a9f6",
-        "title": "YouTube Cracks Down on AI-Generated Songs",
-        "description": "AI-generated won't get royalties from paid subscribers, YouTube said.",
-        "publisher": "Gizmodo",
-        "publisherDomain": "gizmodo.com",
-        "publishedAt": "2026-12-06T20:57:14.000Z",
-        "url": "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535",
+        "id": "currents-3c9fdaae-a142-5f70-8cdb-1f4031086a01",
+        "title": "35 Cheap Swaps For Expensive Beauty Products So Exceptional That You’ll Never Go Back",
+        "description": "Shout out to this game-changing biotin shampoo and these elite teeth-whitening pens that get the job done *without* costing a whole lot of money.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-07T01:31:01.000Z",
+        "url": "https://www.buzzfeed.com/emmalord9/cheap-swaps-expensive-beauty-products-december-2026-an",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/20/22/thumb/ehelv4nNs.jpg?crop=3000:1571;0,211%26downsize=1250:*",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-b2770a81-3391-5f6b-9a7b-48c0e6294712",
+        "title": "The Houthis struck the Faisaliah Tower in Riyadh.",
+        "description": "Tags: latest news120 points, 71 comments.",
+        "publisher": "9gag",
+        "publisherDomain": "9gag.com",
+        "publishedAt": "2026-12-07T02:15:55.000Z",
+        "url": "http://9gag.com/gag/a0o9v3Q",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-cf2ecca1-99af-5d4d-bb58-24cd51a0351d",
+        "title": "MC Lyte Reflects On Her Late Mother’s Absence At Rock Hall Induction",
+        "description": "MC Lyte‘s mother didn’t live to see her daughter’s induction into the Rock & Roll Hall of Fame.The Brooklyn rapper spoke about her parents in an …",
+        "publisher": "Allhiphop",
+        "publisherDomain": "allhiphop.com",
+        "publishedAt": "2026-12-07T02:00:44.000Z",
+        "url": "https://allhiphop.com/news/mc-lyte-reflects-on-her-late-mothers-absence-at-rock-hall-induction",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-b7b10a8d-ad95-5386-a3f5-0446787dc873",
+        "title": "'NCIS' Fans Will Recognize This Beloved '80s TV Star in Season 24 Fall Finale",
+        "description": "One of the most beloved TV actresses is making a comeback. The Facts of Life star Mindy Cohn will star in the NCIS Season 24 fall finale titled “The …",
+        "publisher": "Miamiherald",
+        "publisherDomain": "miamiherald.com",
+        "publishedAt": "2026-12-07T01:34:28.000Z",
+        "url": "https://www.miamiherald.com/entertainment/article318429115.html",
         "categories": [
           "Entertainment"
         ]
@@ -1686,6 +1819,6 @@
     "successfulRequests": 5,
     "failedRequests": 0,
     "articleCountBeforeDeduplication": 100,
-    "articleCountAfterDeduplication": 84
+    "articleCountAfterDeduplication": 85
   }
 }
