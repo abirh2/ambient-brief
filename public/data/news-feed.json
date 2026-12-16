@@ -1,61 +1,34 @@
 {
   "schemaVersion": 1,
   "provider": "currents",
-  "generatedAt": "2026-12-15T11:19:38.375Z",
-  "sourceFetchedAt": "2026-12-15T11:19:38.375Z",
+  "generatedAt": "2026-12-16T05:11:56.623Z",
+  "sourceFetchedAt": "2026-12-16T05:11:56.623Z",
   "status": "success",
   "categories": {
     "Top": [
       {
-        "id": "currents-bd2016f2-2c96-577f-9025-00ad0f988d8a",
-        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-        "description": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+        "id": "currents-071e987a-1f80-5723-a56e-f5ed311928f9",
+        "title": "Guardian Essential report: why are Australians feeling so pessimistic? – podcast",
+        "description": "Guardian Australia political reporter Josh Butler speaks with Essential Media chair Peter Lewis about what is making Australians feel so gloomy and whether there are any sources of hope for the Labor government in 2027",
+        "publisher": "The Guardian",
+        "publisherDomain": "theguardian.com",
+        "publishedAt": "2026-12-16T05:02:44.000Z",
+        "url": "https://www.theguardian.com/australia-news/audio/2026/dec/16/guardian-essential-poll-why-so-pessimistic-australian-politics-podcast",
+        "imageUrl": "https://i.guim.co.uk/img/media/9aea6a679b71b5891eef22b9c7ad606b44c22042/418_0_4164_3333/master/4164.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=557c825cb2c9388300792fe4fd84c731",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-a3d5c90f-0c2b-50f0-984e-20bbe8aff1eb",
+        "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+        "description": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
         "publisher": "CNBC",
         "publisherDomain": "cnbc.com",
-        "publishedAt": "2026-12-15T11:00:01.000Z",
-        "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108568310-1796917939025-US-POLITICS-CONGRESS-CYBER-DAVIES-2308584787-Getty.jpg?v=1796938039&w=1920&h=1080",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-8692b4be-8814-55d5-9a05-c8b06af1ea14",
-        "title": "Camas mayor stepping down due to health concerns - KAIT",
-        "description": "City of Camas Mayor Steve Hogan announced Tuesday that he would be stepping down at the end of the year, after recently being diagnosed with ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/video/2026/12/15/camas-mayor-stepping-down-due-health-concerns",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-f399f11c-d52c-575a-8459-bdf080cb7fa5",
-        "title": "California’s AI Sector Liked Newsom. Becerra May Be Different",
-        "description": "Big Tech has come to know what to expect from outgoing California Governor Gavin Newsom. For two terms, Newsom has been a reliable ally. Despite his recent frenzied push to rein in artificial intelligence, he has long taken a mostly hands-off approach to regulating an industry that undergirds the st...",
-        "publisher": "Bloomberg",
-        "publisherDomain": "bloomberg.com",
-        "publishedAt": "2026-12-15T11:00:08.000Z",
-        "url": "https://www.bloomberg.com/opinion/articles/2026-12-15/california-s-ai-sector-liked-newsom-becerra-may-be-different",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-65792568-359d-532b-9647-82c517103d2b",
-        "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips By Reuters",
-        "description": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:12:54.000Z",
-        "url": "https://www.investing.com/news/stock-market-news/republican-lawmaker-urges-trump-administration-to-extend-crackdown-on-chinese-access-to-us-chips-5086993",
-        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE120_L.jpg",
+        "publishedAt": "2026-12-16T05:00:22.000Z",
+        "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108571524-1797392813995-gettyimages-2309446926-G20_DORAL.jpeg?v=1797396476&w=1920&h=1080",
         "categories": [
           "Top",
           "U.S.",
@@ -63,198 +36,218 @@
         ]
       },
       {
-        "id": "currents-470f471e-cad0-585d-89c5-1d8ab3c7b02f",
-        "title": "How I lost 17lb and reduced my body fat to 18% in just 11 weeks",
-        "description": "I've lost over a stone, reduced my body fat from 26 to 19 per cent and slashed four years off my biological age in 11 weeks. I've never felt as fit, as confident or as happy in myself.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-15T11:14:27.000Z",
-        "url": "https://www.dailymail.com/sciencetech/article-16366095/lost-17lb-reduced-fat-biological-age.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/15/10/113073081-0-image-m-1_1797330802802.jpg",
+        "id": "currents-03afc867-9bb1-5358-9870-37fcbf06261d",
+        "title": "CNN anchor calls Kushner, Witkoff's Russia invasion answers 'incredible'",
+        "description": "Was Russia's invasion of Ukraine illegal? Congress answered. Trump's envoys didn't.",
+        "publisher": "Newsweek",
+        "publisherDomain": "newsweek.com",
+        "publishedAt": "2026-12-16T04:41:49.000Z",
+        "url": "https://www.newsweek.com/cnn-anchor-calls-kushner-witkoffs-russia-invasion-answers-incredible-12829467",
+        "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-Homepage-Image-48.png?w=1200&crop=1",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-6b4606b3-a692-5d0c-ab7d-c5f50415cd22",
+        "title": "Health Hope Pharma Appoints Dr. Richard Pazdur and Dr. Wiley Chambers as Senior Advisors",
+        "description": "/PRNewswire/ -- Health Hope Pharma Limited (HHP) today announced the appointment of Richard Pazdur, M.D., and Wiley A. Chambers, M.D., as senior advisors to...",
+        "publisher": "Prnewswire",
+        "publisherDomain": "prnewswire.com",
+        "publishedAt": "2026-12-16T04:47:00.000Z",
+        "url": "https://www.prnewswire.com/news-releases/health-hope-pharma-appoints-dr-richard-pazdur-and-dr-wiley-chambers-as-senior-advisors-302968747.html",
+        "imageUrl": "https://mmx.prnewswire.com/media/MS2054875/Health-Hope-Pharma-Limited.jpg?id=OA3133798&p=facebook",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-b54e4a61-8466-50fd-9ac6-22c06d8cfedb",
+        "title": "Half of LaGuardia tower staff missing during deadly crash: FAA",
+        "description": "Six controllers were fired for timecard fraud, including two assigned to LaGuardia on the night of the fatal crash.",
+        "publisher": "Newsweek",
+        "publisherDomain": "newsweek.com",
+        "publishedAt": "2026-12-16T04:43:59.000Z",
+        "url": "https://www.newsweek.com/half-of-laguardia-tower-staff-missing-during-deadly-crash-faa-12829487",
+        "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/09/fullimg-2026-09-07T141210-313.png?w=1200&crop=1",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-f03e2a67-000b-58a3-b56a-1bdfd9cd188a",
+        "title": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M",
+        "description": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T04:51:29.000Z",
+        "url": "https://seekingalpha.com/news/4683099-accenture-to-buy-japan-based-cybersecurity-firm-global-security-experts-for-667m",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-d6c2dc5a-90b5-500d-a9f2-eb41314f9362",
+        "title": "Routine clinical and urinary markers for bladder urothelial carcinoma detection after negative or equivocal ultrasonography: a two-center retrospective study",
+        "description": "Background: We assessed whether routine urinary measurements improve detection of bladder urothelial carcinoma (BUC) during the initial hematuria work-up aft...",
+        "publisher": "Frontiers",
+        "publisherDomain": "frontiersin.org",
+        "publishedAt": "2026-12-16T05:05:41.000Z",
+        "url": "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.2015477/full",
+        "imageUrl": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/4A5D8893-D608-48FF-ABC5878D4E4E347C/6224F3DC-E923-42CC-891365CC5EED0185/WebsiteWebP_XL-FMOLB_Main%20Visual_Orange_Website.webp",
+        "categories": [
+          "Top",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-4be18640-0898-5587-95ab-0e7d4fd893c3",
+        "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+        "description": "Since he started using AI to help him study, Yero Diamanka has stopped going to his professors’ office hours. Instead, he uploads class notes to a chatbot to create flashcards and practice tests.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:04:10.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/12/16/ai-is-changing-life-on-college-campuses-adding-to-concerns-about-student-mental-health",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221bbc11dd643bb9326d87jpeg.jpg?w=1600",
+        "categories": [
+          "Sports",
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-85667767-381a-52d9-8489-314036b05119",
+        "title": "North Penn and Pennridge high school rivalry turns violent as fights erupt after game",
+        "description": "Videos circulating on social media show students throwing punches in a parking lot of Pennridge High School after the game.",
+        "publisher": "6abc",
+        "publisherDomain": "6abc.com",
+        "publishedAt": "2026-12-16T04:52:17.000Z",
+        "url": "https://6abc.com/post/north-penn-pennridge-high-school-rivalry-turns-violent-fights-erupt-basketball-game/20167221",
+        "imageUrl": "https://cdn.abcotvs.com/dip/images/20167539_121526-wpvi-high-school-rivalry-fights-11pm-CC-vid.jpg?w=1600",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-5a3dad0c-c4d4-5e26-a901-30908917ea5c",
+        "title": "Referee Shawn Hochuli assigned to Saints at Buccaneers in Week 15 - Saints Wire",
+        "description": "It'll be veteran referee Shawn Hochuli on the field at Raymond James Stadium when the New Orleans Saints (3-10) visit the Tampa Bay Buccaneers ...",
+        "publisher": "Thenewsstar",
+        "publisherDomain": "thenewsstar.com",
+        "publishedAt": "2026-12-16T04:43:54.000Z",
+        "url": "https://www.thenewsstar.com/story/sports/nfl/saints/2026/12/15/referee-shawn-hochuli-assigned-to-saints-at-buccaneers-in-week-15/93250897007",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-d668cf6f-2a71-5d63-b99f-80dc26169743",
+        "title": "Nvidia's Jensen Huang admitted sex with more foreign women: report",
+        "description": "Nvidia's Jensen Huang admitted sex with more foreign women: report",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T04:41:10.000Z",
+        "url": "https://seekingalpha.com/news/4683097-nvidias-jensen-huang-admitted-sex-with-more-foreign-women-report",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-7226062e-25f9-559f-9b47-7cf3caaaa931",
+        "title": "EIB and Alpha Bank Greece agree €200m financing for defence sector",
+        "description": "The European Investment Bank (EIB) and Alpha Bank Greece have signed a €200 million financing agreement to support Greek businesses operating across the security and defence supply chain, with the initiative aimed at helping medium-sized companies expand production and meet rising demand. Under the ...",
+        "publisher": "Cyprus Mail",
+        "publisherDomain": "cyprus-mail.com",
+        "publishedAt": "2026-12-16T04:40:00.000Z",
+        "url": "https://cyprus-mail.com/2026/12/16/eib-and-alpha-bank-greece-agree-e200m-financing-for-defence-sector",
+        "imageUrl": "https://cyprus-mail.com/wp-content/uploads/2017/05/alpha-bank.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-d5c052a0-f429-5a95-9959-716153834324",
+        "title": "LTU Project Records 81.2 Pct Physical Progress - Ahmad Maslan",
+        "description": "Dewan Negara, Ahmad Maslan, LTU, highway, KKR, JKR",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:21.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648683",
+        "imageUrl": "https://www.bernama.com/storage/photos/f5b16c73a9ef029a601f6ef8c7e184a16b2212240b373-medium",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-9d2a1aec-ac37-5684-8cca-2db84967f0ae",
-        "title": "Arkansas State sets program record with 23 made threes in 121-63 win over MVSU - KAIT",
-        "description": "Arkansas State eclipsed 30 points in each of the first three quarters, led by seven threes from Amina Gray in the 121-63 win against Mississippi ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:30.000Z",
-        "url": "https://www.kait8.com/2026/12/15/arkansas-state-sets-program-record-with-23-made-threes-121-63-win-over-mvsu",
+        "id": "currents-ecd7e251-eb83-5e1c-b5f8-c11bc32e4653",
+        "title": "Malaysia's EV Fleet Reaches 133,115 Units As At September 2026",
+        "description": "electric vehicle, EV, Sim Tze Tzin, battery, Dewa",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:19.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648684",
+        "imageUrl": "https://www.bernama.com/storage/photos/b76de9c26b84637d3d7e46fb9c93c9736b1f7798410c9-medium",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-582a3428-a03c-50dc-80dd-2da94b42a3b0",
-        "title": "2 planes strike each other on taxiway at JFK Airport - KAIT",
-        "description": "Three people suffered minor injuries. They were bused back to the terminal. The airport has returned to normal operations. No cause of the accident ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/2-planes-strike-each-other-taxiway-jfk-airport",
+        "id": "currents-668e6574-0771-5521-b5a2-8dec15c3c71f",
+        "title": "BNM Extends Qualified Resident Investor Programme Until June 2033",
+        "description": "BNM, QRI, investor, investment, currency",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:16.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648686",
+        "imageUrl": "https://www.bernama.com/storage/photos/b6604ab9a4a3f81fb27ea733cf3d22795e539c541bfee-medium",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-9339ed2c-916e-56bb-9b18-e36d06e82690",
-        "title": "Police investigating apparent road rage shooting by off-duty Customs and Border Protection officer",
-        "description": "San Francisco Unified School District Superintendent Maria Su identified the woman as Olivia Kim Quinn.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/police-investigating-apparent-road-rage-shooting-by-off-duty-customs-border-protection-officer",
+        "id": "currents-09e5934c-3b31-5673-ac22-36078cf8fd7f",
+        "title": "Ukraine kills nearly 50 people, including teenager, from December 7 to 13 — Russian envoy",
+        "description": "Rodion Miroshnik drew attention to the fact that \"the deaths of 17 civilians resulted from a massive missile and drone attack on the city of Taganrog in the Rostov Region on December 9, while another 128 people were injured in the raid\"",
+        "publisher": "Tass",
+        "publisherDomain": "tass.com",
+        "publishedAt": "2026-12-16T05:04:02.000Z",
+        "url": "https://tass.com/politics/2235887",
+        "imageUrl": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-bfdf03e8-40aa-5599-9349-5d4343282086",
-        "title": "Savings tips: Study finds how much Americans think they need to retire comfortably - KAIT",
-        "description": "Financial advisers say the sooner savings start, the better finances will be. As 2026 winds down, now is a good time to check 401(k) accounts and make ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/savings-tips-study-finds-how-much-americans-think-they-need-retire-comfortably",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-d28eac7d-8957-5628-a03a-fcec212ab160",
-        "title": "12 arrested after joint sting operation in Baxter County, Ark. - KY3",
-        "description": "Deputies said they used a bait house in Mountain Home to lure eight men accused of child stalking crimes through social media platforms. Those charged ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/12-arrested-after-baxter-county-ark-joint-sting-operation",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-e02be21b-5363-5426-8d66-a466d46451c5",
-        "title": "Jonesboro fire marshal Jason Wills retires after more than 25 years in fire service - KAIT",
-        "description": "Hundreds of people gathered to share memories and thank Wills at a farewell celebration on Monday, Dec. 14. “I'd say today has got to be something I' ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/jonesboro-fire-marshal-jason-wills-retires-after-more-than-25-years-fire-service",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-f279bd04-f09b-5afb-a58a-4a3875e609a4",
-        "title": "78-year-old attorney jailed more than 9 months in legal battle with homeowners' association",
-        "description": "Bruce Burtoff has been held for months for civil contempt after refusing to disclose the names of two clients.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/78-year-old-attorney-jailed-more-than-9-months-legal-battle-with-homeowners-association",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-f8bfdd38-34cc-55c5-8361-e5b762cf048d",
-        "title": "'Remarkable soul': US college student shot dead on birthday trip to Toronto - KAIT",
-        "description": "Crowdfunding campaign set up to bring Allen Bethea's body home for burial.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/remarkable-soul-us-college-student-shot-dead-birthday-trip-toronto",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-fff9e121-a3cb-589f-8568-502a2a32f5e9",
-        "title": "Philadelphia firefighter shot and killed - KAIT",
-        "description": "A Philadelphia firefighter is dead after he allegedly went to the wrong house and was shot by the homeowner. (KYW)",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/video/2026/12/15/philadelphia-firefighter-shot-killed",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-5679f9ef-72f7-5d46-911a-bae06f08cafd",
-        "title": "Sandra Kay Tuttle Obituary (1948 - 2026) - Bucyrus, OH - Crawford County Now - Legacy",
-        "description": "Sandra Tuttle Obituary Sandra Kay Tuttle, 78 of Bucyrus passed away on Saturday December 12, 2026, at Bucyrus Community Hospital.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "obits.lehighvalleylive.com",
-        "publishedAt": "2026-12-15T11:17:37.000Z",
-        "url": "https://obits.lehighvalleylive.com/us/obituaries/crawfordcountynow/name/sandra-tuttle-obituary?id=63201640",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-4b863e5b-d9f0-5ad7-89d1-d674c404f8fb",
-        "title": "PSG vs. Mamelodi Sundowns - PK King v Africa's PotY in FIFA Intercontinental Cup final!",
-        "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on Wednesday.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
+          "World"
         ]
       }
     ],
     "U.S.": [
       {
-        "id": "currents-8692b4be-8814-55d5-9a05-c8b06af1ea14",
-        "title": "Camas mayor stepping down due to health concerns - KAIT",
-        "description": "City of Camas Mayor Steve Hogan announced Tuesday that he would be stepping down at the end of the year, after recently being diagnosed with ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/video/2026/12/15/camas-mayor-stepping-down-due-health-concerns",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-65792568-359d-532b-9647-82c517103d2b",
-        "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips By Reuters",
-        "description": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:12:54.000Z",
-        "url": "https://www.investing.com/news/stock-market-news/republican-lawmaker-urges-trump-administration-to-extend-crackdown-on-chinese-access-to-us-chips-5086993",
-        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE120_L.jpg",
+        "id": "currents-a3d5c90f-0c2b-50f0-984e-20bbe8aff1eb",
+        "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+        "description": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+        "publisher": "CNBC",
+        "publisherDomain": "cnbc.com",
+        "publishedAt": "2026-12-16T05:00:22.000Z",
+        "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108571524-1797392813995-gettyimages-2309446926-G20_DORAL.jpeg?v=1797396476&w=1920&h=1080",
         "categories": [
           "Top",
           "U.S.",
@@ -262,422 +255,469 @@
         ]
       },
       {
-        "id": "currents-5679f9ef-72f7-5d46-911a-bae06f08cafd",
-        "title": "Sandra Kay Tuttle Obituary (1948 - 2026) - Bucyrus, OH - Crawford County Now - Legacy",
-        "description": "Sandra Tuttle Obituary Sandra Kay Tuttle, 78 of Bucyrus passed away on Saturday December 12, 2026, at Bucyrus Community Hospital.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "obits.lehighvalleylive.com",
-        "publishedAt": "2026-12-15T11:17:37.000Z",
-        "url": "https://obits.lehighvalleylive.com/us/obituaries/crawfordcountynow/name/sandra-tuttle-obituary?id=63201640",
+        "id": "currents-03afc867-9bb1-5358-9870-37fcbf06261d",
+        "title": "CNN anchor calls Kushner, Witkoff's Russia invasion answers 'incredible'",
+        "description": "Was Russia's invasion of Ukraine illegal? Congress answered. Trump's envoys didn't.",
+        "publisher": "Newsweek",
+        "publisherDomain": "newsweek.com",
+        "publishedAt": "2026-12-16T04:41:49.000Z",
+        "url": "https://www.newsweek.com/cnn-anchor-calls-kushner-witkoffs-russia-invasion-answers-incredible-12829467",
+        "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-Homepage-Image-48.png?w=1200&crop=1",
         "categories": [
           "Top",
-          "World",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-6b4606b3-a692-5d0c-ab7d-c5f50415cd22",
+        "title": "Health Hope Pharma Appoints Dr. Richard Pazdur and Dr. Wiley Chambers as Senior Advisors",
+        "description": "/PRNewswire/ -- Health Hope Pharma Limited (HHP) today announced the appointment of Richard Pazdur, M.D., and Wiley A. Chambers, M.D., as senior advisors to...",
+        "publisher": "Prnewswire",
+        "publisherDomain": "prnewswire.com",
+        "publishedAt": "2026-12-16T04:47:00.000Z",
+        "url": "https://www.prnewswire.com/news-releases/health-hope-pharma-appoints-dr-richard-pazdur-and-dr-wiley-chambers-as-senior-advisors-302968747.html",
+        "imageUrl": "https://mmx.prnewswire.com/media/MS2054875/Health-Hope-Pharma-Limited.jpg?id=OA3133798&p=facebook",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-a0f2020f-141b-5543-9179-728b8850547f",
+        "title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
+        "description": "Grammy-winning artist Sara Bareilles has donated $1 million in proceeds from her North American tour to mental health organizations.",
+        "publisher": "Rollingstone",
+        "publisherDomain": "rollingstone.com",
+        "publishedAt": "2026-12-16T04:46:33.000Z",
+        "url": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865",
+        "imageUrl": "https://www.rollingstone.com/wp-content/uploads/2026/12/Sara-Bareilles-donates-mental-health-orgs.jpg?w=1600&h=900&crop=1",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-b54e4a61-8466-50fd-9ac6-22c06d8cfedb",
+        "title": "Half of LaGuardia tower staff missing during deadly crash: FAA",
+        "description": "Six controllers were fired for timecard fraud, including two assigned to LaGuardia on the night of the fatal crash.",
+        "publisher": "Newsweek",
+        "publisherDomain": "newsweek.com",
+        "publishedAt": "2026-12-16T04:43:59.000Z",
+        "url": "https://www.newsweek.com/half-of-laguardia-tower-staff-missing-during-deadly-crash-faa-12829487",
+        "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/09/fullimg-2026-09-07T141210-313.png?w=1200&crop=1",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-f03e2a67-000b-58a3-b56a-1bdfd9cd188a",
+        "title": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M",
+        "description": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T04:51:29.000Z",
+        "url": "https://seekingalpha.com/news/4683099-accenture-to-buy-japan-based-cybersecurity-firm-global-security-experts-for-667m",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-d6c2dc5a-90b5-500d-a9f2-eb41314f9362",
+        "title": "Routine clinical and urinary markers for bladder urothelial carcinoma detection after negative or equivocal ultrasonography: a two-center retrospective study",
+        "description": "Background: We assessed whether routine urinary measurements improve detection of bladder urothelial carcinoma (BUC) during the initial hematuria work-up aft...",
+        "publisher": "Frontiers",
+        "publisherDomain": "frontiersin.org",
+        "publishedAt": "2026-12-16T05:05:41.000Z",
+        "url": "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.2015477/full",
+        "imageUrl": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/4A5D8893-D608-48FF-ABC5878D4E4E347C/6224F3DC-E923-42CC-891365CC5EED0185/WebsiteWebP_XL-FMOLB_Main%20Visual_Orange_Website.webp",
+        "categories": [
+          "Top",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-4b863e5b-d9f0-5ad7-89d1-d674c404f8fb",
-        "title": "PSG vs. Mamelodi Sundowns - PK King v Africa's PotY in FIFA Intercontinental Cup final!",
-        "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on Wednesday.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final",
+        "id": "currents-5e84f0ff-bafe-5f7a-b941-b65e4a3c72a1",
+        "title": "Reviewers Feeding Picky Toddlers Say They Love These 27 Products",
+        "description": "Everything is better shaped like a dino (even a fork!)",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-16T05:01:02.000Z",
+        "url": "https://www.buzzfeed.com/sallydadisman/picky-eater-toddler-feeding-must-haves",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/19/thumb/r-qhjXfxO.jpg?crop=3000:1571;0,277%26downsize=1250:*",
         "categories": [
-          "Sports",
           "Top",
-          "U.S."
+          "U.S.",
+          "Entertainment"
         ]
       },
       {
-        "id": "currents-9d2a1aec-ac37-5684-8cca-2db84967f0ae",
-        "title": "Arkansas State sets program record with 23 made threes in 121-63 win over MVSU - KAIT",
-        "description": "Arkansas State eclipsed 30 points in each of the first three quarters, led by seven threes from Amina Gray in the 121-63 win against Mississippi ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:30.000Z",
-        "url": "https://www.kait8.com/2026/12/15/arkansas-state-sets-program-record-with-23-made-threes-121-63-win-over-mvsu",
+        "id": "currents-85667767-381a-52d9-8489-314036b05119",
+        "title": "North Penn and Pennridge high school rivalry turns violent as fights erupt after game",
+        "description": "Videos circulating on social media show students throwing punches in a parking lot of Pennridge High School after the game.",
+        "publisher": "6abc",
+        "publisherDomain": "6abc.com",
+        "publishedAt": "2026-12-16T04:52:17.000Z",
+        "url": "https://6abc.com/post/north-penn-pennridge-high-school-rivalry-turns-violent-fights-erupt-basketball-game/20167221",
+        "imageUrl": "https://cdn.abcotvs.com/dip/images/20167539_121526-wpvi-high-school-rivalry-fights-11pm-CC-vid.jpg?w=1600",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       },
       {
-        "id": "currents-582a3428-a03c-50dc-80dd-2da94b42a3b0",
-        "title": "2 planes strike each other on taxiway at JFK Airport - KAIT",
-        "description": "Three people suffered minor injuries. They were bused back to the terminal. The airport has returned to normal operations. No cause of the accident ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/2-planes-strike-each-other-taxiway-jfk-airport",
+        "id": "currents-638e7e8e-b2ac-5cab-93c2-52e420c3df72",
+        "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
+        "description": "AUS vs NZ 2026/27 Australia vs New Zealand Match Preview: There will be at least two changes for each team after the effects of Perth took their toll with more warm work ahead for the bowlers",
+        "publisher": "Cricinfo",
+        "publisherDomain": "cricinfo.com",
+        "publishedAt": "2026-12-16T04:50:01.000Z",
+        "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-preview",
+        "imageUrl": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426600/426680.6.jpg",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Sports"
         ]
       },
       {
-        "id": "currents-9339ed2c-916e-56bb-9b18-e36d06e82690",
-        "title": "Police investigating apparent road rage shooting by off-duty Customs and Border Protection officer",
-        "description": "San Francisco Unified School District Superintendent Maria Su identified the woman as Olivia Kim Quinn.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/police-investigating-apparent-road-rage-shooting-by-off-duty-customs-border-protection-officer",
+        "id": "currents-0633d75a-a837-517a-a683-45fb093e69e0",
+        "title": "Dallas basketball player returns to mother's embrace after 19 months in Indonesian prison",
+        "description": "Jarred Shaw, a former basketball player, had an emotional reunion with his family in Dallas after serving 19 months in an Indonesian prison for drug possession.",
+        "publisher": "Wltx",
+        "publisherDomain": "wltx.com",
+        "publishedAt": "2026-12-16T04:46:54.000Z",
+        "url": "https://www.wltx.com/article/news/nation-world/jarred-shaw-return-indonesian-prison-sentence/507-cfd5c589-457c-433c-9f53-40b3af92a642",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       },
       {
-        "id": "currents-bfdf03e8-40aa-5599-9349-5d4343282086",
-        "title": "Savings tips: Study finds how much Americans think they need to retire comfortably - KAIT",
-        "description": "Financial advisers say the sooner savings start, the better finances will be. As 2026 winds down, now is a good time to check 401(k) accounts and make ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/savings-tips-study-finds-how-much-americans-think-they-need-retire-comfortably",
+        "id": "currents-5a3dad0c-c4d4-5e26-a901-30908917ea5c",
+        "title": "Referee Shawn Hochuli assigned to Saints at Buccaneers in Week 15 - Saints Wire",
+        "description": "It'll be veteran referee Shawn Hochuli on the field at Raymond James Stadium when the New Orleans Saints (3-10) visit the Tampa Bay Buccaneers ...",
+        "publisher": "Thenewsstar",
+        "publisherDomain": "thenewsstar.com",
+        "publishedAt": "2026-12-16T04:43:54.000Z",
+        "url": "https://www.thenewsstar.com/story/sports/nfl/saints/2026/12/15/referee-shawn-hochuli-assigned-to-saints-at-buccaneers-in-week-15/93250897007",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       },
       {
-        "id": "currents-d28eac7d-8957-5628-a03a-fcec212ab160",
-        "title": "12 arrested after joint sting operation in Baxter County, Ark. - KY3",
-        "description": "Deputies said they used a bait house in Mountain Home to lure eight men accused of child stalking crimes through social media platforms. Those charged ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/12-arrested-after-baxter-county-ark-joint-sting-operation",
+        "id": "currents-d668cf6f-2a71-5d63-b99f-80dc26169743",
+        "title": "Nvidia's Jensen Huang admitted sex with more foreign women: report",
+        "description": "Nvidia's Jensen Huang admitted sex with more foreign women: report",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T04:41:10.000Z",
+        "url": "https://seekingalpha.com/news/4683097-nvidias-jensen-huang-admitted-sex-with-more-foreign-women-report",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Business"
         ]
       },
       {
-        "id": "currents-e02be21b-5363-5426-8d66-a466d46451c5",
-        "title": "Jonesboro fire marshal Jason Wills retires after more than 25 years in fire service - KAIT",
-        "description": "Hundreds of people gathered to share memories and thank Wills at a farewell celebration on Monday, Dec. 14. “I'd say today has got to be something I' ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/jonesboro-fire-marshal-jason-wills-retires-after-more-than-25-years-fire-service",
+        "id": "currents-e63fd492-7d1a-571a-8c54-0a4728d9061b",
+        "title": "Amazon Fires Back at Mamdani-Backed Delivery Bill, Warns of 5,000 Job Losses and $5 Fees Per Order - Amaz",
+        "description": "Amazon warns NYC delivery bill could cost 5,000 jobs and add $5 per order, while Mamdani backs worker protections ahead of Thursday’s vote.",
+        "publisher": "Benzinga",
+        "publisherDomain": "benzinga.com",
+        "publishedAt": "2026-12-16T04:47:17.000Z",
+        "url": "https://www.benzinga.com/news/politics/26/12/64192134/amazon-fires-back-at-mamdani-backed-delivery-bill-warns-of-5000-job-losses-and-5-fees-per-order",
+        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/OReilly-Standoff-A-Gift.jpg",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Business"
         ]
       },
       {
-        "id": "currents-f279bd04-f09b-5afb-a58a-4a3875e609a4",
-        "title": "78-year-old attorney jailed more than 9 months in legal battle with homeowners' association",
-        "description": "Bruce Burtoff has been held for months for civil contempt after refusing to disclose the names of two clients.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/78-year-old-attorney-jailed-more-than-9-months-legal-battle-with-homeowners-association",
+        "id": "currents-daf87b25-b2b3-5290-b031-953b2de3b17a",
+        "title": "‘I Don’t Believe It’: Trump Doubts Zelensky Wants to Make a Peace Deal Because Europe’s Given Him ‘So Muc",
+        "description": "Trump said Putin was ready for a peace deal with Ukraine but accused Zelensky of resisting negotiations and urged Ukraine to hold presidential elections.",
+        "publisher": "Benzinga",
+        "publisherDomain": "benzinga.com",
+        "publishedAt": "2026-12-16T04:41:19.000Z",
+        "url": "https://www.benzinga.com/news/politics/26/12/64192112/trump-accuses-zelensky-of-blocking-peace-deal",
+        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/President-Volodymyr-Zelenskyy-of-Ukraine.jpg",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Business"
         ]
       },
       {
-        "id": "currents-f8bfdd38-34cc-55c5-8361-e5b762cf048d",
-        "title": "'Remarkable soul': US college student shot dead on birthday trip to Toronto - KAIT",
-        "description": "Crowdfunding campaign set up to bring Allen Bethea's body home for burial.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/remarkable-soul-us-college-student-shot-dead-birthday-trip-toronto",
+        "id": "currents-40287758-f25a-50d8-86ca-5ec0de75b73e",
+        "title": "One Bread, One Body",
+        "description": "Wednesday, December 16, 2026 Isaiah 45:6-8, 18, 21-25 | Psalm 85:9-14 | Luke 7:18-23“ ‘Are You “He Who is to come” or are we to expect someone else?’ When the men came to Him they said, ‘John the Baptizer sends us to You with this question: Are You “He Who is to come?” ’ ” —Luke 7:19-20Christmas me...",
+        "publisher": "Presentationministries",
+        "publisherDomain": "presentationministries.com",
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "url": "https://www.presentationministries.com/series/obob/obob-2026-12-16-en",
         "categories": [
           "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-fff9e121-a3cb-589f-8568-502a2a32f5e9",
-        "title": "Philadelphia firefighter shot and killed - KAIT",
-        "description": "A Philadelphia firefighter is dead after he allegedly went to the wrong house and was shot by the homeowner. (KYW)",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/video/2026/12/15/philadelphia-firefighter-shot-killed",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-6261cce3-43ec-5d79-b148-c81094b1fd02",
-        "title": "Barcelona waiting impatiently for Mayssa Baha to come of age for the UWCL",
-        "description": "Rising star Barcelona forward Mayssa Baha will become eligible to represent the club in the UEFA Women's Champions League (UWCL) in 2027, and teammate Ewa Pajor has tipped the Morocco international to make a major impact.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/espn/story/_/id/50787071/barcelona-morocco-mayssa-baha-16-uefa-women-champions-league",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-757bbfbd-86b1-5362-8223-0c9b362f0da2",
-        "title": "Ex-ref: Chelsea should have had free kick vs. Man City",
-        "description": "Former Premier League referee Dermot Gallagher said Chelsea should have been awarded a free kick during the finale of Saturday's 3-3 draw with Manchester City.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/football/story/_/id/50782610/chelsea-man-city-free-kick-premier-league",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8a660820-7f69-58a4-8f13-6a3f17c867d1",
-        "title": "Women's Champions League permutations: Who has qualified ahead of final round?",
-        "description": "The UEFA Women's Champions League group stage has one matchday left, so who has qualified and how does the knockout draw work?",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/football/story/_/id/50540247/womens-champions-league-permutations-qualified",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       }
     ],
     "World": [
       {
-        "id": "currents-470f471e-cad0-585d-89c5-1d8ab3c7b02f",
-        "title": "How I lost 17lb and reduced my body fat to 18% in just 11 weeks",
-        "description": "I've lost over a stone, reduced my body fat from 26 to 19 per cent and slashed four years off my biological age in 11 weeks. I've never felt as fit, as confident or as happy in myself.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-15T11:14:27.000Z",
-        "url": "https://www.dailymail.com/sciencetech/article-16366095/lost-17lb-reduced-fat-biological-age.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/15/10/113073081-0-image-m-1_1797330802802.jpg",
+        "id": "currents-071e987a-1f80-5723-a56e-f5ed311928f9",
+        "title": "Guardian Essential report: why are Australians feeling so pessimistic? – podcast",
+        "description": "Guardian Australia political reporter Josh Butler speaks with Essential Media chair Peter Lewis about what is making Australians feel so gloomy and whether there are any sources of hope for the Labor government in 2027",
+        "publisher": "The Guardian",
+        "publisherDomain": "theguardian.com",
+        "publishedAt": "2026-12-16T05:02:44.000Z",
+        "url": "https://www.theguardian.com/australia-news/audio/2026/dec/16/guardian-essential-poll-why-so-pessimistic-australian-politics-podcast",
+        "imageUrl": "https://i.guim.co.uk/img/media/9aea6a679b71b5891eef22b9c7ad606b44c22042/418_0_4164_3333/master/4164.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=557c825cb2c9388300792fe4fd84c731",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-8692b4be-8814-55d5-9a05-c8b06af1ea14",
-        "title": "Camas mayor stepping down due to health concerns - KAIT",
-        "description": "City of Camas Mayor Steve Hogan announced Tuesday that he would be stepping down at the end of the year, after recently being diagnosed with ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/video/2026/12/15/camas-mayor-stepping-down-due-health-concerns",
+        "id": "currents-03afc867-9bb1-5358-9870-37fcbf06261d",
+        "title": "CNN anchor calls Kushner, Witkoff's Russia invasion answers 'incredible'",
+        "description": "Was Russia's invasion of Ukraine illegal? Congress answered. Trump's envoys didn't.",
+        "publisher": "Newsweek",
+        "publisherDomain": "newsweek.com",
+        "publishedAt": "2026-12-16T04:41:49.000Z",
+        "url": "https://www.newsweek.com/cnn-anchor-calls-kushner-witkoffs-russia-invasion-answers-incredible-12829467",
+        "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-Homepage-Image-48.png?w=1200&crop=1",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       },
       {
-        "id": "currents-5679f9ef-72f7-5d46-911a-bae06f08cafd",
-        "title": "Sandra Kay Tuttle Obituary (1948 - 2026) - Bucyrus, OH - Crawford County Now - Legacy",
-        "description": "Sandra Tuttle Obituary Sandra Kay Tuttle, 78 of Bucyrus passed away on Saturday December 12, 2026, at Bucyrus Community Hospital.",
-        "publisher": "Lehighvalleylive",
-        "publisherDomain": "obits.lehighvalleylive.com",
-        "publishedAt": "2026-12-15T11:17:37.000Z",
-        "url": "https://obits.lehighvalleylive.com/us/obituaries/crawfordcountynow/name/sandra-tuttle-obituary?id=63201640",
+        "id": "currents-4be18640-0898-5587-95ab-0e7d4fd893c3",
+        "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+        "description": "Since he started using AI to help him study, Yero Diamanka has stopped going to his professors’ office hours. Instead, he uploads class notes to a chatbot to create flashcards and practice tests.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:04:10.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/12/16/ai-is-changing-life-on-college-campuses-adding-to-concerns-about-student-mental-health",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221bbc11dd643bb9326d87jpeg.jpg?w=1600",
         "categories": [
+          "Sports",
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-9d2a1aec-ac37-5684-8cca-2db84967f0ae",
-        "title": "Arkansas State sets program record with 23 made threes in 121-63 win over MVSU - KAIT",
-        "description": "Arkansas State eclipsed 30 points in each of the first three quarters, led by seven threes from Amina Gray in the 121-63 win against Mississippi ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:30.000Z",
-        "url": "https://www.kait8.com/2026/12/15/arkansas-state-sets-program-record-with-23-made-threes-121-63-win-over-mvsu",
+        "id": "currents-6b4606b3-a692-5d0c-ab7d-c5f50415cd22",
+        "title": "Health Hope Pharma Appoints Dr. Richard Pazdur and Dr. Wiley Chambers as Senior Advisors",
+        "description": "/PRNewswire/ -- Health Hope Pharma Limited (HHP) today announced the appointment of Richard Pazdur, M.D., and Wiley A. Chambers, M.D., as senior advisors to...",
+        "publisher": "Prnewswire",
+        "publisherDomain": "prnewswire.com",
+        "publishedAt": "2026-12-16T04:47:00.000Z",
+        "url": "https://www.prnewswire.com/news-releases/health-hope-pharma-appoints-dr-richard-pazdur-and-dr-wiley-chambers-as-senior-advisors-302968747.html",
+        "imageUrl": "https://mmx.prnewswire.com/media/MS2054875/Health-Hope-Pharma-Limited.jpg?id=OA3133798&p=facebook",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       },
       {
-        "id": "currents-582a3428-a03c-50dc-80dd-2da94b42a3b0",
-        "title": "2 planes strike each other on taxiway at JFK Airport - KAIT",
-        "description": "Three people suffered minor injuries. They were bused back to the terminal. The airport has returned to normal operations. No cause of the accident ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/2-planes-strike-each-other-taxiway-jfk-airport",
+        "id": "currents-b54e4a61-8466-50fd-9ac6-22c06d8cfedb",
+        "title": "Half of LaGuardia tower staff missing during deadly crash: FAA",
+        "description": "Six controllers were fired for timecard fraud, including two assigned to LaGuardia on the night of the fatal crash.",
+        "publisher": "Newsweek",
+        "publisherDomain": "newsweek.com",
+        "publishedAt": "2026-12-16T04:43:59.000Z",
+        "url": "https://www.newsweek.com/half-of-laguardia-tower-staff-missing-during-deadly-crash-faa-12829487",
+        "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/09/fullimg-2026-09-07T141210-313.png?w=1200&crop=1",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
         ]
       },
       {
-        "id": "currents-9339ed2c-916e-56bb-9b18-e36d06e82690",
-        "title": "Police investigating apparent road rage shooting by off-duty Customs and Border Protection officer",
-        "description": "San Francisco Unified School District Superintendent Maria Su identified the woman as Olivia Kim Quinn.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/police-investigating-apparent-road-rage-shooting-by-off-duty-customs-border-protection-officer",
+        "id": "currents-d5c052a0-f429-5a95-9959-716153834324",
+        "title": "LTU Project Records 81.2 Pct Physical Progress - Ahmad Maslan",
+        "description": "Dewan Negara, Ahmad Maslan, LTU, highway, KKR, JKR",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:21.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648683",
+        "imageUrl": "https://www.bernama.com/storage/photos/f5b16c73a9ef029a601f6ef8c7e184a16b2212240b373-medium",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-bfdf03e8-40aa-5599-9349-5d4343282086",
-        "title": "Savings tips: Study finds how much Americans think they need to retire comfortably - KAIT",
-        "description": "Financial advisers say the sooner savings start, the better finances will be. As 2026 winds down, now is a good time to check 401(k) accounts and make ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/savings-tips-study-finds-how-much-americans-think-they-need-retire-comfortably",
+        "id": "currents-ecd7e251-eb83-5e1c-b5f8-c11bc32e4653",
+        "title": "Malaysia's EV Fleet Reaches 133,115 Units As At September 2026",
+        "description": "electric vehicle, EV, Sim Tze Tzin, battery, Dewa",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:19.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648684",
+        "imageUrl": "https://www.bernama.com/storage/photos/b76de9c26b84637d3d7e46fb9c93c9736b1f7798410c9-medium",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-d28eac7d-8957-5628-a03a-fcec212ab160",
-        "title": "12 arrested after joint sting operation in Baxter County, Ark. - KY3",
-        "description": "Deputies said they used a bait house in Mountain Home to lure eight men accused of child stalking crimes through social media platforms. Those charged ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/12-arrested-after-baxter-county-ark-joint-sting-operation",
+        "id": "currents-668e6574-0771-5521-b5a2-8dec15c3c71f",
+        "title": "BNM Extends Qualified Resident Investor Programme Until June 2033",
+        "description": "BNM, QRI, investor, investment, currency",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:16.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648686",
+        "imageUrl": "https://www.bernama.com/storage/photos/b6604ab9a4a3f81fb27ea733cf3d22795e539c541bfee-medium",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-e02be21b-5363-5426-8d66-a466d46451c5",
-        "title": "Jonesboro fire marshal Jason Wills retires after more than 25 years in fire service - KAIT",
-        "description": "Hundreds of people gathered to share memories and thank Wills at a farewell celebration on Monday, Dec. 14. “I'd say today has got to be something I' ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/jonesboro-fire-marshal-jason-wills-retires-after-more-than-25-years-fire-service",
+        "id": "currents-09e5934c-3b31-5673-ac22-36078cf8fd7f",
+        "title": "Ukraine kills nearly 50 people, including teenager, from December 7 to 13 — Russian envoy",
+        "description": "Rodion Miroshnik drew attention to the fact that \"the deaths of 17 civilians resulted from a massive missile and drone attack on the city of Taganrog in the Rostov Region on December 9, while another 128 people were injured in the raid\"",
+        "publisher": "Tass",
+        "publisherDomain": "tass.com",
+        "publishedAt": "2026-12-16T05:04:02.000Z",
+        "url": "https://tass.com/politics/2235887",
+        "imageUrl": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-f279bd04-f09b-5afb-a58a-4a3875e609a4",
-        "title": "78-year-old attorney jailed more than 9 months in legal battle with homeowners' association",
-        "description": "Bruce Burtoff has been held for months for civil contempt after refusing to disclose the names of two clients.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/78-year-old-attorney-jailed-more-than-9-months-legal-battle-with-homeowners-association",
+        "id": "currents-e2e981cd-f12e-52dd-8949-5716c59701ff",
+        "title": "Takeaways from AP analysis that found US judges have repeatedly chastised ICE for false claims",
+        "description": "IOWA CITY, Iowa (AP) — In the last two years, federal judges have ruled dozens of times that immigration enforcement officers have made false statements as they pursued the Trump administration’s campaign to deport millions of people.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:03:38.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/takeaways-from-ap-analysis-that-found-us-judges-have-repeatedly-chastised-ice-for-false-claims",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221ba511dd643bb9326d14jpeg.jpg?w=1600",
         "categories": [
+          "Sports",
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-f8bfdd38-34cc-55c5-8361-e5b762cf048d",
-        "title": "'Remarkable soul': US college student shot dead on birthday trip to Toronto - KAIT",
-        "description": "Crowdfunding campaign set up to bring Allen Bethea's body home for burial.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/2026/12/15/remarkable-soul-us-college-student-shot-dead-birthday-trip-toronto",
+        "id": "currents-3d76f6a9-6b90-5843-b399-a1f1855029fa",
+        "title": "Takeaways from AP's reporting on Sudan's worsening hunger crisis",
+        "description": "AL DAEIN, Sudan (AP) — Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises, and experts say the problem is getting worse.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:03:15.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/takeaways-from-aps-reporting-on-sudans-worsening-hunger-crisis",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221b5011dd643bb93268b3jpeg.jpg?w=1600",
         "categories": [
+          "Sports",
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-fff9e121-a3cb-589f-8568-502a2a32f5e9",
-        "title": "Philadelphia firefighter shot and killed - KAIT",
-        "description": "A Philadelphia firefighter is dead after he allegedly went to the wrong house and was shot by the homeowner. (KYW)",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-15T11:18:29.000Z",
-        "url": "https://www.kait8.com/video/2026/12/15/philadelphia-firefighter-shot-killed",
+        "id": "currents-85667767-381a-52d9-8489-314036b05119",
+        "title": "North Penn and Pennridge high school rivalry turns violent as fights erupt after game",
+        "description": "Videos circulating on social media show students throwing punches in a parking lot of Pennridge High School after the game.",
+        "publisher": "6abc",
+        "publisherDomain": "6abc.com",
+        "publishedAt": "2026-12-16T04:52:17.000Z",
+        "url": "https://6abc.com/post/north-penn-pennridge-high-school-rivalry-turns-violent-fights-erupt-basketball-game/20167221",
+        "imageUrl": "https://cdn.abcotvs.com/dip/images/20167539_121526-wpvi-high-school-rivalry-fights-11pm-CC-vid.jpg?w=1600",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-0633d75a-a837-517a-a683-45fb093e69e0",
+        "title": "Dallas basketball player returns to mother's embrace after 19 months in Indonesian prison",
+        "description": "Jarred Shaw, a former basketball player, had an emotional reunion with his family in Dallas after serving 19 months in an Indonesian prison for drug possession.",
+        "publisher": "Wltx",
+        "publisherDomain": "wltx.com",
+        "publishedAt": "2026-12-16T04:46:54.000Z",
+        "url": "https://www.wltx.com/article/news/nation-world/jarred-shaw-return-indonesian-prison-sentence/507-cfd5c589-457c-433c-9f53-40b3af92a642",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-5a3dad0c-c4d4-5e26-a901-30908917ea5c",
+        "title": "Referee Shawn Hochuli assigned to Saints at Buccaneers in Week 15 - Saints Wire",
+        "description": "It'll be veteran referee Shawn Hochuli on the field at Raymond James Stadium when the New Orleans Saints (3-10) visit the Tampa Bay Buccaneers ...",
+        "publisher": "Thenewsstar",
+        "publisherDomain": "thenewsstar.com",
+        "publishedAt": "2026-12-16T04:43:54.000Z",
+        "url": "https://www.thenewsstar.com/story/sports/nfl/saints/2026/12/15/referee-shawn-hochuli-assigned-to-saints-at-buccaneers-in-week-15/93250897007",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-8e98f6bc-cc45-5b59-87cc-f5ba83f6aad6",
+        "title": "Trump Defends His Relationship With Putin As 'positive,' Says Russian Leader 'Wants To Make A Deal’",
+        "description": "Trump, Russia, Putin, G20",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-16T05:07:17.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2648685",
+        "imageUrl": "https://www.bernama.com/storage/photos/c44270ce38cfa09a7ddc158274664d186b221748e7f89-medium",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-40287758-f25a-50d8-86ca-5ec0de75b73e",
+        "title": "One Bread, One Body",
+        "description": "Wednesday, December 16, 2026 Isaiah 45:6-8, 18, 21-25 | Psalm 85:9-14 | Luke 7:18-23“ ‘Are You “He Who is to come” or are we to expect someone else?’ When the men came to Him they said, ‘John the Baptizer sends us to You with this question: Are You “He Who is to come?” ’ ” —Luke 7:19-20Christmas me...",
+        "publisher": "Presentationministries",
+        "publisherDomain": "presentationministries.com",
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "url": "https://www.presentationministries.com/series/obob/obob-2026-12-16-en",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
         ]
       }
     ],
     "Business": [
       {
-        "id": "currents-bd2016f2-2c96-577f-9025-00ad0f988d8a",
-        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-        "description": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+        "id": "currents-a3d5c90f-0c2b-50f0-984e-20bbe8aff1eb",
+        "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+        "description": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
         "publisher": "CNBC",
         "publisherDomain": "cnbc.com",
-        "publishedAt": "2026-12-15T11:00:01.000Z",
-        "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108568310-1796917939025-US-POLITICS-CONGRESS-CYBER-DAVIES-2308584787-Getty.jpg?v=1796938039&w=1920&h=1080",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-f399f11c-d52c-575a-8459-bdf080cb7fa5",
-        "title": "California’s AI Sector Liked Newsom. Becerra May Be Different",
-        "description": "Big Tech has come to know what to expect from outgoing California Governor Gavin Newsom. For two terms, Newsom has been a reliable ally. Despite his recent frenzied push to rein in artificial intelligence, he has long taken a mostly hands-off approach to regulating an industry that undergirds the st...",
-        "publisher": "Bloomberg",
-        "publisherDomain": "bloomberg.com",
-        "publishedAt": "2026-12-15T11:00:08.000Z",
-        "url": "https://www.bloomberg.com/opinion/articles/2026-12-15/california-s-ai-sector-liked-newsom-becerra-may-be-different",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-1971f3a6-dfda-5b78-a385-718ff18af7d9",
-        "title": "National energy supplier to add warehouse complex to East Side property",
-        "description": "The company owns more than 20 acres on the East Side.",
-        "publisher": "Bizjournals",
-        "publisherDomain": "bizjournals.com",
-        "publishedAt": "2026-12-15T11:00:00.000Z",
-        "url": "https://www.bizjournals.com/sanantonio/news/2026/12/15/global-partners-warehouse-development.html?ana=brss_1566",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-65792568-359d-532b-9647-82c517103d2b",
-        "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips By Reuters",
-        "description": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:12:54.000Z",
-        "url": "https://www.investing.com/news/stock-market-news/republican-lawmaker-urges-trump-administration-to-extend-crackdown-on-chinese-access-to-us-chips-5086993",
-        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE120_L.jpg",
+        "publishedAt": "2026-12-16T05:00:22.000Z",
+        "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108571524-1797392813995-gettyimages-2309446926-G20_DORAL.jpeg?v=1797396476&w=1920&h=1080",
         "categories": [
           "Top",
           "U.S.",
@@ -685,594 +725,659 @@
         ]
       },
       {
-        "id": "currents-044f2f0f-d8ce-5ee2-9136-14dac6effe55",
-        "title": "Strive raises SATA preferred dividend rate, declares dividends for SATA and SATS By Investing.com",
-        "description": "Strive raises SATA preferred dividend rate, declares dividends for SATA and SATS",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:12:52.000Z",
-        "url": "https://www.investing.com/news/sec-filings/strive-raises-sata-preferred-dividend-rate-declares-dividends-for-sata-and-sats-93CH-5087017",
-        "imageUrl": "https://content-media.investing.com/news/CryptoBitcoindigital_800x533_L_1641975060.jpg",
+        "id": "currents-7226062e-25f9-559f-9b47-7cf3caaaa931",
+        "title": "EIB and Alpha Bank Greece agree €200m financing for defence sector",
+        "description": "The European Investment Bank (EIB) and Alpha Bank Greece have signed a €200 million financing agreement to support Greek businesses operating across the security and defence supply chain, with the initiative aimed at helping medium-sized companies expand production and meet rising demand. Under the ...",
+        "publisher": "Cyprus Mail",
+        "publisherDomain": "cyprus-mail.com",
+        "publishedAt": "2026-12-16T04:40:00.000Z",
+        "url": "https://cyprus-mail.com/2026/12/16/eib-and-alpha-bank-greece-agree-e200m-financing-for-defence-sector",
+        "imageUrl": "https://cyprus-mail.com/wp-content/uploads/2017/05/alpha-bank.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-8f7b3798-c9bd-5390-b675-e68eb7f07a8f",
-        "title": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material By Reuters",
-        "description": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:12:38.000Z",
-        "url": "https://www.investing.com/news/stock-market-news/australia-says-big-tech-failing-to-tackle-aigenerated-child-sexual-abuse-material-5087016",
-        "imageUrl": "https://content-media.investing.com/news/LYNXNPEB8L10Q_L.jpg",
+        "id": "currents-f03e2a67-000b-58a3-b56a-1bdfd9cd188a",
+        "title": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M",
+        "description": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T04:51:29.000Z",
+        "url": "https://seekingalpha.com/news/4683099-accenture-to-buy-japan-based-cybersecurity-firm-global-security-experts-for-667m",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-5dbda0d0-850f-56c1-bcf7-238fc273fcc6",
+        "title": "Data centre giant AirTrunk lines up renewables to power huge new AI hub",
+        "description": "Wind, solar and batteries will power a huge data centre campus in Melbourne’s north owned by investment giant Blackstone.",
+        "publisher": "Theage",
+        "publisherDomain": "theage.com.au",
+        "publishedAt": "2026-12-16T05:04:26.000Z",
+        "url": "https://www.theage.com.au/business/companies/data-centre-giant-airtrunk-lines-up-renewables-to-power-huge-new-ai-hub-20261216-p61mya.html",
+        "imageUrl": "https://static.ffx.io/images/$zoom_0.19019396551724135%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_38/t_crop_custom/q_86%2Cf_auto/4727a6e6f0e6966d5731312b5f7e60a59b24dac9",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-022c2d6b-de7a-5f66-8936-e6b12ffc3eef",
-        "title": "Cloudflare stock rating reiterated by Citizens on $8.6B AI deal By Investing.com",
-        "description": "Cloudflare stock rating reiterated by Citizens on $8.6B AI deal",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:10:52.000Z",
-        "url": "https://www.investing.com/news/analyst-ratings/cloudflare-stock-rating-reiterated-by-citizens-on-86b-ai-deal-93CH-5087003",
-        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "id": "currents-88618bdb-1bf1-54b0-b007-475d34a63043",
+        "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+        "description": "TSMC picks Texas site for US$22.6 billion chipmaking plant amid US expansion plans. Read more at straitstimes.com.",
+        "publisher": "Straitstimes",
+        "publisherDomain": "straitstimes.com",
+        "publishedAt": "2026-12-16T04:45:00.000Z",
+        "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/38c9ee8047f835d5cbab212177bd3ce267713c6ba759b1390829a0b2435fea07?t=og",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-b2857c30-1612-5a63-b1c7-a0614134cd58",
-        "title": "CoreWeave stock rating reiterated by Citizens amid bond yield concerns By Investing.com",
-        "description": "CoreWeave stock rating reiterated by Citizens amid bond yield concerns",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:10:49.000Z",
-        "url": "https://www.investing.com/news/analyst-ratings/coreweave-stock-rating-reiterated-by-citizens-amid-bond-yield-concerns-93CH-5087002",
-        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-bdf3d524-93ef-5bde-b4ec-a199180c35ca",
-        "title": "Costamare delivers 62% return after InvestingPro’s undervalued call By Investing.com",
-        "description": "Costamare delivers 62% return after InvestingPro’s undervalued call",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:10:20.000Z",
-        "url": "https://www.investing.com/news/investment-ideas/costamare-delivers-62-return-after-investingpros-undervalued-call-93CH-5087001",
-        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-329c2a49-1f31-5a87-9dc4-f4c71976637a",
-        "title": "Why is Dave & Buster’s stock surging today? By Investing.com",
-        "description": "Why is Dave & Buster’s stock surging today?",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:07:56.000Z",
-        "url": "https://www.investing.com/news/stock-market-news/why-is-dave--busters-stock-surging-today-93CH-5086995",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEDAF0IH_L.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-a321ab8e-4d17-56b5-9386-eb905c1be3a1",
-        "title": "Per Aarsleff FY2026 slides: revenue surges 14%, backlog hits record DKK 33bn By Investing.com",
-        "description": "Per Aarsleff FY2026 slides: revenue surges 14%, backlog hits record DKK 33bn",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:06:28.000Z",
-        "url": "https://www.investing.com/news/company-news/per-aarsleff-fy2026-slides-revenue-surges-14-backlog-hits-record-dkk-33bn-93CH-5086994",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3115H_1200_L.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-386b7d4d-8ced-527f-bef0-186afd396434",
-        "title": "Oracle stock price target cut by Citizens to $205 on RPO miss, CapEx surge By Investing.com",
-        "description": "Oracle stock price target cut by Citizens to $205 on RPO miss, CapEx surge",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-15T11:04:56.000Z",
-        "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-by-citizens-to-205-on-rpo-miss-capex-surge-93CH-5086986",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEB070YD_L.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-46b9fdfd-2c8a-5637-96fb-5147ccb7459e",
-        "title": "Hostelworld's CEO Morrison stepping down from role today",
-        "description": "The chief executive of Dublin-based hostel booking company Hostelworld, Gary Morrison, is stepping down from the role and also stepping down as a board director from today.",
-        "publisher": "Rte",
-        "publisherDomain": "rte.ie",
-        "publishedAt": "2026-12-15T11:03:42.000Z",
-        "url": "https://www.rte.ie/news/business/2026/1215/1602979-hostelworlds-ceo-steps-down",
-        "imageUrl": "https://www.rte.ie/images/001ef89d-1600.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-7fd1e27b-a63e-59b7-8734-ede95d3b7cda",
-        "title": "$100,000 lottery ticket sold in south-central Kansas expires in less than a month",
-        "description": "Have you checked your tickets? In Kansas, lottery players have 365 days from the date of a drawing to claim their prizes.",
-        "publisher": "Kansas",
-        "publisherDomain": "kansas.com",
-        "publishedAt": "2026-12-15T11:03:00.000Z",
-        "url": "https://www.kansas.com/news/business/article318547836.html",
-        "imageUrl": "https://www.kansas.com/public/latest-news/5azgyd/picture317280399/alternates/LANDSCAPE_1200/giorgio-trovato-WyxqQpyFNk8-unsplash.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-e25b7470-37d4-541c-8073-a2c7373b7f73",
-        "title": "Makati advances bid for 2027 UNESCO Creative Cities Network - BusinessWorld Online",
-        "description": "Makati City has been selected as one of two Philippine candidates for the 2027 UNESCO Creative Cities Network…",
-        "publisher": "Bworldonline",
-        "publisherDomain": "bworldonline.com",
-        "publishedAt": "2026-12-15T11:00:16.000Z",
-        "url": "https://bworldonline.com/the-nation/2026/12/15/801298/makati-advances-bid-for-2027-unesco-creative-cities-network",
-        "imageUrl": "http://bworldonline.com/wp-content/uploads/2026/12/Public-school-students-in-Makati-participate-in-the-Scriptwriting-Directing-and-Filmmaking-Workshop-part-of-the-Makati-Kultura-Lect.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-bad08b98-2b6a-5907-a22c-c5e760823aa9",
-        "title": "What we know about Stara Capital, the new $500 million launch from an ex-Millennium credit investor",
-        "description": "The new multi-strategy credit hedge fund from George Jikovsk, a former Millennium senior manager, is set to begin trading on January 4.",
+        "id": "currents-b9293436-a117-5481-91e0-9b08987eddc2",
+        "title": "Jeff Dean's bet on AI-powered science is closing in on a $22 billion valuation",
+        "description": "The former Google chief scientist floated several valuations, including $50 billion, before the AI trade lost some of its momentum.",
         "publisher": "Businessinsider",
         "publisherDomain": "businessinsider.com",
-        "publishedAt": "2026-12-15T11:00:02.000Z",
-        "url": "https://www.businessinsider.com/former-millennium-investor-george-jikovski-launching-credit-hedge-fund-2026-12",
-        "imageUrl": "https://i.insider.com/6b203be04fa8f1b815ac262e?width=1200&format=jpeg",
+        "publishedAt": "2026-12-16T04:41:51.000Z",
+        "url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
+        "imageUrl": "https://i.insider.com/6b2201a26a13df8526f54309?width=1200&format=jpeg",
         "categories": [
           "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-5c3463ed-36b2-557f-b072-77c51454c844",
+        "title": "Pakistan military says 10 civilians killed in latest militant attack - The New Indian Express",
+        "description": "One Australian and two South Africans were among the dead and Canada's Barrick Mining Corporation suspended operations at the site. In response to ...",
+        "publisher": "Newindianexpress",
+        "publisherDomain": "newindianexpress.com",
+        "publishedAt": "2026-12-16T04:54:18.000Z",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/16/pakistan-military-says-10-civilians-killed-in-latest-militant-attack",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-2680351a-21d6-581c-91ed-a5221a59eaf6",
+        "title": "Militants kill 10 civilians on Pakistan's southwestern coastal highway, soldier dies in clashes",
+        "description": "The attack prompted Barrick to suspend operations. The separatist Balochistan Liberation Front claimed responsibility. Tuesday's violence erupted in ...",
+        "publisher": "Arabnews",
+        "publisherDomain": "arabnews.pk",
+        "publishedAt": "2026-12-16T04:48:34.000Z",
+        "url": "https://www.arabnews.pk/pakistan/militants-kill-10-civilians-on-pakistans-southwestern-coastal-highway-soldier-dies-in-clashes-3010120",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-946dbd9b-413d-5755-b997-26fbd3a54189",
+        "title": "Meta’s Muse AI launches in India: We tested it in early access",
+        "description": "Meta’s Muse AI launches in India: We tested it in early access",
+        "publisher": "Indiatimes",
+        "publisherDomain": "economictimes.indiatimes.com",
+        "publishedAt": "2026-12-16T04:46:01.000Z",
+        "url": "https://economictimes.indiatimes.com/news/short-videos/metas-muse-ai-launches-in-india-we-tested-it-in-early-access/videoshow/136777858.cms",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-d668cf6f-2a71-5d63-b99f-80dc26169743",
+        "title": "Nvidia's Jensen Huang admitted sex with more foreign women: report",
+        "description": "Nvidia's Jensen Huang admitted sex with more foreign women: report",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T04:41:10.000Z",
+        "url": "https://seekingalpha.com/news/4683097-nvidias-jensen-huang-admitted-sex-with-more-foreign-women-report",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-a95070d2-dfca-5932-86e7-c21f3511f8cc",
+        "title": "Massive Craig Ranch apartment community nabs $243 million refinancing deal",
+        "description": "A major apartment complex in McKinney's Craig Ranch community has landed $243 million in refinancing as the North Texas multifamily market gains momentum headed into the new year. Absorption was particularly strong in Allen, McKinney and Frisco, which together account for about 30% of apartments und...",
+        "publisher": "Bizjournals",
+        "publisherDomain": "bizjournals.com",
+        "publishedAt": "2026-12-16T04:34:43.000Z",
+        "url": "https://www.bizjournals.com/dallas/news/2026/12/15/mckinney-craig-ranch-parkside-cbre-refinancing.html?ana=brss_1566",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-a387c0c4-a5d8-5bb1-b820-a93f64d84518",
+        "title": "8th Pay Commission: Annual increment explained; how much could basic pay rise every year if 3% rate continues? | Mint",
+        "description": "The annual increment determines how a Central government employee's basic salary rises each year. Here's how the 3% increment under the 7th Pay Commission works, how it is calculated, and what employees can expect under the 8th Pay Commission.",
+        "publisher": "Livemint",
+        "publisherDomain": "livemint.com",
+        "publishedAt": "2026-12-16T04:31:39.000Z",
+        "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-annual-increment-explained-how-much-could-basic-pay-rise-every-year-if-3-rate-continues-11797390987410.html",
+        "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/inceee_1797393609864_kvv0_1797393641251_99WG_86c3d91f-2bd9-4bc1-ad57-cc53aa1a489d_44E6.png",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-7ad18393-f1af-5a9e-ba25-d55229a385a3",
+        "title": "CM Kamal Yojana: How to check if your ₹20,000 application is approved or still pending online | Mint",
+        "description": "More than 1.27 lakh applications were received on the first day of CM Kamal Yojana registration in Uttar Pradesh, with 64,306 forms approved. Here's how women can check whether their applications are approved, pending or awaiting verification.",
+        "publisher": "Livemint",
+        "publisherDomain": "livemint.com",
+        "publishedAt": "2026-12-16T04:42:35.000Z",
+        "url": "https://www.livemint.com/money/cm-kamal-yojana-how-to-check-if-your-20-000-application-is-approved-or-still-pending-online-11797394541329.html",
+        "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/Cm_1797395684417_1ltE_1797395684578_F0wi_9d63ccb7-fe35-4e76-a7c2-13e6d457f7c1_3quP.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-e63fd492-7d1a-571a-8c54-0a4728d9061b",
+        "title": "Amazon Fires Back at Mamdani-Backed Delivery Bill, Warns of 5,000 Job Losses and $5 Fees Per Order - Amaz",
+        "description": "Amazon warns NYC delivery bill could cost 5,000 jobs and add $5 per order, while Mamdani backs worker protections ahead of Thursday’s vote.",
+        "publisher": "Benzinga",
+        "publisherDomain": "benzinga.com",
+        "publishedAt": "2026-12-16T04:47:17.000Z",
+        "url": "https://www.benzinga.com/news/politics/26/12/64192134/amazon-fires-back-at-mamdani-backed-delivery-bill-warns-of-5000-job-losses-and-5-fees-per-order",
+        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/OReilly-Standoff-A-Gift.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-daf87b25-b2b3-5290-b031-953b2de3b17a",
+        "title": "‘I Don’t Believe It’: Trump Doubts Zelensky Wants to Make a Peace Deal Because Europe’s Given Him ‘So Muc",
+        "description": "Trump said Putin was ready for a peace deal with Ukraine but accused Zelensky of resisting negotiations and urged Ukraine to hold presidential elections.",
+        "publisher": "Benzinga",
+        "publisherDomain": "benzinga.com",
+        "publishedAt": "2026-12-16T04:41:19.000Z",
+        "url": "https://www.benzinga.com/news/politics/26/12/64192112/trump-accuses-zelensky-of-blocking-peace-deal",
+        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/President-Volodymyr-Zelenskyy-of-Ukraine.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-739f1f5a-5625-58ae-b558-f2a838d06552",
+        "title": "Wednesday's Economic Calendar",
+        "description": "Wednesday's Economic Calendar",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "url": "https://seekingalpha.com/news/4682771-wednesdays-economic-calendar",
+        "categories": [
+          "Top",
+          "U.S.",
           "Business"
         ]
       }
     ],
     "Technology": [],
-    "Science": [],
+    "Science": [
+      {
+        "id": "currents-d6c2dc5a-90b5-500d-a9f2-eb41314f9362",
+        "title": "Routine clinical and urinary markers for bladder urothelial carcinoma detection after negative or equivocal ultrasonography: a two-center retrospective study",
+        "description": "Background: We assessed whether routine urinary measurements improve detection of bladder urothelial carcinoma (BUC) during the initial hematuria work-up aft...",
+        "publisher": "Frontiers",
+        "publisherDomain": "frontiersin.org",
+        "publishedAt": "2026-12-16T05:05:41.000Z",
+        "url": "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.2015477/full",
+        "imageUrl": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/4A5D8893-D608-48FF-ABC5878D4E4E347C/6224F3DC-E923-42CC-891365CC5EED0185/WebsiteWebP_XL-FMOLB_Main%20Visual_Orange_Website.webp",
+        "categories": [
+          "Top",
+          "Science",
+          "U.S."
+        ]
+      }
+    ],
     "Sports": [
       {
-        "id": "currents-cebfef1d-79d9-58b1-bb9c-b707b3540ba4",
-        "title": "Labour maintain clear polling lead as Reform and Tories battle for second place",
-        "description": "The latest Westminster voting intention poll by YouGov puts Labour on 27%, six points ahead of both Reform UK and the Conservatives.",
-        "publisher": "Thelondoneconomic",
-        "publisherDomain": "thelondoneconomic.com",
-        "publishedAt": "2026-12-15T11:09:59.000Z",
-        "url": "https://www.thelondoneconomic.com/politics/labour-continues-to-hold-firm-as-reform-and-tories-battle-for-second-place-in-latest-yougov-poll-412542",
-        "imageUrl": "https://assets.thelondoneconomic.com/uploads/2026/12/labour-yougov-poll.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-f34bd2d4-d227-5351-9361-10ff6180fc23",
-        "title": "A 59-yard try, a burned timeout & the swing that fueled the Bills’ comeback that could bury Packers",
-        "description": "If only the leaguewide disruption in coaches",
+        "id": "currents-4be18640-0898-5587-95ab-0e7d4fd893c3",
+        "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+        "description": "Since he started using AI to help him study, Yero Diamanka has stopped going to his professors’ office hours. Instead, he uploads class notes to a chatbot to create flashcards and practice tests.",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:02:33.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/15/a-59-yard-try-a-burned-timeout-the-swing-that-fueled-the-bills-comeback-that-could-bury-packers",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b1f8a4d11dd643bb9305cbajpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-c27fe1a0-d2c7-5e69-b90e-5eef62c687cb",
-        "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
-        "description": "On his first trip to London since succeeding Tim Cook as Apple CEO, John Ternus sat down with Dezeen for an interview at the Apple Music Hall.",
-        "publisher": "Dezeen",
-        "publisherDomain": "dezeen.com",
-        "publishedAt": "2026-12-15T11:00:00.000Z",
-        "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview",
-        "imageUrl": "https://static-2026.dezeen.com/uploads/2026/12/john-ternus-apple-ceo-interview_dezeen_2364_col_1.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-7808534f-f9d7-565c-9ff0-3d29107c1af5",
-        "title": "Sharks play the Golden Knights after Smith's 2-goal showing",
-        "description": "The San Jose Sharks visit the Vegas Golden Knights after Will Smith scored two goals in the Sharks' 5-2 win against the Vancouver Canucks",
-        "publisher": "Abcnews",
-        "publisherDomain": "abcnews.com",
-        "publishedAt": "2026-12-15T10:50:20.000Z",
-        "url": "https://abcnews.com/Sports/wireStory/sharks-play-golden-knights-after-smiths-2-goal-138933468",
-        "imageUrl": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-916d5ebf-f75e-5374-ab85-06399d1e97b7",
-        "title": "Midterm wins for Democrats raise prospects of fewer book bans in Texas and other red states",
-        "description": "NEW YORK (AP) — George M. Johnson, one of the country’s most banned authors, is finally allowing themselves a moment of optimism.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:01:48.000Z",
-        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/15/midterm-wins-for-democrats-raise-prospects-of-fewer-book-bans-in-texas-and-other-red-states",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b211e1711dd643bb9317ff1jpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-0410ecfb-ad15-5795-8dd7-acc594c6f8df",
-        "title": "Las Vegas set for a loaded Players Era weekend with South Carolina, Texas, USC, Notre Dame",
-        "description": "All eyes will be on Las Vegas this weekend with four of the top five teams in the country playing in the Players Era event.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:01:42.000Z",
-        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/15/las-vegas-set-for-a-loaded-players-era-weekend-with-south-carolina-texas-usc-notre-dame",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b211e1011dd643bb9317f93jpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-a9ea2a09-c299-59b7-92bc-b27b83b3b87d",
-        "title": "No. 16 UConn gets big test against No. 10 Virginia after taking down Kansas",
-        "description": "No. 16 UConn has played shorthanded all season and lost three of its first four games against ranked opponents in a stacked nonconference schedule.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:01:35.000Z",
-        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/15/no-16-uconn-gets-big-test-against-no-10-virginia-after-taking-down-kansas",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b211e0511dd643bb9317f1ajpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-fa1b1f57-fa7d-5021-8311-ddb5e451c69b",
-        "title": "TV that believes in the power of redemption",
-        "description": "Whether your tastes run toward nostalgia, brand new adventures or any old flavour of distraction, here are some entertaining options to consider during this holiday season:",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:00:48.000Z",
-        "url": "https://www.winnipegfreepress.com/arts-and-life/2026/12/15/tv-that-believes-in-the-power-of-redemption",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4729464_web1_FriscoKing_101_PB_0415_0975_RT2.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-4c7364ce-d123-5ac4-86b6-9b0ab246d703",
-        "title": "Winnipeg female paramedics attacked, injured after OD patient regains consciousness",
-        "description": "Two female paramedics are off work after being attacked during an overdose call last week.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:00:39.000Z",
-        "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/15/female-paramedics-attacked-injured-after-od-patient-regains-consciousness",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4801787_web1_261208-law-courts-building-00412.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-f5aa6285-d12e-56fa-bea3-cefcd9c6c6a8",
-        "title": "Microcinema brings underseen movies to light",
-        "description": "Last summer, as the planet was burning, David Knipe was mourning the Globe.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:00:32.000Z",
-        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/arts/2026/12/15/filling-a-cinematic-void",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4801424_web1_28894id_Mirror_0000_Layer-10_w1600.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-a0165228-c44d-5d25-a609-4c62e353b512",
-        "title": "Jazz orchestra bringing Grinch to life in holiday show",
-        "description": "He’s as cuddly as a cactus, as charming as an eel. He’s a bad banana with a greasy black peel.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T11:00:26.000Z",
-        "url": "https://www.winnipegfreepress.com/arts-and-life/2026/12/15/why-this-sound-sounded-glad",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4801572_web1_70-DSC_7712.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-447878a8-f633-5fb8-a687-95d4f2c6c3b3",
-        "title": "Kagame promotes Rwanda’s mining chief to Cabinet despite EU sanctions",
-        "description": "KIGALI, Rwanda (AP) — Rwandan President Paul Kagame promoted the country’s mining chief to lead a new minerals ministry Monday, three days after European Union sanctions against her took effect over the trade in minerals smuggled from rebel-held eastern Congo.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-15T10:55:27.000Z",
-        "url": "https://www.winnipegfreepress.com/world/2026/12/15/kagame-promotes-rwandas-mining-chief-to-cabinet-despite-eu-sanctions",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b211c9d11dd643bb9317defjpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-a4e1e9a5-ce54-5f09-aad5-185260f70bb9",
-        "title": "Panthers visit the Bruins in Atlantic Division action",
-        "description": "The Boston Bruins face the Florida Panthers in a matchup of Atlantic Division squads",
-        "publisher": "Abcnews",
-        "publisherDomain": "abcnews.com",
-        "publishedAt": "2026-12-15T10:50:16.000Z",
-        "url": "https://abcnews.com/Sports/wireStory/panthers-visit-bruins-atlantic-division-action-138933470",
-        "imageUrl": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-4b863e5b-d9f0-5ad7-89d1-d674c404f8fb",
-        "title": "PSG vs. Mamelodi Sundowns - PK King v Africa's PotY in FIFA Intercontinental Cup final!",
-        "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on Wednesday.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final",
+        "publishedAt": "2026-12-16T05:04:10.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/12/16/ai-is-changing-life-on-college-campuses-adding-to-concerns-about-student-mental-health",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221bbc11dd643bb9326d87jpeg.jpg?w=1600",
         "categories": [
           "Sports",
           "Top",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-6261cce3-43ec-5d79-b148-c81094b1fd02",
-        "title": "Barcelona waiting impatiently for Mayssa Baha to come of age for the UWCL",
-        "description": "Rising star Barcelona forward Mayssa Baha will become eligible to represent the club in the UEFA Women's Champions League (UWCL) in 2027, and teammate Ewa Pajor has tipped the Morocco international to make a major impact.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/espn/story/_/id/50787071/barcelona-morocco-mayssa-baha-16-uefa-women-champions-league",
+        "id": "currents-00c71588-d257-5571-9ce6-218f549e1557",
+        "title": "Zelensky says he is willing to step down but Putin looking for reasons not to end war",
+        "description": "Zelensky's five-year term officially ended in 2024, but Ukraine's martial law forbids holding elections during wartime",
+        "publisher": "Independent",
+        "publisherDomain": "independent.co.uk",
+        "publishedAt": "2026-12-16T05:02:10.000Z",
+        "url": "https://www.independent.co.uk/news/world/europe/zelensky-step-down-putin-ukraine-war-russia-b3103500.html",
+        "imageUrl": "https://static.independent.co.uk/2026/12/16/04/2026-12-15T191704Z_2033135899_RC2G8PABDGG1_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY.JPG?width=1200&height=800&crop=1200:800",
         "categories": [
-          "Sports",
-          "Top",
-          "U.S."
+          "Sports"
         ]
       },
       {
-        "id": "currents-757bbfbd-86b1-5362-8223-0c9b362f0da2",
-        "title": "Ex-ref: Chelsea should have had free kick vs. Man City",
-        "description": "Former Premier League referee Dermot Gallagher said Chelsea should have been awarded a free kick during the finale of Saturday's 3-3 draw with Manchester City.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-15T11:13:48.000Z",
-        "url": "https://www.espn.com/football/story/_/id/50782610/chelsea-man-city-free-kick-premier-league",
+        "id": "currents-04cd0b1e-5a9c-5f1b-b8dd-4b769d2a84d4",
+        "title": "Kanga joins Victoria Racing Club’s board after tumultuous election",
+        "description": "John Kanga has won his way on to the Victoria Racing Club board in a remarkable return to racing officialdom that has taken 14 months and included several show cause notices, mounting legal bills and a breach of election rules.",
+        "publisher": "Theage",
+        "publisherDomain": "theage.com.au",
+        "publishedAt": "2026-12-16T04:33:26.000Z",
+        "url": "https://www.theage.com.au/sport/racing/kanga-joins-victoria-racing-club-s-board-after-tumultuous-election-20261216-p61dco.html",
+        "imageUrl": "https://static.ffx.io/images/$zoom_0.2385%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7bd4eee7fd15e4c41178d74ae7fbb99b74663e82",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-638e7e8e-b2ac-5cab-93c2-52e420c3df72",
+        "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
+        "description": "AUS vs NZ 2026/27 Australia vs New Zealand Match Preview: There will be at least two changes for each team after the effects of Perth took their toll with more warm work ahead for the bowlers",
+        "publisher": "Cricinfo",
+        "publisherDomain": "cricinfo.com",
+        "publishedAt": "2026-12-16T04:50:01.000Z",
+        "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-preview",
+        "imageUrl": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426600/426680.6.jpg",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-41921065-b328-5d3b-954d-eae0ba139ede",
+        "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
+        "description": "AL DAEIN, Sudan (AP) — In her last hours, Khadijah Jabrallah’s 11-year-old daughter cried out for food, asking for lentils. The malnourished girl tried to drink some water but was unable to swallow it.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:03:08.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict-toll",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221b4411dd643bb93268aejpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-bcc44ce4-22b5-51bc-bc99-73da1da663d6",
+        "title": "In the Netherlands, you can find Christmas cheer deep underground",
+        "description": "VALKENBURG, Netherlands (AP) — A lord in the Middle Ages used stone from the quarry to build his castle. Town residents spent weeks in the subterranean cold to stay safe from German bombing during World War II. Today, the limestone walls of this Dutch cave are festooned with festive lights for Europ...",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:01:48.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/in-the-netherlands-you-can-find-christmas-cheer-deep-underground",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221b2f11dd643bb932678ejpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-622cefd5-e31e-5451-b8a2-e2b727860b28",
+        "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are'",
+        "description": "COLUMBUS, Ohio (AP) — As a young politician in the 1970s, Mike DeWine believed winning elections would be as simple as putting up enough yard signs and knocking on enough doors. Just shy of his 80th birthday and with a lifetime of elective office behind him, Ohio",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:04:27.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/outgoing-ohio-governor-dewine-says-after-midterms-both-major-parties-must-figure-out-who-they-are",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221bcc11dd643bb9326e4fjpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-e2e981cd-f12e-52dd-8949-5716c59701ff",
+        "title": "Takeaways from AP analysis that found US judges have repeatedly chastised ICE for false claims",
+        "description": "IOWA CITY, Iowa (AP) — In the last two years, federal judges have ruled dozens of times that immigration enforcement officers have made false statements as they pursued the Trump administration’s campaign to deport millions of people.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:03:38.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/takeaways-from-ap-analysis-that-found-us-judges-have-repeatedly-chastised-ice-for-false-claims",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221ba511dd643bb9326d14jpeg.jpg?w=1600",
         "categories": [
           "Sports",
           "Top",
-          "U.S."
+          "World"
+        ]
+      },
+      {
+        "id": "currents-0281d537-8ae3-5e68-aa6e-14a7388db0b0",
+        "title": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
+        "description": "IOWA CITY, Iowa (AP) — Immigration enforcement officers claimed they had warrants that did not exist. They falsely asserted noncitizens had been convicted of crimes. And they made inaccurate statements to keep people in detention.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:03:32.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221b9511dd643bb9326c4fjpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-3d76f6a9-6b90-5843-b399-a1f1855029fa",
+        "title": "Takeaways from AP's reporting on Sudan's worsening hunger crisis",
+        "description": "AL DAEIN, Sudan (AP) — Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises, and experts say the problem is getting worse.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T05:03:15.000Z",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/16/takeaways-from-aps-reporting-on-sudans-worsening-hunger-crisis",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b221b5011dd643bb93268b3jpeg.jpg?w=1600",
+        "categories": [
+          "Sports",
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-d9f6bc3e-8450-5a50-919b-2ca995979743",
+        "title": "Liam Livingstone Retires From IPL To Join Pakistan Super League, Foreign Players' Exodus Continues",
+        "description": "England all-rounder Liam Livingstone has retired from the IPL ahead of the 2027 auction, opting to join the Pakistan Super League.",
+        "publisher": "Ndtv",
+        "publisherDomain": "sports.ndtv.com",
+        "publishedAt": "2026-12-16T04:43:47.000Z",
+        "url": "https://sports.ndtv.com/ipl-2027/liam-livingstone-retires-from-ipl-to-join-pakistan-super-league-foreign-players-exodus-continues-12470650",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/bkqtvaeh5_liam-livingstone-afp_625x300_16_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-87bf95ec-5070-5358-ab9e-4cd2f413e98e",
+        "title": "Mrazova continues to provide clutch goals, leadership for Charge",
+        "description": "OTTAWA - There are players who thrive under pressure and no one has shown more composure for the Ottawa Charge this season than Katerina Mrazova.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T04:43:26.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/15/mrazova-continues-to-provide-clutch-goals-leadership-for-charge",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2215d257117ee7a6c8b504jpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-a1a8ad11-47b6-5ea3-9c11-0689a5768aef",
+        "title": "IPL 2027 Auction: Complete State-Wise List of All 214 Indian Cricketers",
+        "description": "Delhi leads the Indian contingent with 24 players in the IPL 2027 auction register, while several associations have just one representative. Check the complete state-wise list for the IPL 2027 mini-auction.",
+        "publisher": "Mykhel",
+        "publisherDomain": "mykhel.com",
+        "publishedAt": "2026-12-16T04:41:34.000Z",
+        "url": "https://www.mykhel.com/cricket/ipl-2027-auction-complete-state-wise-list-of-all-214-indian-cricketers-461945.html",
+        "imageUrl": "https://images.mykhel.com/img/2026/12/ipl-2027-auction-india-players-42411797396068.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-3621161d-b907-545f-8c74-468a052ddb42",
+        "title": "\"I Blacked Out\" - Alex Pereira Details Terrifying Moment Against Sergei Pavlovich At UFC 335",
+        "description": "Alex Pereira has opened up about Sergei Pavlovich’s barrage at UFC 335, admitting he blacked out during the exchange. The Brazilian’s honest reaction offers a surprising glimpse into the intense encounter.",
+        "publisher": "Ndtv",
+        "publisherDomain": "sports.ndtv.com",
+        "publishedAt": "2026-12-16T04:37:00.000Z",
+        "url": "https://sports.ndtv.com/us/mma/i-blacked-out-alex-pereira-details-terrifying-moment-against-sergei-pavlovich-at-ufc-335-12470721",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/vs0x4v49c_alex-pereira-sergei-pavlovich_625x300_16_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-a2288a5a-db4a-5395-ae6e-cc794ebf4c3b",
+        "title": "Blackwell, Boozer and Rippey lift No. 6 Duke past Campbell",
+        "description": "DURHAM, N.C. (AP) — John Blackwell scored 13 of his 17 points in the first half and No. 6 Duke held off Campbell challenges in the second half for an 80-69 victory Tuesday night.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T04:34:28.000Z",
+        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/15/blackwell-boozer-and-rippey-lift-no-6-duke-past-campbell",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-575c0d52-1eb6-5b5c-a9d1-b0a16a964c25",
+        "title": "Clemson beats South Carolina 66-57 behind Liutauras Lelevicius' 20 points",
+        "description": "COLUMBIA, S.C. (AP) — Liutauras Lelevicius scored 20 points to lead Clemson to a 66-57 victory over South Carolina on Tuesday night.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-16T04:33:11.000Z",
+        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/15/clemson-beats-south-carolina-66-57-behind-liutauras-lelevicius-20-points",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
+        "categories": [
+          "Sports"
         ]
       }
     ],
     "Entertainment": [
       {
-        "id": "currents-bcb4c074-fb06-5644-bb7c-1da7605155de",
-        "title": "[PHOTO] Kang Yu-jung sworn in as 56th culture minister - The Korea Times",
-        "description": "New Culture Minister Kang Yu-jung speaks during an inauguration ceremony held at Government Complex Sejong, Tuesday. Previously, she served as pres...",
-        "publisher": "Co",
-        "publisherDomain": "koreatimes.co.kr",
-        "publishedAt": "2026-12-15T11:07:03.000Z",
-        "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261215/photo-kang-yu-jung-sworn-in-as-56th-culture-minister",
-        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/15/fe0e2f7d-7dd0-48ce-9e59-0f3b88433f92.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-3f20563a-30aa-5c84-9375-c4076a750dab",
-        "title": "Eamonn Holmes's son Declan reflects on his father's funeral",
-        "description": "Eamonn Holmes' son Declan has thanked well-wishers for their support following a 'special send off' for his famous father in Belfast on Monday.",
+        "id": "currents-c08e9533-f4d5-5dac-b602-bc988d0bf43c",
+        "title": "Tommy Little takes aim at radio bosses after he was 'fired' from job",
+        "description": "Tommy Little has taken a cheeky dig at his former radio bosses after he was 'fired' from his job amid a falling out with his long-time presenting partner Carrie Bickmore.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-15T10:55:36.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16370565/Eamonn-Holmess-son-Declan-reflects-fathers-funeral-says-loved-minute-thanks-people-support.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/15/10/113096553-0-image-a-10_1797331717345.jpg",
+        "publishedAt": "2026-12-16T04:51:21.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16372183/Tommy-Little-Carrie-Bickmore-fired.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/16/03/113115103-0-image-m-37_1797391871232.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-3c5668ab-a723-5ee0-b07e-1c1f5fd9ed64",
-        "title": "Journalists Are Sharing Pics Of Their Food And Drinks At Trump's G20 Summit, And, Well, Just Look",
-        "description": "That'll be $3 for a bottle of Trump water.",
+        "id": "currents-a0f2020f-141b-5543-9179-728b8850547f",
+        "title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
+        "description": "Grammy-winning artist Sara Bareilles has donated $1 million in proceeds from her North American tour to mental health organizations.",
+        "publisher": "Rollingstone",
+        "publisherDomain": "rollingstone.com",
+        "publishedAt": "2026-12-16T04:46:33.000Z",
+        "url": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865",
+        "imageUrl": "https://www.rollingstone.com/wp-content/uploads/2026/12/Sara-Bareilles-donates-mental-health-orgs.jpg?w=1600&h=900&crop=1",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-5e84f0ff-bafe-5f7a-b941-b65e4a3c72a1",
+        "title": "Reviewers Feeding Picky Toddlers Say They Love These 27 Products",
+        "description": "Everything is better shaped like a dino (even a fork!)",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-15T11:08:27.000Z",
-        "url": "https://www.buzzfeed.com/mjs538/g20-food-and-drink",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/11/thumb/3tHIE0hFx.jpg?crop=1250:654;0,41%26downsize=1250:*",
+        "publishedAt": "2026-12-16T05:01:02.000Z",
+        "url": "https://www.buzzfeed.com/sallydadisman/picky-eater-toddler-feeding-must-haves",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/19/thumb/r-qhjXfxO.jpg?crop=3000:1571;0,277%26downsize=1250:*",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-765f6d06-a6ce-5280-aca8-ffcea9a693a2",
+        "title": "The Music Quiz: Which city is included in the lyrics of Mumford & Sons’ song Winter Winds?",
+        "description": "Plus: Which wintertime figure is the title of a song by English folk singer Kate Rusby?",
+        "publisher": "Irishtimes",
+        "publisherDomain": "irishtimes.com",
+        "publishedAt": "2026-12-16T04:55:00.000Z",
+        "url": "https://www.irishtimes.com/culture/music/2026/12/16/the-music-quiz-which-city-is-included-in-the-lyrics-of-mumford-sons-song-winter-winds",
+        "imageUrl": "https://www.irishtimes.com/resizer/v2/ZJ6I2MD5XFPUXC6EI4U6BVNAPQ.JPG?smart=true&auth=a4f7d0722811c19771a86b1a237043ae4bbd65cf9844b601e6e2e7643973c072&width=1200&height=630",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-1553d521-c046-5e2f-b45b-78d2e5ef80e9",
-        "title": "12 jazz artists who pushed the genre forward in 2026",
-        "description": "The dozen musicians profiled range from New York pianist and violinist Sarah Lola to London’s genre-crossing Ezra Collective and Los Angeles producer Kiefer Shackelford.",
-        "publisher": "Latimes",
-        "publisherDomain": "latimes.com",
-        "publishedAt": "2026-12-15T11:00:00.000Z",
-        "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-15/12-jazz-artists-who-pushed-genre-forward-in-2026",
-        "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/d0c2e94/2147483647/strip/true/crop/3476x1825+0+0/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fa6%2F57%2F40875572453b8e2a79dbab0b2e18%2Fsarahlola-cs-film-look3-044.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-193bbba6-0c45-58f2-9329-c944c76ed259",
-        "title": "Katherine Ryan reveals she's undergone a £7k Brazilian butt lift",
-        "description": "The comedian, 43, has revealed she's undergone a £7,000 Brazilian butt lift (BBL) after being forced to abandon plans to have her breast implants removed and a tummy tuck.",
+        "id": "currents-9b445bd8-26b5-5374-b7b3-557a3295c7de",
+        "title": "Travis Barker's daughter pays up after allegedly stiffing lash tech",
+        "description": "Travis Barker's daughter Alabama has reportedly paid up after allegedly stiffing a San Diego-based lash tech following online drama.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-15T10:47:26.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16370487/Katherine-Ryan-reveals-shes-undergone-7-000-Brazilian-butt-lift-forced-abandon-plans-breast-implants-removed-tummy-tuck.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/15/10/113096117-0-image-m-14_1797330089316.jpg",
+        "publishedAt": "2026-12-16T04:47:21.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16372901/travis-barker-daughter-alabama-pays-stiffing-lash-tech.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/16/04/113115483-0-image-m-96_1797395546057.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-25059614-0d74-5e1f-8f04-413e06e8ebac",
-        "title": "31 Stocking Stuffers So Good, You Should Throw One In Your Own Stocking — No One Will Know",
-        "description": "Go ahead and be the person who buys an extra one \"just in case.\" 😉",
+        "id": "currents-8c6f2b39-f0f5-57d1-a4f6-5aee9ca9aa63",
+        "title": "Pedro Pascal keeps hands to himself after effusive red carpet displays",
+        "description": "The actor, 51, and Kirby, 38, were in attendance at their Avengers: Doomsday co-star Robert Downey Jr's star ceremony on the Hollywood Walk of Fame.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-16T04:42:45.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16372891/Pedro-Pascal-Vanessa-Kirby-red-carpet-displays.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/16/04/113115297-0-image-m-81_1797393938066.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-2547d61a-20f7-5c10-9e43-b0205c850a70",
+        "title": "Corner Boy by Nik Cohn: A dazzling introduction to the work of a brilliant writer",
+        "description": "As a reporter on subculture scenes, Cohn made it his business to be on the front line",
+        "publisher": "Irishtimes",
+        "publisherDomain": "irishtimes.com",
+        "publishedAt": "2026-12-16T04:42:00.000Z",
+        "url": "https://www.irishtimes.com/culture/books/review/2026/12/19/corner-boy-by-nik-cohn-the-lifes-work-of-an-acerbic-music-critic-and-expert-profiler",
+        "imageUrl": "https://www.irishtimes.com/resizer/v2/3PAQVL5EQ5CFVAW44I5WQF4CWU.jpg?smart=true&auth=6f6978ed738ed0ecad2dfd7ecc99d18810ff391f4ba73dc514782b97e0cfea95&width=1200&height=630",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-ae4adbae-21a4-51cb-b03f-ffcda998795e",
+        "title": "Ilhan Omar says Milwaukee mosque shooter sent her ‘Islamophobic’ threats before attack",
+        "description": "Omar made the disclosure at a congressional news conference addressing anti-Muslim hostility, as lawmakers called for stronger protections for Muslim communities and places of worship",
+        "publisher": "Meaww",
+        "publisherDomain": "news.meaww.com",
+        "publishedAt": "2026-12-16T04:33:01.000Z",
+        "url": "https://news.meaww.com/ilhan-omar-says-milwaukee-mosque-shooter-sent-her-islamophobic-threats-before-attack",
+        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1797392792429_0064ef11d6fe.jpg_1200_630",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-d7b84ef2-6e0e-5052-a3d2-08158154c98f",
+        "title": "Kajol Says Daughter Nysa Devgn Will Not Join Bollywood: 'She Isn’t Interested'",
+        "description": "Kajol revealed that her daughter Nysa Devgn faces pressure to join Bollywood despite having no interest in acting.",
+        "publisher": "News18",
+        "publisherDomain": "news18.com",
+        "publishedAt": "2026-12-16T04:31:18.000Z",
+        "url": "https://www.news18.com/movies/bollywood/kajol-says-daughter-nysa-devgn-will-not-join-bollywood-she-isnt-interested-ws-l-10469083.html",
+        "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/12/kajol-nysa-2026-12-b518b8e2511399a90704f56f29d29a66-1200x675.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-f549197d-273d-5ab2-863a-5322e9d2e71a",
+        "title": "Just 24 Somewhat Strange But Delightful Gifts",
+        "description": "Nothing is going to beat the look on their face when they open this “desk goose” and these lightsaber chopsticks.",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-15T11:01:03.000Z",
-        "url": "https://www.buzzfeed.com/dayshavedewi/stocking-stuffers-youll-want-to-put-in-own-stocking",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/08/thumb/zw8NzRwjR.jpg?crop=2999:1570;0,2%26downsize=1250:*",
+        "publishedAt": "2026-12-16T04:31:02.000Z",
+        "url": "https://www.buzzfeed.com/emmalord9/somewhat-strange-delightful-gifts-an",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/03/thumb/f2m3w5eD6.jpg?crop=2985:1990;7,0&resize=1250:830",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-1a2243db-e742-52c2-8c28-083b9d6997af",
-        "title": "Country comedy is back, and queer performers are rewriting the punchlines",
-        "description": "Comedians and performers including Shane McAnally, Danae Hays and Andi Marie Tillman are blending country songs, Southern storytelling and sketch comedy onstage and online.",
-        "publisher": "Latimes",
-        "publisherDomain": "latimes.com",
-        "publishedAt": "2026-12-15T11:00:00.000Z",
-        "url": "https://www.latimes.com/entertainment-arts/story/2026-12-15/country-comedy-is-back-queer-performers-are-rewriting-punchlines",
-        "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/988699a/2147483647/strip/true/crop/2458x1290+0+0/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3b%2F26%2Ffb84e409447489141efdaf22b5f0%2F121523-shane-mcanally14428-preferred-headshot-credit-robby-klein.jpg",
+        "id": "currents-c9e7c17c-5255-58ff-a373-5fb411350261",
+        "title": "Sports Broadcasting Hall of Fame inducts former Disney CEO Bob Iger",
+        "description": "Among the 2026 inductees of the Sports Broadcasting Hall of Fame was Bob Iger, the former CEO, and current board member of Disney.",
+        "publisher": "6abc",
+        "publisherDomain": "6abc.com",
+        "publishedAt": "2026-12-16T04:30:35.000Z",
+        "url": "https://6abc.com/story/sports-broadcasting-hall-fame-inducts-bob-iger-former-disney-ceo/20167174",
+        "imageUrl": "https://cdn.abcotvs.com/dip/images/20167141_121526-wabc-bob-iger-img.jpg?w=1600",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-5b98578b-3656-5c4e-a36b-760f5af072b1",
-        "title": "‘Avengers: Doomsday’ gets mixed reviews from first reactions",
-        "description": "A “once-in-a-generation triumphant” or the “weakest” Avengers film so far",
-        "publisher": "Nme",
-        "publisherDomain": "nme.com",
-        "publishedAt": "2026-12-15T10:57:35.000Z",
-        "url": "https://www.nme.com/news/film/avngers-doomsday-mixed-reviews-chris-evans-robert-downey-hemsworth-3978914",
-        "imageUrl": "https://www.nme.com/wp-content/uploads/2026/12/Chris-Evans-in-Avengers-Doomsday.jpg",
+        "id": "currents-ab8cfb84-f85a-5b47-8b3b-ac372ecc517f",
+        "title": "Video shows moments before off-duty CBP officer fatally shoots Olivia Kim Quinn in San Francisco",
+        "description": "Olivia Kim Quinn's family disputed the officer's account as authorities investigated the road-rage confrontation and examined his self-defense claim",
+        "publisher": "Meaww",
+        "publisherDomain": "news.meaww.com",
+        "publishedAt": "2026-12-16T04:28:09.000Z",
+        "url": "https://news.meaww.com/video-shows-moments-before-off-duty-cbp-officer-fatally-shoots-olivia-kim-quinn-in-san-francisco",
+        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1797394072288_6137c420e3f5.jpg_1200_630",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-2d43816c-17a0-5881-97ef-86f6e319ed9e",
-        "title": "Eamonn Holmes' girlfriend Katie Alexander heads to Belfast after funeral snub",
-        "description": "Eamonn Holmes' girlfriend Katie Alexander is said to be flying to Belfast to visit his grave, after watching the funeral from home whilst ex-wife Ruth Langsford attended instead",
-        "publisher": "Mirror",
-        "publisherDomain": "mirror.co.uk",
-        "publishedAt": "2026-12-15T10:55:05.000Z",
-        "url": "https://www.mirror.co.uk/3am/celebrity-news/eamonn-holmes-grave-katie-alexander-37979073",
-        "imageUrl": "https://i2-prod.mirror.co.uk/article37965873.ece/ALTERNATES/s1200d/1_Eamonn-Holmes-and-Katie.jpg",
+        "id": "currents-3e1aacc3-9500-51aa-ab66-9653780983b7",
+        "title": "Justin Timberlake addresses Britney Spears' abortion 3 years after her emotional revelation",
+        "description": "Justin Timberlake said the decision to end the pregnancy was mutual and felt that Britney Spears’ account had been 'misconstrued'",
+        "publisher": "Meaww",
+        "publisherDomain": "news.meaww.com",
+        "publishedAt": "2026-12-16T04:24:07.000Z",
+        "url": "https://news.meaww.com/justin-timberlake-addresses-britney-spears-abortion-3-years-after-her-emotional-revelation",
+        "imageUrl": "https://media.pubninja.com/articles/brand-5/covers/1797392714026_d5531b99f7e7.jpg_1200_630",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-b2ea48a2-72ab-5489-9eef-9ee78c013e5d",
-        "title": "Answer These 10 Questions And Find Out The Perfect Book For You!",
-        "description": "Have you ever wondered if there’s a piece of literature that suits you perfectly?",
+        "id": "currents-1961ae9b-4c34-50e9-ab96-e20787e3e5b5",
+        "title": "Kim Kardashian reacts to Kourtney's $1 billion Lemme deal",
+        "description": "Kim Kardashian congratulated her elder sister on Instagram and revisited an old argument, admitting she had been wrong about her business ambitions",
+        "publisher": "Meaww",
+        "publisherDomain": "news.meaww.com",
+        "publishedAt": "2026-12-16T04:22:06.000Z",
+        "url": "https://news.meaww.com/kim-kardashian-reacts-to-kourtneys-1-billion-lemme-deal",
+        "imageUrl": "https://media.pubninja.com/articles/brand-5/covers/1797393584099_68f67b55dc1c.jpg_1200_630",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-99fafc49-a2f4-5a79-8976-d9c3c1bc3a6b",
+        "title": "Only A True Survival Expert Can Get Through This Mouse Quiz Without Getting Caught In A Trap",
+        "description": "Think you've got what it takes to live in the walls? Test your mouse-survival smarts and find out if you'd make it or get caught.",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-15T10:51:02.000Z",
-        "url": "https://www.buzzfeed.com/awfulfan195/bookmarked-answer-these-10-question-and-find-out-the-perfect",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/16/thumb/ZBchnS-xK.jpg?crop=1245:830;2,0&resize=1250:830",
+        "publishedAt": "2026-12-16T04:21:02.000Z",
+        "url": "https://www.buzzfeed.com/artisticsunflower504/could-you-actually-survive-as-a-house-mouse",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/22/thumb/TUTis8raa.jpg?crop=2999:1570;0,213%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-db5e6a4c-e2c2-5f5f-aac7-631e00a2e377",
-        "title": "EastEnders legend, 61, hailed 'beautiful' in new role 14 years after soap axe",
-        "description": "An EastEnders legend has been hailed \"beautiful\" as she's shared a glimpse behind the scenes of her new role. It's been 14 years since she appeared in the soap for the final time",
-        "publisher": "Mirror",
-        "publisherDomain": "mirror.co.uk",
-        "publishedAt": "2026-12-15T10:34:41.000Z",
-        "url": "https://www.mirror.co.uk/tv/tv-news/eastenders-legend-61-hailed-beautiful-37979132",
-        "imageUrl": "https://i2-prod.mirror.co.uk/article36634209.ece/ALTERNATES/s1200d/1_EASTENDERS.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-5585808f-b2c4-58b6-a3f8-ee7eaf58228a",
-        "title": "Autentic's Rescue Of Gedeon Continues With 440Hz Music Catalog Deal",
-        "description": "440Hz has acquired 50% of Gedeon Media Group's music publishing rights and will oversee music rights administration for Gedeon Studios with Autentic.",
-        "publisher": "Deadline",
-        "publisherDomain": "deadline.com",
-        "publishedAt": "2026-12-15T10:32:56.000Z",
-        "url": "https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504",
-        "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/cb60d64c-e664-41d3-a9ff-8b3118cc1a8a.jpeg?w=1024",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-2d2ed0bd-35ec-591c-92e8-b740d0a229be",
-        "title": "35 Things To Help You Squash Infuriating Body Issues *Before* 2027 Arrives",
-        "description": "It's like gifting yourself an everything shower for your whole self before the new year.",
+        "id": "currents-e7085282-c00e-5ab3-83b0-55d2f337e127",
+        "title": "People Who’ve Worked With Celebrities Are Sharing The Things We Probably Don’t Know About Them",
+        "description": "\"One of the best ways to put older male celebrities in their place is to gush about how your mom has been a fan of them forever. It really works.\"",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-15T10:31:02.000Z",
-        "url": "https://www.buzzfeed.com/ashleyschumacher/things-to-help-you-squash-infuriating-body-issues-before",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/18/thumb/C-TfaMlQm.jpg?crop=2999:1570;0,2%26downsize=1250:*",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-f1bdbb2b-9d2e-51f5-b281-a1cb782eb470",
-        "title": "The Walking Dead spin-off cancelled after three seasons - but there's still good news for fans",
-        "description": "As one door closes, another opens.",
-        "publisher": "Radiotimes",
-        "publisherDomain": "radiotimes.com",
-        "publishedAt": "2026-12-15T10:30:12.000Z",
-        "url": "https://www.radiotimes.com/tv/drama/walking-dead-spin-off-cancelled-newsupdate",
-        "imageUrl": "https://images.production.immediate.co.uk/volatile/sites/3/2026/05/0702TWD-DeadCityS02-26f95e7.jpg?resize=1200%2C630",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-cf80922c-c2db-53b3-9da1-1a8995869716",
-        "title": "Pokémon Flowing Fists: Release date and what to expect",
-        "description": "New year, new set!",
-        "publisher": "Radiotimes",
-        "publisherDomain": "radiotimes.com",
-        "publishedAt": "2026-12-15T10:38:09.000Z",
-        "url": "https://www.radiotimes.com/technology/gaming/pokemon-flowing-fists-release-date",
-        "imageUrl": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/me07-banner-resized-1600x1066-bbd5216.jpg?resize=1200%2C630",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-07480050-78c0-5e05-a33d-d57c390b8938",
-        "title": "43 Extremely Rare, Mind-Blowing Photos From The 1980s That Show How Wildly Different Things Used To Be",
-        "description": "Holy crap.",
-        "publisher": "Buzzfeed",
-        "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-15T10:31:04.000Z",
-        "url": "https://www.buzzfeed.com/ajanibazile/unique-1980s-photos",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/21/thumb/QBnYmKml9.jpg?crop=2999:1570;1,0%26downsize=1250:*",
+        "publishedAt": "2026-12-16T04:16:03.000Z",
+        "url": "https://www.buzzfeed.com/jake_farrington/firsthand-celebrity-gossip-stories-reddit-fs",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2025-11/21/23/thumb/c--0XxRR5.jpg?crop=3000:1571;0,211%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
