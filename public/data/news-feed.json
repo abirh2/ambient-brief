@@ -1,50 +1,49 @@
 {
   "schemaVersion": 1,
   "provider": "currents",
-  "generatedAt": "2026-12-20T22:43:13.369Z",
-  "sourceFetchedAt": "2026-12-20T22:43:13.369Z",
+  "generatedAt": "2026-12-21T01:58:07.802Z",
+  "sourceFetchedAt": "2026-12-21T01:58:07.802Z",
   "status": "success",
   "categories": {
     "Top": [
       {
-        "id": "currents-569aaaef-9572-5bb8-9d56-6dd43dbc23c7",
-        "title": "BBC World Service - Business Daily, What happened to Turkey's 4,000% returns?",
-        "description": "Investors lost savings and a financial investigator who raised the alarm was detained",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-20T21:30:00.000Z",
-        "url": "https://www.bbc.co.uk/programmes/w3ct8ggy",
-        "imageUrl": "https://ichef.bbci.co.uk/images/ic/1200x675/p0pv1sr5.jpg",
+        "id": "currents-676593a1-7f4b-578c-868b-8b4259514def",
+        "title": "Trump’s Hollywood Tax Credit will have to wait — for a Democratic Congress",
+        "description": "The Hollywood Tax Credit did not have a happy ending in 2026. The Republican-run Congress looks set to give up on the measure — even though it had support from both sides of the aisle, and from Pre…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:46:39.000Z",
+        "url": "https://nypost.com/2026/12/20/opinion/trumps-hollywood-tax-credit-will-have-to-wait-for-democrats",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/compfilm.jpg?quality=75&strip=all&w=1200",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-000f8080-abe1-5088-98c9-167f487513cf",
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+        "publisher": "CNBC",
+        "publisherDomain": "cnbc.com",
+        "publishedAt": "2026-12-21T01:20:09.000Z",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-d883a34e-e2e6-5c71-8e3c-8824620d7310",
-        "title": "What 99 Answering Service Pricing Pages Reveal About Home-Service Billing Math (Dec 2026 Dataset)",
-        "description": "Primary-source teardown of 99 answering services and AI receptionists (71 published, 28 quote-only) checked Dec 20, 2026, plus Python code to query the CC-BY-4.0 JSON/CSV dataset.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:44.000Z",
-        "url": "https://dev.to/oncrew/what-99-answering-service-pricing-pages-reveal-about-home-service-billing-math-dec-2026-dataset-3m6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs4pasrscfq7ms96jv9qg.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-3940736e-333a-5fe2-ac28-4faeab8faa45",
-        "title": "FAA officials push for AI to take over some air traffic controller duties",
-        "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers. (Source: CNN Newsource)",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:20.000Z",
-        "url": "https://www.kait8.com/video/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties",
-        "imageUrl": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-20-2026%2Ft_1312912e57cf42449b5062b9b6c3c3ba_name_file_1280x720_2000_v3_1_.jpg?auth=b9c8120a5f13b135630fd182091a35112196aeb8daa5c04d38a44e57d4c1bda9&width=1200&height=600&smart=true",
+        "id": "currents-76c03404-0e82-5d60-ac0d-fc5f7fa3d08e",
+        "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+        "description": "U.S. Central Command says 122 ships have cleared its Iran blockade on humanitarian grounds as Washington and Tehran clash over food and medicine access.",
+        "publisher": "Fox News",
+        "publisherDomain": "foxnews.com",
+        "publishedAt": "2026-12-21T01:51:23.000Z",
+        "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
+        "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uss-carl-m.-levin.jpg",
         "categories": [
           "Top",
           "World",
@@ -52,14 +51,30 @@
         ]
       },
       {
-        "id": "currents-18969726-7cd6-5f77-84cf-8b74f994852b",
-        "title": "What's the top Christmas cookie? Hint: It's not chocolate chip",
-        "description": "Italian cookies topped Goldbelly's Christmas cookie rankings. See why CEO Joe Ariel thinks",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-20T22:37:28.000Z",
-        "url": "https://www.usatoday.com/story/food/2026/12/20/top-christmas-cookie-italian-cookies/93273498007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/20/USAT/93321670007-holiday-dessert-spreads-111320300-ppi-print-158.jpg?auto=webp&crop=6191,3483,x0,y0&format=pjpg&width=1200",
+        "id": "currents-62ae7e70-39d3-5776-95b4-8ce9deccfdec",
+        "title": "The Daily Room: a new escape room every day",
+        "description": "A new hand-drawn escape room every day. Search the room, solve the puzzles, find the way out. Free, in your browser, no sign-up.",
+        "publisher": "Thedailyroom",
+        "publisherDomain": "thedailyroom.io",
+        "publishedAt": "2026-12-21T01:47:46.000Z",
+        "url": "https://thedailyroom.io/",
+        "imageUrl": "https://thedailyroom.io/card.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-1a9e66c4-971b-5227-af18-8ffcc8b54957",
+        "title": "Baker Mayfield takes vicious dig at Browns after Buccaneers get eliminated from playoffs",
+        "description": "Baker Mayfield still has jokes about the Browns.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:52:40.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/baker-mayfield-takes-vicious-dig-at-browns-after-buccaneers-get-eliminated-from-playoffs",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-k41txls3a-1797814174843.jpg?quality=75&strip=all&1797796239&w=1200",
         "categories": [
           "Top",
           "World",
@@ -67,46 +82,14 @@
         ]
       },
       {
-        "id": "currents-8ddec68d-b23f-5cc2-a6cf-1e8e7715f2b8",
-        "title": "Spring Boot @ConfigurationProperties Validation: Fail Fast on Bad Config at Startup",
-        "description": "A missing timeout, a negative batch size, or a blank API base URL should not be discovered by the...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:28.000Z",
-        "url": "https://dev.to/backendautomationlab/spring-boot-configurationproperties-validation-fail-fast-on-bad-config-at-startup-32e",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F94l1db5by8ayx01dqchr.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-0da57861-1fe9-5f00-9661-4e25d5699a79",
-        "title": "Looking for your first open-source PR? Help test PreFlight with a keyboard",
-        "description": "I built 4P3X PreFlight™ because I kept losing track of which ZIP was the working build. It’s a free,...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:24.000Z",
-        "url": "https://dev.to/kyzelkreates/looking-for-your-first-open-source-pr-help-test-preflight-with-a-keyboard-5dj",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw24zp28bbyjnxnlk0psk.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-d0a74c79-1409-523b-88ad-d47158829acc",
-        "title": "A fight to save 2 lives after C-section takes frightening turn",
-        "description": "A scheduled C-section turned into a life-threatening emergency for a mother and her unborn baby.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:19.000Z",
-        "url": "https://www.kait8.com/video/2026/12/20/fight-save-2-lives-after-c-section-takes-frightening-turn",
-        "imageUrl": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-20-2026%2Ft_e53e0ce6dc584fab9678258aa5d151ca_name_file_1280x720_2000_v3_1_.jpg?auth=d50fb5acbed1355a2e3f37d4b31de4c3cac1007f85e2a82e009279173f73f62c&width=1200&height=600&smart=true",
+        "id": "currents-dbc8795b-2392-5662-84e0-134af3addc39",
+        "title": "Myles Garrett opens up about family tragedy after dominant Rams performance",
+        "description": "Myles Garrett had waited almost all season for a game like this. Two sacks. Two forced fumbles. A performance that helped the Rams beat the Cowboys 30-23 on Sunday and keep their playoff hopes movi…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:50:23.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/myles-garrett-opens-up-about-family-loss-after-rams-win",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-p3l3xitpp-1797817637386.jpg?quality=75&strip=all&1797799693&w=1200",
         "categories": [
           "Top",
           "World",
@@ -114,14 +97,14 @@
         ]
       },
       {
-        "id": "currents-5ef8bb40-35fa-57c6-ab9d-91ac4a8187af",
-        "title": "New Orleans Saints announce inactive players for Week 15 at Buccaneers",
-        "description": "The New Orleans Saints announced their inactive players for Week 15's road game against the Tampa Bay Buccaneers. Here's who's out for Sunday.",
-        "publisher": "Usatoday",
-        "publisherDomain": "saintswire.usatoday.com",
-        "publishedAt": "2026-12-20T22:37:28.000Z",
-        "url": "https://saintswire.usatoday.com/story/sports/nfl/saints/2026/12/20/saints-inactive-players-buccaneers-injury-report/93320243007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/images/smg/2024/10/17/SMGW/75724537007-34-113928.png?auto=webp&crop=1919,1079,x0,y0&format=pjpg&width=1200",
+        "id": "currents-deb9cc37-cbc4-51a8-a270-3fe25e0b455f",
+        "title": "Jaylen Warren appears to back some of Aaron Rodgers’ Steelers ‘culture’ concerns after tie with Ravens",
+        "description": "Following Sunday’s 13-13 tie with the Ravens, Warren not so subtly seemed to call out McCarthy about the way the offense has been going.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:49:37.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/jaylen-warren-appears-to-back-aaron-rodgers-steelers-culture-concerns",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-jazg72tam-1797816877177.jpg?quality=75&strip=all&1797798951&w=1200",
         "categories": [
           "Top",
           "World",
@@ -129,106 +112,14 @@
         ]
       },
       {
-        "id": "currents-258041f6-c3bb-5fa0-bc2e-a07dc7087df5",
-        "title": "Three requested platforms, three API results, one missing destination",
-        "description": "A video job requests three platforms. The API returns three destinations. Can you mark the batch...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:37:17.000Z",
-        "url": "https://dev.to/devhumancode/three-requested-platforms-three-api-results-one-missing-destination-emm",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fksvn0p5y8vsf3vwfwwur.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-bf1d0bf6-73a4-56fb-adb2-748f1cd015b3",
-        "title": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap",
-        "description": "Expert recap and game analysis of the Baltimore Ravens vs. Pittsburgh Steelers NFL game from December 20, 2026 on ESPN.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-20T22:36:53.000Z",
-        "url": "https://www.espn.com/futbol-americano/nfl/cronica?juegoId=401873128",
-        "imageUrl": "http://s.espncdn.com/stitcher/sports/football/nfl/events/401873128.png?templateId=espn.com.share.1",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-c727cfa6-113e-57fc-af81-cece127e888c",
-        "title": "DeepSeek API Pricing (2026): V4.1-Flash, V4-Pro & Cache Math",
-        "description": "Official 2026 DeepSeek API pricing per 1M tokens: V4.1-Flash ($0.15/$0.60), V4-Pro ($0.66/$1.98), 50% off-peak UTC hours, and 98% cache math.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:34:17.000Z",
-        "url": "https://dev.to/blobxiaoyao/deepseek-api-pricing-2026-v41-flash-v4-pro-cache-math-bac",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fappliedaihub.org%2F_astro%2Fdeepseek-api-pricing.D6apqWLB_Z1quVC6.webp",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-c4a31b0d-96f7-5cac-a483-ff4e8f105c42",
-        "title": "Folio: building a daily index of long-form writing on Farcaster",
-        "description": "Farcaster now supports long-form posts alongside short casts. In practice, long pieces compete with...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:27.000Z",
-        "url": "https://dev.to/pedi/folio-building-a-daily-index-of-long-form-writing-on-farcaster-5g76",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyxal5wjeqpb89rmkbdp.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-44366f2f-f91f-5441-923f-631d3a086e4d",
-        "title": "WsgiDAV authorized dot-segment paths against the wrong WebDAV share",
-        "description": "A source-based English review of CVE-2026-150378 affecting WsgiDAV: technical scope, limitations, and defensive action.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:16.000Z",
-        "url": "https://dev.to/kozhevniko/wsgidav-authorized-dot-segment-paths-against-the-wrong-webdav-share-3km6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyu5xvinrhasks76klm60.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-29e8f4c9-2657-5e83-a01e-6935c6ec538e",
-        "title": "This Quiz Will Measure Your Cooking Aptitude",
-        "description": "But if I don't press down on my burgers with a metal spatula while I'm cooking them, how will I feel like a cartoon chef?",
-        "publisher": "Buzzfeed",
-        "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-20T22:31:02.000Z",
-        "url": "https://www.buzzfeed.com/audreyworboys/cooking-aptitude-quiz",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/MWWiCgaGe.jpg?crop=2500:1309;0,173%26downsize=1250:*",
-        "categories": [
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-69965791-286d-5244-9826-2e921bea9e7e",
-        "title": "TikTok fined $2 billion as EU targets features that keep users scrolling - KAIT",
-        "description": "The EU's executive arm said its investigation found that TikTok neglected to assess the “serious risks” that the video-sharing platform's design ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:21.000Z",
-        "url": "https://www.kait8.com/2026/12/20/tiktok-fined-2-billion-eu-targets-features-that-keep-users-scrolling?outputType=amp",
+        "id": "currents-d19379bf-958c-5d7e-a30d-3e409a8a73e4",
+        "title": "Heroes, zeros from Jets’ win over Cardinals: Kingsley Enagbare was a one-man wrecking crew",
+        "description": "Heroes, zeros and the full blitz from the Jets’ 35-14 win over the Cardinals on Sunday:",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:49:25.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/heroes-zeros-from-jets-win-over-cardinals-kingsley-enagbare-was-a-one-man-wrecking-crew",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42746610.jpg?quality=75&strip=all&w=1200",
         "categories": [
           "Top",
           "World",
@@ -236,30 +127,174 @@
         ]
       },
       {
-        "id": "currents-2e5b8ec8-7952-5146-89e9-c9c79588e2e7",
-        "title": "Murder suspect captured back at hospital after escape, authorities say - KAIT",
-        "description": "Eric Peppers, 20, was last seen leaving Grady Memorial Hospital around 6 a.m. Friday, DeKalb County police previously said. He had been receiving ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:20.000Z",
-        "url": "https://www.kait8.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say",
+        "id": "currents-822ff983-2e3e-534c-9f7e-ffb3a0b228db",
+        "title": "Three Silent Bugs in DeFi Token Risk and Yield Bots (With Live Base Data)",
+        "description": "Most DeFi monitoring bots and AI trading agents look fine on a happy-path curl test and break quietly...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:47:33.000Z",
+        "url": "https://dev.to/webinstudioplugins/three-silent-bugs-in-defi-token-risk-and-yield-bots-with-live-base-data-4l5d",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qtdpn5rmtc6wmdlgne8.png",
         "categories": [
           "Top",
-          "World",
+          "Technology",
+          "Science",
           "U.S."
+        ]
+      },
+      {
+        "id": "currents-f2da8f6c-a774-53f6-969e-8a6d11554b63",
+        "title": "Free-Tier Sandbox Sabotage: Why 50-Lead Tests Hide Webhook Retry Storms",
+        "description": "Picture a familiar scenario. You run 50 test leads through your webhook pipeline, every CRM record...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:47:20.000Z",
+        "url": "https://dev.to/instachime/free-tier-sandbox-sabotage-why-50-lead-tests-hide-webhook-retry-storms-jpk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg46lmajwv8ggmi8r3ni7.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-673334e4-0c29-5c89-8eaf-cfb021736da7",
+        "title": "Inspecting Current Account Subscription State in a Small SaaS Dashboard — Credential-Safe Reviews",
+        "description": "The useful design choice is not which dashboard widget to render. It is where the evidence for that...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:47:13.000Z",
+        "url": "https://dev.to/zanesterling7589/inspecting-current-account-subscription-state-in-a-small-saas-dashboard-credential-safe-reviews-1gpa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgpslbpzd12655yx8l9d4.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-ede2ec87-d626-5508-8a9f-8747c295598e",
+        "title": "I Read Japan's 92-Page AI Development Guidebook: Humans Stay Responsible, AGENTS.md Is the Source of Truth",
+        "description": "Even when artificial intelligence (AI) handles much of the development work, humans remain...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:53.000Z",
+        "url": "https://dev.to/moruku36/i-read-japans-92-page-ai-development-guidebook-humans-stay-responsible-agentsmd-is-the-source-5bpb",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmzllep3ewyeehwtgp2wl.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f4353405-6a7c-54d3-984f-e2ac178cb392",
+        "title": "How to Store Private Tenant Files — Keep Ownership Checks Explicit",
+        "description": "To store a private tenant file, check ownership in the backend and choose the upload path by file...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:47.000Z",
+        "url": "https://dev.to/jethrorhodes8268/how-to-store-private-tenant-files-keep-ownership-checks-explicit-1m50",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvg94zczlyrivt7rlqprm.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-a787fc6c-33c8-5a50-9b21-7fbdc6bd0fa8",
+        "title": "The approval covered one payment. The bank file covered another.",
+        "description": "A procurement team approved a $6,200 payment to a supplier account ending 4471. The approval screen...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:15.000Z",
+        "url": "https://dev.to/hackboxvicky/the-approval-covered-one-payment-the-bank-file-covered-another-56i8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm67goto1rukt5vl8e5ub.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-ae3b50b2-8a18-5e0d-814b-8434abb2affa",
+        "title": "We Audited 617 US Public-Sector PDFs with veraPDF Ahead of ADA Title II: 99.8% Failed ISO 14289-1",
+        "description": "Canonical source & interactive benchmark tables: 2027 ADA Title II Public-Sector PDF...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:05.000Z",
+        "url": "https://dev.to/certsimlab/we-audited-617-us-public-sector-pdfs-with-verapdf-ahead-of-ada-title-ii-998-failed-iso-14289-1-500g",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6thsnamlhlhdbs78pwrq.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-b1c2e3b8-8b7e-5378-816e-70baac9ac3e4",
+        "title": "A 2027 U-shaped kitchen: 48.9 sqft needs 2 slabs, and a 54-inch return instead of 53 adds $1,760",
+        "description": "A 2027 Q1 U-shaped kitchen in Quartz Level 2: a 108 × 25.5 in back run, a 72 × 25.5 in left return...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:45:15.000Z",
+        "url": "https://dev.to/gjsdly1star/a-2027-u-shaped-kitchen-489-sqft-needs-2-slabs-and-a-54-inch-return-instead-of-53-adds-1760-5gjk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28hrv96jucui7pamtbct.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       }
     ],
     "U.S.": [
       {
-        "id": "currents-d883a34e-e2e6-5c71-8e3c-8824620d7310",
-        "title": "What 99 Answering Service Pricing Pages Reveal About Home-Service Billing Math (Dec 2026 Dataset)",
-        "description": "Primary-source teardown of 99 answering services and AI receptionists (71 published, 28 quote-only) checked Dec 20, 2026, plus Python code to query the CC-BY-4.0 JSON/CSV dataset.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:44.000Z",
-        "url": "https://dev.to/oncrew/what-99-answering-service-pricing-pages-reveal-about-home-service-billing-math-dec-2026-dataset-3m6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs4pasrscfq7ms96jv9qg.png",
+        "id": "currents-676593a1-7f4b-578c-868b-8b4259514def",
+        "title": "Trump’s Hollywood Tax Credit will have to wait — for a Democratic Congress",
+        "description": "The Hollywood Tax Credit did not have a happy ending in 2026. The Republican-run Congress looks set to give up on the measure — even though it had support from both sides of the aisle, and from Pre…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:46:39.000Z",
+        "url": "https://nypost.com/2026/12/20/opinion/trumps-hollywood-tax-credit-will-have-to-wait-for-democrats",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/compfilm.jpg?quality=75&strip=all&w=1200",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-76c03404-0e82-5d60-ac0d-fc5f7fa3d08e",
+        "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+        "description": "U.S. Central Command says 122 ships have cleared its Iran blockade on humanitarian grounds as Washington and Tehran clash over food and medicine access.",
+        "publisher": "Fox News",
+        "publisherDomain": "foxnews.com",
+        "publishedAt": "2026-12-21T01:51:23.000Z",
+        "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
+        "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uss-carl-m.-levin.jpg",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-62ae7e70-39d3-5776-95b4-8ce9deccfdec",
+        "title": "The Daily Room: a new escape room every day",
+        "description": "A new hand-drawn escape room every day. Search the room, solve the puzzles, find the way out. Free, in your browser, no sign-up.",
+        "publisher": "Thedailyroom",
+        "publisherDomain": "thedailyroom.io",
+        "publishedAt": "2026-12-21T01:47:46.000Z",
+        "url": "https://thedailyroom.io/",
+        "imageUrl": "https://thedailyroom.io/card.png",
         "categories": [
           "Top",
           "Technology",
@@ -268,59 +303,14 @@
         ]
       },
       {
-        "id": "currents-3940736e-333a-5fe2-ac28-4faeab8faa45",
-        "title": "FAA officials push for AI to take over some air traffic controller duties",
-        "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers. (Source: CNN Newsource)",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:20.000Z",
-        "url": "https://www.kait8.com/video/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties",
-        "imageUrl": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-20-2026%2Ft_1312912e57cf42449b5062b9b6c3c3ba_name_file_1280x720_2000_v3_1_.jpg?auth=b9c8120a5f13b135630fd182091a35112196aeb8daa5c04d38a44e57d4c1bda9&width=1200&height=600&smart=true",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-18969726-7cd6-5f77-84cf-8b74f994852b",
-        "title": "What's the top Christmas cookie? Hint: It's not chocolate chip",
-        "description": "Italian cookies topped Goldbelly's Christmas cookie rankings. See why CEO Joe Ariel thinks",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-20T22:37:28.000Z",
-        "url": "https://www.usatoday.com/story/food/2026/12/20/top-christmas-cookie-italian-cookies/93273498007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/20/USAT/93321670007-holiday-dessert-spreads-111320300-ppi-print-158.jpg?auto=webp&crop=6191,3483,x0,y0&format=pjpg&width=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-5ef8bb40-35fa-57c6-ab9d-91ac4a8187af",
-        "title": "New Orleans Saints announce inactive players for Week 15 at Buccaneers",
-        "description": "The New Orleans Saints announced their inactive players for Week 15's road game against the Tampa Bay Buccaneers. Here's who's out for Sunday.",
-        "publisher": "Usatoday",
-        "publisherDomain": "saintswire.usatoday.com",
-        "publishedAt": "2026-12-20T22:37:28.000Z",
-        "url": "https://saintswire.usatoday.com/story/sports/nfl/saints/2026/12/20/saints-inactive-players-buccaneers-injury-report/93320243007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/images/smg/2024/10/17/SMGW/75724537007-34-113928.png?auto=webp&crop=1919,1079,x0,y0&format=pjpg&width=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8ddec68d-b23f-5cc2-a6cf-1e8e7715f2b8",
-        "title": "Spring Boot @ConfigurationProperties Validation: Fail Fast on Bad Config at Startup",
-        "description": "A missing timeout, a negative batch size, or a blank API base URL should not be discovered by the...",
+        "id": "currents-822ff983-2e3e-534c-9f7e-ffb3a0b228db",
+        "title": "Three Silent Bugs in DeFi Token Risk and Yield Bots (With Live Base Data)",
+        "description": "Most DeFi monitoring bots and AI trading agents look fine on a happy-path curl test and break quietly...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:28.000Z",
-        "url": "https://dev.to/backendautomationlab/spring-boot-configurationproperties-validation-fail-fast-on-bad-config-at-startup-32e",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F94l1db5by8ayx01dqchr.png",
+        "publishedAt": "2026-12-21T01:47:33.000Z",
+        "url": "https://dev.to/webinstudioplugins/three-silent-bugs-in-defi-token-risk-and-yield-bots-with-live-base-data-4l5d",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qtdpn5rmtc6wmdlgne8.png",
         "categories": [
           "Top",
           "Technology",
@@ -329,30 +319,14 @@
         ]
       },
       {
-        "id": "currents-0da57861-1fe9-5f00-9661-4e25d5699a79",
-        "title": "Looking for your first open-source PR? Help test PreFlight with a keyboard",
-        "description": "I built 4P3X PreFlight™ because I kept losing track of which ZIP was the working build. It’s a free,...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:24.000Z",
-        "url": "https://dev.to/kyzelkreates/looking-for-your-first-open-source-pr-help-test-preflight-with-a-keyboard-5dj",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw24zp28bbyjnxnlk0psk.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-d0a74c79-1409-523b-88ad-d47158829acc",
-        "title": "A fight to save 2 lives after C-section takes frightening turn",
-        "description": "A scheduled C-section turned into a life-threatening emergency for a mother and her unborn baby.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:19.000Z",
-        "url": "https://www.kait8.com/video/2026/12/20/fight-save-2-lives-after-c-section-takes-frightening-turn",
-        "imageUrl": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-20-2026%2Ft_e53e0ce6dc584fab9678258aa5d151ca_name_file_1280x720_2000_v3_1_.jpg?auth=d50fb5acbed1355a2e3f37d4b31de4c3cac1007f85e2a82e009279173f73f62c&width=1200&height=600&smart=true",
+        "id": "currents-1a9e66c4-971b-5227-af18-8ffcc8b54957",
+        "title": "Baker Mayfield takes vicious dig at Browns after Buccaneers get eliminated from playoffs",
+        "description": "Baker Mayfield still has jokes about the Browns.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:52:40.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/baker-mayfield-takes-vicious-dig-at-browns-after-buccaneers-get-eliminated-from-playoffs",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-k41txls3a-1797814174843.jpg?quality=75&strip=all&1797796239&w=1200",
         "categories": [
           "Top",
           "World",
@@ -360,106 +334,14 @@
         ]
       },
       {
-        "id": "currents-258041f6-c3bb-5fa0-bc2e-a07dc7087df5",
-        "title": "Three requested platforms, three API results, one missing destination",
-        "description": "A video job requests three platforms. The API returns three destinations. Can you mark the batch...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:37:17.000Z",
-        "url": "https://dev.to/devhumancode/three-requested-platforms-three-api-results-one-missing-destination-emm",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fksvn0p5y8vsf3vwfwwur.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-bf1d0bf6-73a4-56fb-adb2-748f1cd015b3",
-        "title": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap",
-        "description": "Expert recap and game analysis of the Baltimore Ravens vs. Pittsburgh Steelers NFL game from December 20, 2026 on ESPN.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-20T22:36:53.000Z",
-        "url": "https://www.espn.com/futbol-americano/nfl/cronica?juegoId=401873128",
-        "imageUrl": "http://s.espncdn.com/stitcher/sports/football/nfl/events/401873128.png?templateId=espn.com.share.1",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-c727cfa6-113e-57fc-af81-cece127e888c",
-        "title": "DeepSeek API Pricing (2026): V4.1-Flash, V4-Pro & Cache Math",
-        "description": "Official 2026 DeepSeek API pricing per 1M tokens: V4.1-Flash ($0.15/$0.60), V4-Pro ($0.66/$1.98), 50% off-peak UTC hours, and 98% cache math.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:34:17.000Z",
-        "url": "https://dev.to/blobxiaoyao/deepseek-api-pricing-2026-v41-flash-v4-pro-cache-math-bac",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fappliedaihub.org%2F_astro%2Fdeepseek-api-pricing.D6apqWLB_Z1quVC6.webp",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-c4a31b0d-96f7-5cac-a483-ff4e8f105c42",
-        "title": "Folio: building a daily index of long-form writing on Farcaster",
-        "description": "Farcaster now supports long-form posts alongside short casts. In practice, long pieces compete with...",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:27.000Z",
-        "url": "https://dev.to/pedi/folio-building-a-daily-index-of-long-form-writing-on-farcaster-5g76",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyxal5wjeqpb89rmkbdp.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-44366f2f-f91f-5441-923f-631d3a086e4d",
-        "title": "WsgiDAV authorized dot-segment paths against the wrong WebDAV share",
-        "description": "A source-based English review of CVE-2026-150378 affecting WsgiDAV: technical scope, limitations, and defensive action.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:16.000Z",
-        "url": "https://dev.to/kozhevniko/wsgidav-authorized-dot-segment-paths-against-the-wrong-webdav-share-3km6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyu5xvinrhasks76klm60.png",
-        "categories": [
-          "Top",
-          "Technology",
-          "Science",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-29e8f4c9-2657-5e83-a01e-6935c6ec538e",
-        "title": "This Quiz Will Measure Your Cooking Aptitude",
-        "description": "But if I don't press down on my burgers with a metal spatula while I'm cooking them, how will I feel like a cartoon chef?",
-        "publisher": "Buzzfeed",
-        "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-20T22:31:02.000Z",
-        "url": "https://www.buzzfeed.com/audreyworboys/cooking-aptitude-quiz",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/MWWiCgaGe.jpg?crop=2500:1309;0,173%26downsize=1250:*",
-        "categories": [
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-69965791-286d-5244-9826-2e921bea9e7e",
-        "title": "TikTok fined $2 billion as EU targets features that keep users scrolling - KAIT",
-        "description": "The EU's executive arm said its investigation found that TikTok neglected to assess the “serious risks” that the video-sharing platform's design ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:21.000Z",
-        "url": "https://www.kait8.com/2026/12/20/tiktok-fined-2-billion-eu-targets-features-that-keep-users-scrolling?outputType=amp",
+        "id": "currents-dbc8795b-2392-5662-84e0-134af3addc39",
+        "title": "Myles Garrett opens up about family tragedy after dominant Rams performance",
+        "description": "Myles Garrett had waited almost all season for a game like this. Two sacks. Two forced fumbles. A performance that helped the Rams beat the Cowboys 30-23 on Sunday and keep their playoff hopes movi…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:50:23.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/myles-garrett-opens-up-about-family-loss-after-rams-win",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-p3l3xitpp-1797817637386.jpg?quality=75&strip=all&1797799693&w=1200",
         "categories": [
           "Top",
           "World",
@@ -467,13 +349,14 @@
         ]
       },
       {
-        "id": "currents-2e5b8ec8-7952-5146-89e9-c9c79588e2e7",
-        "title": "Murder suspect captured back at hospital after escape, authorities say - KAIT",
-        "description": "Eric Peppers, 20, was last seen leaving Grady Memorial Hospital around 6 a.m. Friday, DeKalb County police previously said. He had been receiving ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:20.000Z",
-        "url": "https://www.kait8.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say",
+        "id": "currents-deb9cc37-cbc4-51a8-a270-3fe25e0b455f",
+        "title": "Jaylen Warren appears to back some of Aaron Rodgers’ Steelers ‘culture’ concerns after tie with Ravens",
+        "description": "Following Sunday’s 13-13 tie with the Ravens, Warren not so subtly seemed to call out McCarthy about the way the offense has been going.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:49:37.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/jaylen-warren-appears-to-back-aaron-rodgers-steelers-culture-concerns",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-jazg72tam-1797816877177.jpg?quality=75&strip=all&1797798951&w=1200",
         "categories": [
           "Top",
           "World",
@@ -481,31 +364,158 @@
         ]
       },
       {
-        "id": "currents-558645c0-e569-5b48-a159-785d97971f44",
-        "title": "Christmas Dinner with a Side of Comedy",
-        "description": "Discover Z&Y in Chinatown San Francisco for authentic Sichuan dishes that even Barack Obama enjoyed during his visit.",
-        "publisher": "Paloaltoonline",
-        "publisherDomain": "paloaltoonline.com",
-        "publishedAt": "2026-12-20T22:36:19.000Z",
-        "url": "https://www.paloaltoonline.com/blogs/the-food-party/2026/12/20/christmas-dinner-with-a-side-of-comedy",
-        "imageUrl": "https://www.paloaltoonline.com/wp-content/uploads/2026/12/IMG_1906-scaled.jpeg",
+        "id": "currents-d19379bf-958c-5d7e-a30d-3e409a8a73e4",
+        "title": "Heroes, zeros from Jets’ win over Cardinals: Kingsley Enagbare was a one-man wrecking crew",
+        "description": "Heroes, zeros and the full blitz from the Jets’ 35-14 win over the Cardinals on Sunday:",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:49:25.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/heroes-zeros-from-jets-win-over-cardinals-kingsley-enagbare-was-a-one-man-wrecking-crew",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42746610.jpg?quality=75&strip=all&w=1200",
         "categories": [
           "Top",
           "World",
           "U.S."
+        ]
+      },
+      {
+        "id": "currents-f2da8f6c-a774-53f6-969e-8a6d11554b63",
+        "title": "Free-Tier Sandbox Sabotage: Why 50-Lead Tests Hide Webhook Retry Storms",
+        "description": "Picture a familiar scenario. You run 50 test leads through your webhook pipeline, every CRM record...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:47:20.000Z",
+        "url": "https://dev.to/instachime/free-tier-sandbox-sabotage-why-50-lead-tests-hide-webhook-retry-storms-jpk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg46lmajwv8ggmi8r3ni7.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-673334e4-0c29-5c89-8eaf-cfb021736da7",
+        "title": "Inspecting Current Account Subscription State in a Small SaaS Dashboard — Credential-Safe Reviews",
+        "description": "The useful design choice is not which dashboard widget to render. It is where the evidence for that...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:47:13.000Z",
+        "url": "https://dev.to/zanesterling7589/inspecting-current-account-subscription-state-in-a-small-saas-dashboard-credential-safe-reviews-1gpa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgpslbpzd12655yx8l9d4.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-ede2ec87-d626-5508-8a9f-8747c295598e",
+        "title": "I Read Japan's 92-Page AI Development Guidebook: Humans Stay Responsible, AGENTS.md Is the Source of Truth",
+        "description": "Even when artificial intelligence (AI) handles much of the development work, humans remain...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:53.000Z",
+        "url": "https://dev.to/moruku36/i-read-japans-92-page-ai-development-guidebook-humans-stay-responsible-agentsmd-is-the-source-5bpb",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmzllep3ewyeehwtgp2wl.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f4353405-6a7c-54d3-984f-e2ac178cb392",
+        "title": "How to Store Private Tenant Files — Keep Ownership Checks Explicit",
+        "description": "To store a private tenant file, check ownership in the backend and choose the upload path by file...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:47.000Z",
+        "url": "https://dev.to/jethrorhodes8268/how-to-store-private-tenant-files-keep-ownership-checks-explicit-1m50",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvg94zczlyrivt7rlqprm.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-a787fc6c-33c8-5a50-9b21-7fbdc6bd0fa8",
+        "title": "The approval covered one payment. The bank file covered another.",
+        "description": "A procurement team approved a $6,200 payment to a supplier account ending 4471. The approval screen...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:15.000Z",
+        "url": "https://dev.to/hackboxvicky/the-approval-covered-one-payment-the-bank-file-covered-another-56i8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm67goto1rukt5vl8e5ub.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-ae3b50b2-8a18-5e0d-814b-8434abb2affa",
+        "title": "We Audited 617 US Public-Sector PDFs with veraPDF Ahead of ADA Title II: 99.8% Failed ISO 14289-1",
+        "description": "Canonical source & interactive benchmark tables: 2027 ADA Title II Public-Sector PDF...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:46:05.000Z",
+        "url": "https://dev.to/certsimlab/we-audited-617-us-public-sector-pdfs-with-verapdf-ahead-of-ada-title-ii-998-failed-iso-14289-1-500g",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6thsnamlhlhdbs78pwrq.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-b1c2e3b8-8b7e-5378-816e-70baac9ac3e4",
+        "title": "A 2027 U-shaped kitchen: 48.9 sqft needs 2 slabs, and a 54-inch return instead of 53 adds $1,760",
+        "description": "A 2027 Q1 U-shaped kitchen in Quartz Level 2: a 108 × 25.5 in back run, a 72 × 25.5 in left return...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-21T01:45:15.000Z",
+        "url": "https://dev.to/gjsdly1star/a-2027-u-shaped-kitchen-489-sqft-needs-2-slabs-and-a-54-inch-return-instead-of-53-adds-1760-5gjk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28hrv96jucui7pamtbct.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-fd8f3f0a-bf20-515c-bbad-2ebd0f7af78f",
+        "title": "‘Love Island’ star adopts famed turkey known for ‘hanging out’ with local peacocks",
+        "description": "Sweet Pea, as the bird is now known, was first spotted “hanging out with some wild peacocks” this week near the border of Arcadia and East Pasadena.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:45:00.000Z",
+        "url": "https://nypost.com/2026/12/20/lifestyle/love-island-star-leah-kateb-adopts-turkey-known-for-hanging-out-with-local-peacocks",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152791647.jpg?quality=75&strip=all&w=1200",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
         ]
       }
     ],
     "World": [
       {
-        "id": "currents-3940736e-333a-5fe2-ac28-4faeab8faa45",
-        "title": "FAA officials push for AI to take over some air traffic controller duties",
-        "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers. (Source: CNN Newsource)",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:20.000Z",
-        "url": "https://www.kait8.com/video/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties",
-        "imageUrl": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-20-2026%2Ft_1312912e57cf42449b5062b9b6c3c3ba_name_file_1280x720_2000_v3_1_.jpg?auth=b9c8120a5f13b135630fd182091a35112196aeb8daa5c04d38a44e57d4c1bda9&width=1200&height=600&smart=true",
+        "id": "currents-676593a1-7f4b-578c-868b-8b4259514def",
+        "title": "Trump’s Hollywood Tax Credit will have to wait — for a Democratic Congress",
+        "description": "The Hollywood Tax Credit did not have a happy ending in 2026. The Republican-run Congress looks set to give up on the measure — even though it had support from both sides of the aisle, and from Pre…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:46:39.000Z",
+        "url": "https://nypost.com/2026/12/20/opinion/trumps-hollywood-tax-credit-will-have-to-wait-for-democrats",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/compfilm.jpg?quality=75&strip=all&w=1200",
         "categories": [
           "Top",
           "World",
@@ -513,14 +523,14 @@
         ]
       },
       {
-        "id": "currents-18969726-7cd6-5f77-84cf-8b74f994852b",
-        "title": "What's the top Christmas cookie? Hint: It's not chocolate chip",
-        "description": "Italian cookies topped Goldbelly's Christmas cookie rankings. See why CEO Joe Ariel thinks",
-        "publisher": "Usatoday",
-        "publisherDomain": "usatoday.com",
-        "publishedAt": "2026-12-20T22:37:28.000Z",
-        "url": "https://www.usatoday.com/story/food/2026/12/20/top-christmas-cookie-italian-cookies/93273498007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/20/USAT/93321670007-holiday-dessert-spreads-111320300-ppi-print-158.jpg?auto=webp&crop=6191,3483,x0,y0&format=pjpg&width=1200",
+        "id": "currents-76c03404-0e82-5d60-ac0d-fc5f7fa3d08e",
+        "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+        "description": "U.S. Central Command says 122 ships have cleared its Iran blockade on humanitarian grounds as Washington and Tehran clash over food and medicine access.",
+        "publisher": "Fox News",
+        "publisherDomain": "foxnews.com",
+        "publishedAt": "2026-12-21T01:51:23.000Z",
+        "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
+        "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/uss-carl-m.-levin.jpg",
         "categories": [
           "Top",
           "World",
@@ -528,43 +538,42 @@
         ]
       },
       {
-        "id": "currents-5ef8bb40-35fa-57c6-ab9d-91ac4a8187af",
-        "title": "New Orleans Saints announce inactive players for Week 15 at Buccaneers",
-        "description": "The New Orleans Saints announced their inactive players for Week 15's road game against the Tampa Bay Buccaneers. Here's who's out for Sunday.",
-        "publisher": "Usatoday",
-        "publisherDomain": "saintswire.usatoday.com",
-        "publishedAt": "2026-12-20T22:37:28.000Z",
-        "url": "https://saintswire.usatoday.com/story/sports/nfl/saints/2026/12/20/saints-inactive-players-buccaneers-injury-report/93320243007",
-        "imageUrl": "https://www.gannett-cdn.com/authoring/images/smg/2024/10/17/SMGW/75724537007-34-113928.png?auto=webp&crop=1919,1079,x0,y0&format=pjpg&width=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-3e9df1e5-f23e-5ebe-8b48-5b0857891e83",
-        "title": "Luke Littler dons Jamie O’Hara mask for walk-on before World Championship clash",
-        "description": "Littler removed the mask halfway down the walkway on the way to the stage.",
-        "publisher": "Independent",
-        "publisherDomain": "independent.co.uk",
-        "publishedAt": "2026-12-20T22:34:10.000Z",
-        "url": "https://www.independent.co.uk/sport/luke-littler-alexandra-palace-mask-ange-postecoglou-hull-b3106049.html",
-        "imageUrl": "https://static.independent.co.uk/2026/12/20/21/451eae4e57f93e7034c5b00529c079e0Y29udGVudHNlYXJjaGFwaSwxNzk3ODg5MDIz-2.86878509.jpg?width=1200&height=800&crop=1200:800",
+        "id": "currents-f19184d0-3e1e-590f-819c-8b398946a8e1",
+        "title": "Moments before toddler killed by bus in Baldivis revealed",
+        "description": "The grieving mum of the toddler killed by a bus in Baldivis has shared heartbreaking details about the moments before her daughter was hit.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-21T01:49:54.000Z",
+        "url": "https://thewest.com.au/news/disaster-and-emergency/baldivis-bus-crash-heart-wrenching-details-emerge-about-moments-before-toddler-killed-by-bus-in-baldivis-c-23325863",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23325863/dc56a75be2c4e53668f4fe67afa28177503ad2e6-16x9-x1y0w2446h1376.jpg?imwidth=1200",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-d0a74c79-1409-523b-88ad-d47158829acc",
-        "title": "A fight to save 2 lives after C-section takes frightening turn",
-        "description": "A scheduled C-section turned into a life-threatening emergency for a mother and her unborn baby.",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:19.000Z",
-        "url": "https://www.kait8.com/video/2026/12/20/fight-save-2-lives-after-c-section-takes-frightening-turn",
-        "imageUrl": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-20-2026%2Ft_e53e0ce6dc584fab9678258aa5d151ca_name_file_1280x720_2000_v3_1_.jpg?auth=d50fb5acbed1355a2e3f37d4b31de4c3cac1007f85e2a82e009279173f73f62c&width=1200&height=600&smart=true",
+        "id": "currents-e103c24b-838e-5288-adde-15b3c01e5fbd",
+        "title": "Star Search finalists Gladys Bay and Marcus Sim annul marriage",
+        "description": "Gladys Bay and Marcus Sim announced that they have annulled their marriage, in a joint social media post on Friday (Dec 18).",
+        "publisher": "Channelnewsasia",
+        "publisherDomain": "channelnewsasia.com",
+        "publishedAt": "2026-12-21T01:49:26.000Z",
+        "url": "https://www.channelnewsasia.com/lifestyle/entertainment/gladys-bay-marcus-sim-annul-marriage-6728661",
+        "imageUrl": "https://dam.mediacorp.sg/image/upload/s--bcOVWWjt--/c_crop,h_810,w_1440,x_0,y_166/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/21/gladys-bay-marcus-sim-annul-marriage.jpg?itok=t5PK_SCk",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-1a9e66c4-971b-5227-af18-8ffcc8b54957",
+        "title": "Baker Mayfield takes vicious dig at Browns after Buccaneers get eliminated from playoffs",
+        "description": "Baker Mayfield still has jokes about the Browns.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:52:40.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/baker-mayfield-takes-vicious-dig-at-browns-after-buccaneers-get-eliminated-from-playoffs",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-k41txls3a-1797814174843.jpg?quality=75&strip=all&1797796239&w=1200",
         "categories": [
           "Top",
           "World",
@@ -572,13 +581,14 @@
         ]
       },
       {
-        "id": "currents-69965791-286d-5244-9826-2e921bea9e7e",
-        "title": "TikTok fined $2 billion as EU targets features that keep users scrolling - KAIT",
-        "description": "The EU's executive arm said its investigation found that TikTok neglected to assess the “serious risks” that the video-sharing platform's design ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:21.000Z",
-        "url": "https://www.kait8.com/2026/12/20/tiktok-fined-2-billion-eu-targets-features-that-keep-users-scrolling?outputType=amp",
+        "id": "currents-dbc8795b-2392-5662-84e0-134af3addc39",
+        "title": "Myles Garrett opens up about family tragedy after dominant Rams performance",
+        "description": "Myles Garrett had waited almost all season for a game like this. Two sacks. Two forced fumbles. A performance that helped the Rams beat the Cowboys 30-23 on Sunday and keep their playoff hopes movi…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:50:23.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/myles-garrett-opens-up-about-family-loss-after-rams-win",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-p3l3xitpp-1797817637386.jpg?quality=75&strip=all&1797799693&w=1200",
         "categories": [
           "Top",
           "World",
@@ -586,13 +596,14 @@
         ]
       },
       {
-        "id": "currents-2e5b8ec8-7952-5146-89e9-c9c79588e2e7",
-        "title": "Murder suspect captured back at hospital after escape, authorities say - KAIT",
-        "description": "Eric Peppers, 20, was last seen leaving Grady Memorial Hospital around 6 a.m. Friday, DeKalb County police previously said. He had been receiving ...",
-        "publisher": "Kait8",
-        "publisherDomain": "kait8.com",
-        "publishedAt": "2026-12-20T22:38:20.000Z",
-        "url": "https://www.kait8.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say",
+        "id": "currents-deb9cc37-cbc4-51a8-a270-3fe25e0b455f",
+        "title": "Jaylen Warren appears to back some of Aaron Rodgers’ Steelers ‘culture’ concerns after tie with Ravens",
+        "description": "Following Sunday’s 13-13 tie with the Ravens, Warren not so subtly seemed to call out McCarthy about the way the offense has been going.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:49:37.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/jaylen-warren-appears-to-back-aaron-rodgers-steelers-culture-concerns",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-jazg72tam-1797816877177.jpg?quality=75&strip=all&1797798951&w=1200",
         "categories": [
           "Top",
           "World",
@@ -600,14 +611,87 @@
         ]
       },
       {
-        "id": "currents-558645c0-e569-5b48-a159-785d97971f44",
-        "title": "Christmas Dinner with a Side of Comedy",
-        "description": "Discover Z&Y in Chinatown San Francisco for authentic Sichuan dishes that even Barack Obama enjoyed during his visit.",
-        "publisher": "Paloaltoonline",
-        "publisherDomain": "paloaltoonline.com",
-        "publishedAt": "2026-12-20T22:36:19.000Z",
-        "url": "https://www.paloaltoonline.com/blogs/the-food-party/2026/12/20/christmas-dinner-with-a-side-of-comedy",
-        "imageUrl": "https://www.paloaltoonline.com/wp-content/uploads/2026/12/IMG_1906-scaled.jpeg",
+        "id": "currents-d19379bf-958c-5d7e-a30d-3e409a8a73e4",
+        "title": "Heroes, zeros from Jets’ win over Cardinals: Kingsley Enagbare was a one-man wrecking crew",
+        "description": "Heroes, zeros and the full blitz from the Jets’ 35-14 win over the Cardinals on Sunday:",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:49:25.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/heroes-zeros-from-jets-win-over-cardinals-kingsley-enagbare-was-a-one-man-wrecking-crew",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42746610.jpg?quality=75&strip=all&w=1200",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-fd8f3f0a-bf20-515c-bbad-2ebd0f7af78f",
+        "title": "‘Love Island’ star adopts famed turkey known for ‘hanging out’ with local peacocks",
+        "description": "Sweet Pea, as the bird is now known, was first spotted “hanging out with some wild peacocks” this week near the border of Arcadia and East Pasadena.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:45:00.000Z",
+        "url": "https://nypost.com/2026/12/20/lifestyle/love-island-star-leah-kateb-adopts-turkey-known-for-hanging-out-with-local-peacocks",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152791647.jpg?quality=75&strip=all&w=1200",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-ea2afd75-4181-5aaa-b335-e54bd638e85e",
+        "title": "3x MVP makes unexpected cameo at Rams-Cowboys game alongside fellow NBA stars",
+        "description": "It appears that Luka Doncic isn’t the only NBA star who enjoys watching a football game. Denver Nuggets star Nikola Jokic was seen sitting in a suite at SoFi Stadium to witness the Rams keep …",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-21T01:43:44.000Z",
+        "url": "https://nypost.com/2026/12/20/sports/nikola-jokic-luka-doncic-spotted-at-rams-cowboys-game",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-g94p2jkf6-1797817354777.jpg?quality=75&strip=all&1797799397&w=1200",
+        "categories": [
+          "Top",
+          "U.S.",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-ab208946-d5c5-5a7e-a67f-91d6f8836b32",
+        "title": "Top News Headlines In Cambodia, Indonesia, Philippines, Thailand & Vietnam: Dec 21, 2026",
+        "description": "ASEAN, news, headlines",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-21T01:53:43.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2650303",
+        "imageUrl": "https://www.bernama.com/storage/photos/b259d00c4b1ab4d01f2e8c2db2b408ee6b1f48e72dacc-medium",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-82e0cfc9-4992-50ae-aa3d-3ef240164f8c",
+        "title": "Perak Flood Victims Increase To 124",
+        "description": "floods, Perak, relief centre, victims, JPBN",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-21T01:53:45.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2650297",
+        "imageUrl": "https://www.bernama.com/storage/photos/1739f44d8035f4b5dea39c260e6bced26b287280cc589-medium",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-dae0bbbc-1de2-5b26-a5b8-5e5fdd316138",
+        "title": "Former Hollywood pastor to the stars Carl Lentz admits ‘I lied to God, I lied to myself’ while preaching during affair",
+        "description": "The former Justin Bieber pastor Carl Lentz and his wife forgave and rebuilt their marriage after his 2020 firing",
+        "publisher": "Pagesix",
+        "publisherDomain": "pagesix.com",
+        "publishedAt": "2026-12-21T01:52:32.000Z",
+        "url": "https://pagesix.com/2026/12/20/celebrity-news/former-hollywood-pastor-to-the-stars-carl-lentz-admits-i-lied-to-god-i-lied-to-myself-while-preaching-during-affair",
+        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152795365.jpg?quality=75&strip=all&w=1200",
         "categories": [
           "Top",
           "World",
@@ -617,222 +701,222 @@
     ],
     "Business": [
       {
-        "id": "currents-569aaaef-9572-5bb8-9d56-6dd43dbc23c7",
-        "title": "BBC World Service - Business Daily, What happened to Turkey's 4,000% returns?",
-        "description": "Investors lost savings and a financial investigator who raised the alarm was detained",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-20T21:30:00.000Z",
-        "url": "https://www.bbc.co.uk/programmes/w3ct8ggy",
-        "imageUrl": "https://ichef.bbci.co.uk/images/ic/1200x675/p0pv1sr5.jpg",
+        "id": "currents-000f8080-abe1-5088-98c9-167f487513cf",
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+        "publisher": "CNBC",
+        "publisherDomain": "cnbc.com",
+        "publishedAt": "2026-12-21T01:20:09.000Z",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-d58dc180-2b1a-5f06-9bac-5b7ff39b171f",
-        "title": "AI chip export controls pass US Senate in measure aimed at China",
-        "description": "These are aimed at limiting China’s access to the technology following the controversy surrounding Nvidia’s Jensen Huang Read more at The Business Times.",
-        "publisher": "Com",
-        "publisherDomain": "businesstimes.com.sg",
-        "publishedAt": "2026-12-20T22:09:13.000Z",
-        "url": "https://www.businesstimes.com.sg/companies-markets/ai-chip-export-controls-pass-us-senate-measure-aimed-china",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/56832f072d7a529ee3144f5a20b0818b68671999c91ff5b7d09d065c536aed9c?t=og&f=webp&w=240",
+        "id": "currents-3dad4b9b-9d75-5325-9c2d-f65884ce0fa5",
+        "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+        "description": "Asian stock markets edged higher after a positive lead from the US, where a key inflation report in coming days could heighten interest rate hike expectations.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-21T01:34:57.000Z",
+        "url": "https://thewest.com.au/business/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-c-23326363",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23326363/9a90b6054acce2c9b1f91e4a45e8ece6fbc2e229-16x9-x0y0w1280h720.jpg?imwidth=1200",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-1a030694-6a27-55e9-ae89-571f5d526da6",
-        "title": "Singapore inflation outlook in focus, banks under pressure",
-        "description": "Singapore inflation outlook in focus as economists cut 2027 forecasts and banks remain under pressure Read more at straitstimes.com.",
-        "publisher": "Straitstimes",
-        "publisherDomain": "straitstimes.com",
-        "publishedAt": "2026-12-20T22:00:00.000Z",
-        "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/61fa1b88a4f5ec573bb584f7015559f6049c7bbab26693aed0e7e8150143313e?t=og",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-d59012dd-7838-5149-9d03-c4de82f62518",
-        "title": "Russian Crude Exports Surge as Gulf Shipments Collapse, Reshaping Global Trade Flows",
-        "description": "Global seaborne crude trade contracted in 2026, as war disrupted Arabian Gulf exports, while Russian shipments climbed to five-year highs, strengthening Moscow’s position among leading suppliers. In its latest weekly report, shipbroker Banchero Costa said that “seaborne crude oil trade has contracte...",
-        "publisher": "Hellenicshippingnews",
-        "publisherDomain": "hellenicshippingnews.com",
-        "publishedAt": "2026-12-20T22:00:59.000Z",
-        "url": "https://www.hellenicshippingnews.com/russian-crude-exports-surge-as-gulf-shipments-collapse-reshaping-global-trade-flows",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-87897d32-022c-5c46-b5a3-d95f3721acb1",
-        "title": "Microsoft CEO Satya Nadella urges cheap AI access for cyber defenders",
-        "description": "He says developers should give cybersecurity professionals early access to the tools to prevent attacks Read more at The Business Times.",
-        "publisher": "Com",
-        "publisherDomain": "businesstimes.com.sg",
-        "publishedAt": "2026-12-20T22:32:14.000Z",
-        "url": "https://www.businesstimes.com.sg/companies-markets/microsoft-ceo-satya-nadella-urges-cheap-ai-access-cyber-defenders",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/5d7da1a14b1d8dd875197cf5f0ec85725ca8155e6f86e2d319c8e205749fec78?t=og&f=webp&w=240",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-9a6013d0-748e-5086-b3a0-614e44e0608e",
-        "title": "Put $18,500 Into Each of These 4 Dividend Stocks and Collect More Than $4,900 a Year, With Every Yield Above 5%",
-        "description": "Fat yields often signal falling share prices, and one of these four payers already slashed its dividend. Before you chase the income, see which cash flow, debt, and inflation risks decide whose checks keep arriving.",
-        "publisher": "247wallst",
-        "publisherDomain": "247wallst.com",
-        "publishedAt": "2026-12-20T21:31:34.000Z",
-        "url": "https://247wallst.com/investing/2026/12/20/put-18500-into-each-of-these-4-dividend-stocks-and-collect-more-than-4900-a-year-with-every-yield-above-5",
-        "imageUrl": "https://247wallst.com/wp-content/uploads/2022/10/imageForEntry5-cvk.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-24dccaa3-3123-5d2c-b81c-5cd2dd46174e",
-        "title": "2 ASX high-conviction buys recommended by experts",
-        "description": "Evolution Mining Ltd (ASX: EVN) has been tipped as a buy for 2027. Find out why experts are bullish and what it could mean for dividends.",
-        "publisher": "Fool",
-        "publisherDomain": "fool.com.au",
-        "publishedAt": "2026-12-20T22:03:43.000Z",
-        "url": "https://www.fool.com.au/2026/12/21/2-asx-high-conviction-buys-recommended-by-experts",
-        "imageUrl": "https://www.fool.com.au/wp-content/uploads/2026/08/look-16.9-1200x675.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-c209c040-a00e-5dbe-a6a7-adc22c7c1c07",
-        "title": "House price falls pummel household wealth",
-        "description": "The Australian Bureau of Statistics (ABS) released data earlier this month showing that the average home value nationally fell by $64,300 (5.8%) between the March and September quarters of 2026: The total value of the housing stock owned by households also declined by $610 billion (-5%) between the ...",
-        "publisher": "Macrobusiness",
-        "publisherDomain": "macrobusiness.com.au",
-        "publishedAt": "2026-12-20T22:00:34.000Z",
-        "url": "https://www.macrobusiness.com.au/2026/12/house-price-falls-batter-household-wealth",
-        "imageUrl": "https://api.macrobusiness.com.au/wp-content/uploads/2026/11/Adelaide-house-price-cut-660x371.png",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-2d1de27c-8976-5aad-90b3-55acc2e89cb9",
-        "title": "AuKing Mining goes on 152m rare earth run at Tundulu",
-        "description": "First deep diamond assays average 1.09% TREO over 152m at Nathace Hill in Malawi.",
+        "id": "currents-87c25228-0e9a-5fae-b0ef-62d51a343700",
+        "title": "Health Check: For Monash IVF, the postman rings thrice as bidder returns",
+        "description": "Monash IVF shareholders are eyeing a 'baby bonus' as a bidding consortium has another crack at the troubled artificial insemination company.",
         "publisher": "Stockhead",
         "publisherDomain": "stockhead.com.au",
-        "publishedAt": "2026-12-20T22:00:19.000Z",
-        "url": "https://stockhead.com.au/resources/auking-mining-goes-on-152m-rare-earth-run-at-tundulu",
-        "imageUrl": "https://stockhead.com.au/wp-content/uploads/2026/12/AuKing-Mining-1200x675-1.jpg",
+        "publishedAt": "2026-12-21T01:29:29.000Z",
+        "url": "https://stockhead.com.au/health/health-check-for-monash-ivf-the-postman-rings-thrice-as-bidder-returns",
+        "imageUrl": "https://stockhead.com.au/wp-content/uploads/2026/12/GettyImages-1486472157-1200x675-1.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-bdf021da-bdd0-5f12-8a0d-180f9e4d564d",
-        "title": "‘World’s largest’ Wetherspoon set to open at holiday park",
-        "description": "Wetherspoon is set to open its “world’s largest” pub at a West Sussex holiday park, as the pub giant continues its ambitious expansion plans.",
-        "publisher": "Cityam",
-        "publisherDomain": "cityam.com",
-        "publishedAt": "2026-12-20T22:00:00.000Z",
-        "url": "https://www.cityam.com/worlds-largest-wetherspoon-set-to-open-at-holiday-park",
-        "imageUrl": "https://www.cityam.com/wp-content/uploads/2026/09/Wetherspoon-chairman-Tim-Martin-5-e1789051918261.jpg",
+        "id": "currents-b785fea3-4b37-5472-8dbe-9729bbe9e9b5",
+        "title": "Oil prices rise on supply worries stoked by Middle East attacks By Reuters",
+        "description": "Oil prices rise on supply worries stoked by Middle East attacks",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:36:36.000Z",
+        "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBK02U_L.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-20fd7fea-0d0e-573f-aced-7c75e022935e",
-        "title": "SpaceX postpones Starship test flight over launchpad glitch",
-        "description": "CEO Elon Musk cites questionable weather and ships being too close to the flight path and launchpad glitches Read more at The Business Times.",
-        "publisher": "Com",
-        "publisherDomain": "businesstimes.com.sg",
-        "publishedAt": "2026-12-20T21:53:39.000Z",
-        "url": "https://www.businesstimes.com.sg/companies-markets/update-1-spacex-postpones-starship-test-flight-over-launchpad-glitch",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/1379597d1de7039105c38f3b7dfccc4679057e7e8a66b154ce18c5d9087d94b9?t=og&f=webp&w=240",
+        "id": "currents-81f0fd3f-305f-57d9-b204-50cbad49274c",
+        "title": "Local shares climb on US tech rally, oil surge",
+        "description": "Resurgent banks and energy stocks are leading the stock market's 11 sectors higher, supported by confidence in the AI narrative and hopes of a \"Santa rally\".",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-21T01:29:54.000Z",
+        "url": "https://thewest.com.au/business/local-shares-climb-on-us-tech-rally-oil-surge-c-23326302",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23326302/d3018a633c2ae396aa7418e9acedd5e0f23da00f-16x9-x0y0w1280h720.jpg?imwidth=1200",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-b503778a-34fd-57c1-a90e-6ffaf2927a3f",
-        "title": "From steering to sensing, Weebit targets the chips that make machines smarter",
-        "description": "Weebit Nano is targeting the chips that run motors, batteries and sensors as EVs and robots pack more electronics into each design.",
+        "id": "currents-996424b6-edf0-5c3c-83c5-7fbf34af1f60",
+        "title": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports By Investing.com",
+        "description": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:26:46.000Z",
+        "url": "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
+        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEL5J0WF_L.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-b926743d-8c5e-5d42-8d65-a8fbb5e9ad79",
+        "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch By Investing.com",
+        "description": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:22:59.000Z",
+        "url": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
+        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM5A1IB_L.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-9536fabe-d019-52dc-acf5-698bea5b0646",
+        "title": "China keeps loan prime rates unchanged for 19th straight month in Dec By Investing.com",
+        "description": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:20:21.000Z",
+        "url": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+        "imageUrl": "https://content-media.investing.com/news/People's-Bank-of-China_800x533_L_1414489837.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-f36600df-583c-5ead-b91d-5b47cbfcae02",
+        "title": "China holds lending benchmarks in December for 19th successive month By Reuters",
+        "description": "China holds lending benchmarks in December for 19th successive month",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:18:44.000Z",
+        "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+        "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBK02K_L.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-dbc00b5f-fc94-59aa-b3fd-f4904cd0e8ca",
+        "title": "Fluent officer Matthew Conlin buys $10,485 in company stock By Investing.com",
+        "description": "Fluent officer Matthew Conlin buys $10,485 in company stock",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:16:01.000Z",
+        "url": "https://www.investing.com/news/insider-trading-news/fluent-officer-matthew-conlin-buys-10485-in-company-stock-93CH-5097389",
+        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-0c9959fa-8e0c-5367-94fd-9cc75844e7b3",
+        "title": "OrthoPediatrics officer sells $163,900 in common stock By Investing.com",
+        "description": "OrthoPediatrics officer sells $163,900 in common stock",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-21T01:15:54.000Z",
+        "url": "https://www.investing.com/news/insider-trading-news/orthopediatrics-officer-sells-163900-in-common-stock-93CH-5097388",
+        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-2922f008-1769-5b0f-9563-968ed6e9ec5d",
+        "title": "Aguia pivots to Brazilian phosphate with $10M Colombian gold deal",
+        "description": "Aguia Resources has agreed to sell its Santa Barbara gold project in Colombia for up to $10M, freeing up financial and management resources to grow its high-grade Brazilian phosphate fertiliser business.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-21T01:24:34.000Z",
+        "url": "https://thewest.com.au/business/bulls-n-bears/aguia-pivots-to-brazilian-phosphate-with-10m-colombian-gold-deal-c-23326239",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23326239/abfde82a026a5150b8c4d0150754f6ec33f7d7a6-16x9-x0y29w1440h810.jpg?imwidth=1200",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-4e0e61bc-3aef-5611-9268-ae3c5193c489",
+        "title": "Astral reels in more broad gold hits as Theia Deeps continues to deliver",
+        "description": "Astral Resources’ infill diamond drilling has returned broad gold intersections at Theia Deeps, highlighting potential to grow the 1.4Moz deposit.",
         "publisher": "Stockhead",
         "publisherDomain": "stockhead.com.au",
-        "publishedAt": "2026-12-20T21:39:14.000Z",
-        "url": "https://stockhead.com.au/tech/from-steering-to-sensing-weebit-targets-the-chips-that-make-machines-smarter",
-        "imageUrl": "https://stockhead.com.au/wp-content/uploads/2026/12/Weebit-Nano-2-1200x675-2.jpg",
+        "publishedAt": "2026-12-21T01:17:54.000Z",
+        "url": "https://stockhead.com.au/resources/astral-reels-in-more-broad-gold-hits-as-theia-deeps-continues-to-deliver",
+        "imageUrl": "https://stockhead.com.au/wp-content/uploads/2026/12/GettyImages-1132273263-1200x675-1.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-282b45a7-4645-558a-b419-ffeb23756119",
-        "title": "Commerce blocks exports to 47 firms over AI chip diversion",
-        "description": "Singapore and Taiwan hold 25 of the 51 listings, Megaspeed's Indonesian arm among them. Senators now want Nvidia's board to explain, under subpoena if needed.",
-        "publisher": "Ppc",
-        "publisherDomain": "ppc.land",
-        "publishedAt": "2026-12-20T21:37:46.000Z",
-        "url": "https://ppc.land/commerce-blocks-exports-to-47-firms-over-ai-chip-diversion",
-        "imageUrl": "https://ppc.land/content/images/2026/12/commerce-entity-list-47-firms-ai-chip-crate-padlock-nvidia-senate.jpg",
+        "id": "currents-a07ab76c-674c-5d81-a0c4-f5b81fe1763c",
+        "title": "NSE’s investor base crosses 14 crore, Maharashtra tops with 2.1 crore - The Economic Times",
+        "description": "NSE's registered investor base passed 14 crore by December 17, with younger and more geographically dispersed participation shaping the picture. Investors under 30 accounted for 37.6% of registered investors, while women made up 25.2% of individual investors. The median investor age dropped from 38 ...",
+        "publisher": "Indiatimes",
+        "publisherDomain": "economictimes.indiatimes.com",
+        "publishedAt": "2026-12-21T01:17:02.000Z",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/nses-investor-base-crosses-14-crore-maharashtra-tops-with-2-1-crore/articleshow/136907769.cms",
+        "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-124666,resizemode-75,msid-136907769/markets/stocks/news/nses-investor-base-crosses-14-crore-maharashtra-tops-with-2-1-crore.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-a958c72c-4c1b-5212-a714-d312e3dd9486",
-        "title": "The 10 most shorted ASX shares (including NextDC and WiseTech)",
-        "description": "WiseTech Global Ltd (ASX: WTC) remains one of the most shorted ASX shares. Here are the ten stocks attracting attention from short sellers.",
-        "publisher": "Fool",
-        "publisherDomain": "fool.com.au",
-        "publishedAt": "2026-12-20T21:32:24.000Z",
-        "url": "https://www.fool.com.au/2026/12/21/the-10-most-shorted-asx-shares-including-nextdc-and-wisetech",
-        "imageUrl": "https://www.fool.com.au/wp-content/uploads/2022/06/Man-in-suit-face-palms-16_9.jpg",
+        "id": "currents-923734d1-7e1b-5752-9fb9-71281ef8b68c",
+        "title": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+        "description": "The retail giant is partnering with Walmart's drone delivery partner as regulations threaten traditional delivery operations.",
+        "publisher": "Thestreet",
+        "publisherDomain": "thestreet.com",
+        "publishedAt": "2026-12-21T01:33:00.000Z",
+        "url": "https://www.thestreet.com/employment/amazons-drone-delivery-bet-raises-a-new-dilemma-for-nyc",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-45f18a0a-444d-58de-aad8-6f1760c6bb6a",
-        "title": "JPMorgan Chase & Co. Discloses 5.89% Stake in Peet Ltd",
-        "description": "Peet Limited (($AU:PPC)) just unveiled an announcement. JPMorgan Chase & Co. and its affiliates filed an initial substantial holding notice for Peet Ltd, reporting ...",
-        "publisher": "Tipranks",
-        "publisherDomain": "tipranks.com",
-        "publishedAt": "2026-12-20T21:29:48.000Z",
-        "url": "https://www.tipranks.com/news/company-announcements/jpmorgan-chase-co-discloses-5-89-stake-in-peet-ltd",
-        "imageUrl": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/12/103749_ac809e1acd0b43e39d58f1ec0717dff2.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-0715f41b-4e82-5c00-a681-5c4b79252c1b",
-        "title": "Why Seafarers Are Sent Home Sick, and What the Medical Record Can Tell Us",
-        "description": "Every medical repatriation begins as an ordinary case on board. A crew member reports symptoms, someone writes down what was said and observed, and advice is sought by radio, telephone or email. Whether the case ends with treatment on board, a diversion or a flight home depends on clinical decisions...",
-        "publisher": "Hellenicshippingnews",
-        "publisherDomain": "hellenicshippingnews.com",
-        "publishedAt": "2026-12-20T22:00:57.000Z",
-        "url": "https://www.hellenicshippingnews.com/why-seafarers-are-sent-home-sick-and-what-the-medical-record-can-tell-us",
+        "id": "currents-b18b4e00-ec55-5225-a5d1-3b0470e8c9ba",
+        "title": "Carnival Corporation Ltd. 2026 Q4 - Results - Earnings Call Presentation",
+        "description": "Carnival Corporation Ltd. 2026 Q4 - Results - Earnings Call Presentation",
+        "publisher": "Seekingalpha",
+        "publisherDomain": "seekingalpha.com",
+        "publishedAt": "2026-12-21T01:23:40.000Z",
+        "url": "https://seekingalpha.com/article/4979311-carnival-corporation-ltd-2026-q4-results-earnings-call-presentation",
         "categories": [
           "Top",
           "Business"
@@ -841,14 +925,14 @@
     ],
     "Technology": [
       {
-        "id": "currents-d883a34e-e2e6-5c71-8e3c-8824620d7310",
-        "title": "What 99 Answering Service Pricing Pages Reveal About Home-Service Billing Math (Dec 2026 Dataset)",
-        "description": "Primary-source teardown of 99 answering services and AI receptionists (71 published, 28 quote-only) checked Dec 20, 2026, plus Python code to query the CC-BY-4.0 JSON/CSV dataset.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:44.000Z",
-        "url": "https://dev.to/oncrew/what-99-answering-service-pricing-pages-reveal-about-home-service-billing-math-dec-2026-dataset-3m6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs4pasrscfq7ms96jv9qg.png",
+        "id": "currents-62ae7e70-39d3-5776-95b4-8ce9deccfdec",
+        "title": "The Daily Room: a new escape room every day",
+        "description": "A new hand-drawn escape room every day. Search the room, solve the puzzles, find the way out. Free, in your browser, no sign-up.",
+        "publisher": "Thedailyroom",
+        "publisherDomain": "thedailyroom.io",
+        "publishedAt": "2026-12-21T01:47:46.000Z",
+        "url": "https://thedailyroom.io/",
+        "imageUrl": "https://thedailyroom.io/card.png",
         "categories": [
           "Top",
           "Technology",
@@ -857,14 +941,14 @@
         ]
       },
       {
-        "id": "currents-8ddec68d-b23f-5cc2-a6cf-1e8e7715f2b8",
-        "title": "Spring Boot @ConfigurationProperties Validation: Fail Fast on Bad Config at Startup",
-        "description": "A missing timeout, a negative batch size, or a blank API base URL should not be discovered by the...",
+        "id": "currents-822ff983-2e3e-534c-9f7e-ffb3a0b228db",
+        "title": "Three Silent Bugs in DeFi Token Risk and Yield Bots (With Live Base Data)",
+        "description": "Most DeFi monitoring bots and AI trading agents look fine on a happy-path curl test and break quietly...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:28.000Z",
-        "url": "https://dev.to/backendautomationlab/spring-boot-configurationproperties-validation-fail-fast-on-bad-config-at-startup-32e",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F94l1db5by8ayx01dqchr.png",
+        "publishedAt": "2026-12-21T01:47:33.000Z",
+        "url": "https://dev.to/webinstudioplugins/three-silent-bugs-in-defi-token-risk-and-yield-bots-with-live-base-data-4l5d",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qtdpn5rmtc6wmdlgne8.png",
         "categories": [
           "Top",
           "Technology",
@@ -873,14 +957,14 @@
         ]
       },
       {
-        "id": "currents-0da57861-1fe9-5f00-9661-4e25d5699a79",
-        "title": "Looking for your first open-source PR? Help test PreFlight with a keyboard",
-        "description": "I built 4P3X PreFlight™ because I kept losing track of which ZIP was the working build. It’s a free,...",
+        "id": "currents-f2da8f6c-a774-53f6-969e-8a6d11554b63",
+        "title": "Free-Tier Sandbox Sabotage: Why 50-Lead Tests Hide Webhook Retry Storms",
+        "description": "Picture a familiar scenario. You run 50 test leads through your webhook pipeline, every CRM record...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:24.000Z",
-        "url": "https://dev.to/kyzelkreates/looking-for-your-first-open-source-pr-help-test-preflight-with-a-keyboard-5dj",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw24zp28bbyjnxnlk0psk.png",
+        "publishedAt": "2026-12-21T01:47:20.000Z",
+        "url": "https://dev.to/instachime/free-tier-sandbox-sabotage-why-50-lead-tests-hide-webhook-retry-storms-jpk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg46lmajwv8ggmi8r3ni7.png",
         "categories": [
           "Top",
           "Technology",
@@ -889,14 +973,14 @@
         ]
       },
       {
-        "id": "currents-258041f6-c3bb-5fa0-bc2e-a07dc7087df5",
-        "title": "Three requested platforms, three API results, one missing destination",
-        "description": "A video job requests three platforms. The API returns three destinations. Can you mark the batch...",
+        "id": "currents-673334e4-0c29-5c89-8eaf-cfb021736da7",
+        "title": "Inspecting Current Account Subscription State in a Small SaaS Dashboard — Credential-Safe Reviews",
+        "description": "The useful design choice is not which dashboard widget to render. It is where the evidence for that...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:37:17.000Z",
-        "url": "https://dev.to/devhumancode/three-requested-platforms-three-api-results-one-missing-destination-emm",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fksvn0p5y8vsf3vwfwwur.png",
+        "publishedAt": "2026-12-21T01:47:13.000Z",
+        "url": "https://dev.to/zanesterling7589/inspecting-current-account-subscription-state-in-a-small-saas-dashboard-credential-safe-reviews-1gpa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgpslbpzd12655yx8l9d4.png",
         "categories": [
           "Top",
           "Technology",
@@ -905,14 +989,14 @@
         ]
       },
       {
-        "id": "currents-c727cfa6-113e-57fc-af81-cece127e888c",
-        "title": "DeepSeek API Pricing (2026): V4.1-Flash, V4-Pro & Cache Math",
-        "description": "Official 2026 DeepSeek API pricing per 1M tokens: V4.1-Flash ($0.15/$0.60), V4-Pro ($0.66/$1.98), 50% off-peak UTC hours, and 98% cache math.",
+        "id": "currents-ede2ec87-d626-5508-8a9f-8747c295598e",
+        "title": "I Read Japan's 92-Page AI Development Guidebook: Humans Stay Responsible, AGENTS.md Is the Source of Truth",
+        "description": "Even when artificial intelligence (AI) handles much of the development work, humans remain...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:34:17.000Z",
-        "url": "https://dev.to/blobxiaoyao/deepseek-api-pricing-2026-v41-flash-v4-pro-cache-math-bac",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fappliedaihub.org%2F_astro%2Fdeepseek-api-pricing.D6apqWLB_Z1quVC6.webp",
+        "publishedAt": "2026-12-21T01:46:53.000Z",
+        "url": "https://dev.to/moruku36/i-read-japans-92-page-ai-development-guidebook-humans-stay-responsible-agentsmd-is-the-source-5bpb",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmzllep3ewyeehwtgp2wl.png",
         "categories": [
           "Top",
           "Technology",
@@ -921,14 +1005,14 @@
         ]
       },
       {
-        "id": "currents-c4a31b0d-96f7-5cac-a483-ff4e8f105c42",
-        "title": "Folio: building a daily index of long-form writing on Farcaster",
-        "description": "Farcaster now supports long-form posts alongside short casts. In practice, long pieces compete with...",
+        "id": "currents-f4353405-6a7c-54d3-984f-e2ac178cb392",
+        "title": "How to Store Private Tenant Files — Keep Ownership Checks Explicit",
+        "description": "To store a private tenant file, check ownership in the backend and choose the upload path by file...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:27.000Z",
-        "url": "https://dev.to/pedi/folio-building-a-daily-index-of-long-form-writing-on-farcaster-5g76",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyxal5wjeqpb89rmkbdp.png",
+        "publishedAt": "2026-12-21T01:46:47.000Z",
+        "url": "https://dev.to/jethrorhodes8268/how-to-store-private-tenant-files-keep-ownership-checks-explicit-1m50",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvg94zczlyrivt7rlqprm.png",
         "categories": [
           "Top",
           "Technology",
@@ -937,14 +1021,14 @@
         ]
       },
       {
-        "id": "currents-44366f2f-f91f-5441-923f-631d3a086e4d",
-        "title": "WsgiDAV authorized dot-segment paths against the wrong WebDAV share",
-        "description": "A source-based English review of CVE-2026-150378 affecting WsgiDAV: technical scope, limitations, and defensive action.",
+        "id": "currents-a787fc6c-33c8-5a50-9b21-7fbdc6bd0fa8",
+        "title": "The approval covered one payment. The bank file covered another.",
+        "description": "A procurement team approved a $6,200 payment to a supplier account ending 4471. The approval screen...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:16.000Z",
-        "url": "https://dev.to/kozhevniko/wsgidav-authorized-dot-segment-paths-against-the-wrong-webdav-share-3km6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyu5xvinrhasks76klm60.png",
+        "publishedAt": "2026-12-21T01:46:15.000Z",
+        "url": "https://dev.to/hackboxvicky/the-approval-covered-one-payment-the-bank-file-covered-another-56i8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm67goto1rukt5vl8e5ub.png",
         "categories": [
           "Top",
           "Technology",
@@ -953,14 +1037,14 @@
         ]
       },
       {
-        "id": "currents-1e6e5684-d2f3-5524-92f9-dff54a9acb27",
-        "title": "MindMappr — an OpenClaw agent that answers from your own notes and works through GitHub tasks step by step",
-        "description": "This is a submission for the OpenClaw Challenge: Round 2. What it does MindMappr is a...",
+        "id": "currents-ae3b50b2-8a18-5e0d-814b-8434abb2affa",
+        "title": "We Audited 617 US Public-Sector PDFs with veraPDF Ahead of ADA Title II: 99.8% Failed ISO 14289-1",
+        "description": "Canonical source & interactive benchmark tables: 2027 ADA Title II Public-Sector PDF...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:37:33.000Z",
-        "url": "https://dev.to/midnghtsapphire/mindmappr-an-openclaw-agent-that-answers-from-your-own-notes-and-works-through-github-tasks-step-3flj",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbicb2634xc9u280734c7.png",
+        "publishedAt": "2026-12-21T01:46:05.000Z",
+        "url": "https://dev.to/certsimlab/we-audited-617-us-public-sector-pdfs-with-verapdf-ahead-of-ada-title-ii-998-failed-iso-14289-1-500g",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6thsnamlhlhdbs78pwrq.png",
         "categories": [
           "Top",
           "Technology",
@@ -969,64 +1053,64 @@
         ]
       },
       {
-        "id": "currents-226cf732-44f7-5394-967c-ec7f7bb51e90",
-        "title": "South Korea's December cyber surge: 68 attacks on large companies in 15 days, and what it means for recovery",
-        "description": "In the first 15 days of December 2026, large South Korean companies reported 68 cyberattacks to the...",
+        "id": "currents-b1c2e3b8-8b7e-5378-816e-70baac9ac3e4",
+        "title": "A 2027 U-shaped kitchen: 48.9 sqft needs 2 slabs, and a 54-inch return instead of 53 adds $1,760",
+        "description": "A 2027 Q1 U-shaped kitchen in Quartz Level 2: a 108 × 25.5 in back run, a 72 × 25.5 in left return...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:35:20.000Z",
-        "url": "https://dev.to/kvmdrai/south-koreas-december-cyber-surge-68-attacks-on-large-companies-in-15-days-and-what-it-means-for-1536",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fkvmdr%2Ftech-articles%2Fmain%2Fimages%2Fkorea-cyber-surge-cover-en.png",
+        "publishedAt": "2026-12-21T01:45:15.000Z",
+        "url": "https://dev.to/gjsdly1star/a-2027-u-shaped-kitchen-489-sqft-needs-2-slabs-and-a-54-inch-return-instead-of-53-adds-1760-5gjk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28hrv96jucui7pamtbct.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       },
       {
-        "id": "currents-179e2792-17d0-56bb-befe-d8521114e30e",
-        "title": "I Audited 18 Dedicated Mac Cloud Providers (Hidden AWS Egress Fees, M6 24 GB Gaps & Apple SLA §3)",
-        "description": "If you ship iOS or macOS apps, hosted CI pricing feels simple until your workflow grows past a couple...",
+        "id": "currents-e89ce4e0-8e35-5b78-85a4-3a362cb9e328",
+        "title": "AI Productivity Is Not Product Value: Measure the Whole Delivery System",
+        "description": "Originally published at springlio.com AI can make an individual activity dramatically faster without...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:35:02.000Z",
-        "url": "https://dev.to/iarmak_54/i-audited-18-dedicated-mac-cloud-providers-hidden-aws-egress-fees-m6-24-gb-gaps-apple-sla-ss3-31ci",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwtut9xhb1n9x28iyvpw0.png",
+        "publishedAt": "2026-12-21T01:44:44.000Z",
+        "url": "https://dev.to/springlio/ai-productivity-is-not-product-value-measure-the-whole-delivery-system-dj4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjesyk48q5uhq2tnus0uz.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       },
       {
-        "id": "currents-90c3e76a-48e6-512f-91b3-f1bdbba1172f",
-        "title": "Change Management for AI Agents",
-        "description": "I've spent twenty years managing people. Changing how a team works together is one of the hardest...",
+        "id": "currents-67bcc6c9-2ded-58d4-bd29-7e99f982e7e0",
+        "title": "How to Poll 1,000+ E-Commerce Product Pages Without Burning Your Proxy Budget",
+        "description": "Most price-monitoring scripts treat every SKU the same: poll every URL every 5 minutes, pull the full...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:39:04.000Z",
-        "url": "https://dev.to/thomson_nguy/change-management-for-ai-agents-4gfi",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh2jg3snoz0ibcd9ghmlc.png",
+        "publishedAt": "2026-12-21T01:43:20.000Z",
+        "url": "https://dev.to/mzulfaas/how-to-poll-1000-e-commerce-product-pages-without-burning-your-proxy-budget-2j1l",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx07emfxgsda8r0c0xm0.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       }
     ],
     "Science": [
       {
-        "id": "currents-d883a34e-e2e6-5c71-8e3c-8824620d7310",
-        "title": "What 99 Answering Service Pricing Pages Reveal About Home-Service Billing Math (Dec 2026 Dataset)",
-        "description": "Primary-source teardown of 99 answering services and AI receptionists (71 published, 28 quote-only) checked Dec 20, 2026, plus Python code to query the CC-BY-4.0 JSON/CSV dataset.",
-        "publisher": "Dev",
-        "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:44.000Z",
-        "url": "https://dev.to/oncrew/what-99-answering-service-pricing-pages-reveal-about-home-service-billing-math-dec-2026-dataset-3m6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs4pasrscfq7ms96jv9qg.png",
+        "id": "currents-62ae7e70-39d3-5776-95b4-8ce9deccfdec",
+        "title": "The Daily Room: a new escape room every day",
+        "description": "A new hand-drawn escape room every day. Search the room, solve the puzzles, find the way out. Free, in your browser, no sign-up.",
+        "publisher": "Thedailyroom",
+        "publisherDomain": "thedailyroom.io",
+        "publishedAt": "2026-12-21T01:47:46.000Z",
+        "url": "https://thedailyroom.io/",
+        "imageUrl": "https://thedailyroom.io/card.png",
         "categories": [
           "Top",
           "Technology",
@@ -1035,14 +1119,14 @@
         ]
       },
       {
-        "id": "currents-8ddec68d-b23f-5cc2-a6cf-1e8e7715f2b8",
-        "title": "Spring Boot @ConfigurationProperties Validation: Fail Fast on Bad Config at Startup",
-        "description": "A missing timeout, a negative batch size, or a blank API base URL should not be discovered by the...",
+        "id": "currents-822ff983-2e3e-534c-9f7e-ffb3a0b228db",
+        "title": "Three Silent Bugs in DeFi Token Risk and Yield Bots (With Live Base Data)",
+        "description": "Most DeFi monitoring bots and AI trading agents look fine on a happy-path curl test and break quietly...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:28.000Z",
-        "url": "https://dev.to/backendautomationlab/spring-boot-configurationproperties-validation-fail-fast-on-bad-config-at-startup-32e",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F94l1db5by8ayx01dqchr.png",
+        "publishedAt": "2026-12-21T01:47:33.000Z",
+        "url": "https://dev.to/webinstudioplugins/three-silent-bugs-in-defi-token-risk-and-yield-bots-with-live-base-data-4l5d",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qtdpn5rmtc6wmdlgne8.png",
         "categories": [
           "Top",
           "Technology",
@@ -1051,14 +1135,14 @@
         ]
       },
       {
-        "id": "currents-0da57861-1fe9-5f00-9661-4e25d5699a79",
-        "title": "Looking for your first open-source PR? Help test PreFlight with a keyboard",
-        "description": "I built 4P3X PreFlight™ because I kept losing track of which ZIP was the working build. It’s a free,...",
+        "id": "currents-f2da8f6c-a774-53f6-969e-8a6d11554b63",
+        "title": "Free-Tier Sandbox Sabotage: Why 50-Lead Tests Hide Webhook Retry Storms",
+        "description": "Picture a familiar scenario. You run 50 test leads through your webhook pipeline, every CRM record...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:38:24.000Z",
-        "url": "https://dev.to/kyzelkreates/looking-for-your-first-open-source-pr-help-test-preflight-with-a-keyboard-5dj",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw24zp28bbyjnxnlk0psk.png",
+        "publishedAt": "2026-12-21T01:47:20.000Z",
+        "url": "https://dev.to/instachime/free-tier-sandbox-sabotage-why-50-lead-tests-hide-webhook-retry-storms-jpk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg46lmajwv8ggmi8r3ni7.png",
         "categories": [
           "Top",
           "Technology",
@@ -1067,14 +1151,14 @@
         ]
       },
       {
-        "id": "currents-258041f6-c3bb-5fa0-bc2e-a07dc7087df5",
-        "title": "Three requested platforms, three API results, one missing destination",
-        "description": "A video job requests three platforms. The API returns three destinations. Can you mark the batch...",
+        "id": "currents-673334e4-0c29-5c89-8eaf-cfb021736da7",
+        "title": "Inspecting Current Account Subscription State in a Small SaaS Dashboard — Credential-Safe Reviews",
+        "description": "The useful design choice is not which dashboard widget to render. It is where the evidence for that...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:37:17.000Z",
-        "url": "https://dev.to/devhumancode/three-requested-platforms-three-api-results-one-missing-destination-emm",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fksvn0p5y8vsf3vwfwwur.png",
+        "publishedAt": "2026-12-21T01:47:13.000Z",
+        "url": "https://dev.to/zanesterling7589/inspecting-current-account-subscription-state-in-a-small-saas-dashboard-credential-safe-reviews-1gpa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgpslbpzd12655yx8l9d4.png",
         "categories": [
           "Top",
           "Technology",
@@ -1083,14 +1167,14 @@
         ]
       },
       {
-        "id": "currents-c727cfa6-113e-57fc-af81-cece127e888c",
-        "title": "DeepSeek API Pricing (2026): V4.1-Flash, V4-Pro & Cache Math",
-        "description": "Official 2026 DeepSeek API pricing per 1M tokens: V4.1-Flash ($0.15/$0.60), V4-Pro ($0.66/$1.98), 50% off-peak UTC hours, and 98% cache math.",
+        "id": "currents-ede2ec87-d626-5508-8a9f-8747c295598e",
+        "title": "I Read Japan's 92-Page AI Development Guidebook: Humans Stay Responsible, AGENTS.md Is the Source of Truth",
+        "description": "Even when artificial intelligence (AI) handles much of the development work, humans remain...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:34:17.000Z",
-        "url": "https://dev.to/blobxiaoyao/deepseek-api-pricing-2026-v41-flash-v4-pro-cache-math-bac",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fappliedaihub.org%2F_astro%2Fdeepseek-api-pricing.D6apqWLB_Z1quVC6.webp",
+        "publishedAt": "2026-12-21T01:46:53.000Z",
+        "url": "https://dev.to/moruku36/i-read-japans-92-page-ai-development-guidebook-humans-stay-responsible-agentsmd-is-the-source-5bpb",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmzllep3ewyeehwtgp2wl.png",
         "categories": [
           "Top",
           "Technology",
@@ -1099,14 +1183,14 @@
         ]
       },
       {
-        "id": "currents-c4a31b0d-96f7-5cac-a483-ff4e8f105c42",
-        "title": "Folio: building a daily index of long-form writing on Farcaster",
-        "description": "Farcaster now supports long-form posts alongside short casts. In practice, long pieces compete with...",
+        "id": "currents-f4353405-6a7c-54d3-984f-e2ac178cb392",
+        "title": "How to Store Private Tenant Files — Keep Ownership Checks Explicit",
+        "description": "To store a private tenant file, check ownership in the backend and choose the upload path by file...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:27.000Z",
-        "url": "https://dev.to/pedi/folio-building-a-daily-index-of-long-form-writing-on-farcaster-5g76",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyxal5wjeqpb89rmkbdp.png",
+        "publishedAt": "2026-12-21T01:46:47.000Z",
+        "url": "https://dev.to/jethrorhodes8268/how-to-store-private-tenant-files-keep-ownership-checks-explicit-1m50",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvg94zczlyrivt7rlqprm.png",
         "categories": [
           "Top",
           "Technology",
@@ -1115,14 +1199,14 @@
         ]
       },
       {
-        "id": "currents-44366f2f-f91f-5441-923f-631d3a086e4d",
-        "title": "WsgiDAV authorized dot-segment paths against the wrong WebDAV share",
-        "description": "A source-based English review of CVE-2026-150378 affecting WsgiDAV: technical scope, limitations, and defensive action.",
+        "id": "currents-a787fc6c-33c8-5a50-9b21-7fbdc6bd0fa8",
+        "title": "The approval covered one payment. The bank file covered another.",
+        "description": "A procurement team approved a $6,200 payment to a supplier account ending 4471. The approval screen...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:32:16.000Z",
-        "url": "https://dev.to/kozhevniko/wsgidav-authorized-dot-segment-paths-against-the-wrong-webdav-share-3km6",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyu5xvinrhasks76klm60.png",
+        "publishedAt": "2026-12-21T01:46:15.000Z",
+        "url": "https://dev.to/hackboxvicky/the-approval-covered-one-payment-the-bank-file-covered-another-56i8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm67goto1rukt5vl8e5ub.png",
         "categories": [
           "Top",
           "Technology",
@@ -1131,14 +1215,14 @@
         ]
       },
       {
-        "id": "currents-1e6e5684-d2f3-5524-92f9-dff54a9acb27",
-        "title": "MindMappr — an OpenClaw agent that answers from your own notes and works through GitHub tasks step by step",
-        "description": "This is a submission for the OpenClaw Challenge: Round 2. What it does MindMappr is a...",
+        "id": "currents-ae3b50b2-8a18-5e0d-814b-8434abb2affa",
+        "title": "We Audited 617 US Public-Sector PDFs with veraPDF Ahead of ADA Title II: 99.8% Failed ISO 14289-1",
+        "description": "Canonical source & interactive benchmark tables: 2027 ADA Title II Public-Sector PDF...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:37:33.000Z",
-        "url": "https://dev.to/midnghtsapphire/mindmappr-an-openclaw-agent-that-answers-from-your-own-notes-and-works-through-github-tasks-step-3flj",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbicb2634xc9u280734c7.png",
+        "publishedAt": "2026-12-21T01:46:05.000Z",
+        "url": "https://dev.to/certsimlab/we-audited-617-us-public-sector-pdfs-with-verapdf-ahead-of-ada-title-ii-998-failed-iso-14289-1-500g",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6thsnamlhlhdbs78pwrq.png",
         "categories": [
           "Top",
           "Technology",
@@ -1147,260 +1231,259 @@
         ]
       },
       {
-        "id": "currents-226cf732-44f7-5394-967c-ec7f7bb51e90",
-        "title": "South Korea's December cyber surge: 68 attacks on large companies in 15 days, and what it means for recovery",
-        "description": "In the first 15 days of December 2026, large South Korean companies reported 68 cyberattacks to the...",
+        "id": "currents-b1c2e3b8-8b7e-5378-816e-70baac9ac3e4",
+        "title": "A 2027 U-shaped kitchen: 48.9 sqft needs 2 slabs, and a 54-inch return instead of 53 adds $1,760",
+        "description": "A 2027 Q1 U-shaped kitchen in Quartz Level 2: a 108 × 25.5 in back run, a 72 × 25.5 in left return...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:35:20.000Z",
-        "url": "https://dev.to/kvmdrai/south-koreas-december-cyber-surge-68-attacks-on-large-companies-in-15-days-and-what-it-means-for-1536",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fkvmdr%2Ftech-articles%2Fmain%2Fimages%2Fkorea-cyber-surge-cover-en.png",
+        "publishedAt": "2026-12-21T01:45:15.000Z",
+        "url": "https://dev.to/gjsdly1star/a-2027-u-shaped-kitchen-489-sqft-needs-2-slabs-and-a-54-inch-return-instead-of-53-adds-1760-5gjk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28hrv96jucui7pamtbct.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       },
       {
-        "id": "currents-179e2792-17d0-56bb-befe-d8521114e30e",
-        "title": "I Audited 18 Dedicated Mac Cloud Providers (Hidden AWS Egress Fees, M6 24 GB Gaps & Apple SLA §3)",
-        "description": "If you ship iOS or macOS apps, hosted CI pricing feels simple until your workflow grows past a couple...",
+        "id": "currents-e89ce4e0-8e35-5b78-85a4-3a362cb9e328",
+        "title": "AI Productivity Is Not Product Value: Measure the Whole Delivery System",
+        "description": "Originally published at springlio.com AI can make an individual activity dramatically faster without...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:35:02.000Z",
-        "url": "https://dev.to/iarmak_54/i-audited-18-dedicated-mac-cloud-providers-hidden-aws-egress-fees-m6-24-gb-gaps-apple-sla-ss3-31ci",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwtut9xhb1n9x28iyvpw0.png",
+        "publishedAt": "2026-12-21T01:44:44.000Z",
+        "url": "https://dev.to/springlio/ai-productivity-is-not-product-value-measure-the-whole-delivery-system-dj4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjesyk48q5uhq2tnus0uz.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       },
       {
-        "id": "currents-90c3e76a-48e6-512f-91b3-f1bdbba1172f",
-        "title": "Change Management for AI Agents",
-        "description": "I've spent twenty years managing people. Changing how a team works together is one of the hardest...",
+        "id": "currents-67bcc6c9-2ded-58d4-bd29-7e99f982e7e0",
+        "title": "How to Poll 1,000+ E-Commerce Product Pages Without Burning Your Proxy Budget",
+        "description": "Most price-monitoring scripts treat every SKU the same: poll every URL every 5 minutes, pull the full...",
         "publisher": "Dev",
         "publisherDomain": "dev.to",
-        "publishedAt": "2026-12-20T22:39:04.000Z",
-        "url": "https://dev.to/thomson_nguy/change-management-for-ai-agents-4gfi",
-        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh2jg3snoz0ibcd9ghmlc.png",
+        "publishedAt": "2026-12-21T01:43:20.000Z",
+        "url": "https://dev.to/mzulfaas/how-to-poll-1000-e-commerce-product-pages-without-burning-your-proxy-budget-2j1l",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx07emfxgsda8r0c0xm0.png",
         "categories": [
           "Top",
+          "U.S.",
           "Technology",
-          "Science",
-          "U.S."
+          "Science"
         ]
       }
     ],
     "Sports": [
       {
-        "id": "currents-bad2f839-6a74-5aac-8aed-52b838cc9b87",
-        "title": "Falcons’ last-gasp win deals brutal blow to Commanders’ playoff hopes",
-        "description": "Atlanta rallied to score the decisive touchdown and two-point conversion with seconds remaining as Washington fell, 22-21.",
-        "publisher": "The Washington Post",
-        "publisherDomain": "washingtonpost.com",
-        "publishedAt": "2026-12-20T21:51:56.000Z",
-        "url": "https://www.washingtonpost.com/sports/2026/12/20/falcons-last-gasp-win-deals-brutal-blow-commanders-playoff-hopes",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-f1949dee-d3ee-5364-9e86-85e1707c9e8d",
-        "title": "Furious NFL fans rip into CBS over 'AI slop' graphic during broadcast",
-        "description": "As part of the coverage, CBS put together a graphic to demonstrate how both the Giants and Browns have been reborn under new head coaches this season. It was met with ridicule.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-20T22:03:29.000Z",
-        "url": "https://www.dailymail.com/sport/nfl/article-16384079/cbs-nfl-ai-graphic-giants-browns.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/21/113199583-0-image-a-19_1797803971842.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-bf1d0bf6-73a4-56fb-adb2-748f1cd015b3",
-        "title": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap",
-        "description": "Expert recap and game analysis of the Baltimore Ravens vs. Pittsburgh Steelers NFL game from December 20, 2026 on ESPN.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-20T22:36:53.000Z",
-        "url": "https://www.espn.com/futbol-americano/nfl/cronica?juegoId=401873128",
-        "imageUrl": "http://s.espncdn.com/stitcher/sports/football/nfl/events/401873128.png?templateId=espn.com.share.1",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-dbc5a0a1-2f47-50f1-9975-acdd79d117f3",
-        "title": "Alonso issues Garnacho transfer verdict amid Chelsea star’s loan struggles",
-        "description": "Former Manchester United star has flopped since loan move",
-        "publisher": "Standard",
-        "publisherDomain": "standard.co.uk",
-        "publishedAt": "2026-12-20T22:30:28.000Z",
-        "url": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-garnacho-loan-termination-b1309561.html",
-        "imageUrl": "https://static.standard.co.uk/2026/12/18/14/2301369931..?trim=165,0,165,0&auto=webp&quality=75&width=1200",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-e4536537-2642-5cb0-bae1-ef7787324018",
-        "title": "Police unearth 75 messages between NBA star Joel Embiid and an escort",
-        "description": "Philadelphia 76ers center Joel Embiid exchanged dozens of text messages with a suspected sex worker between April of 2022 and October of 2023, according to a newly surfaced police report.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-20T21:52:52.000Z",
-        "url": "https://www.dailymail.com/sport/nba/article-16382207/Police-unearth-75-messages-NBA-star-Joel-Embiid-escort.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/14/113194727-0-image-a-2_1797776033243.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-2e737063-add6-5858-b1f0-58597e741331",
-        "title": "Charlie Smyth misses two field goals as Saints pick up just fourth win of the season",
-        "description": "The Jacksonville Jaguars and Carolina Panthers both clinched playoff berths in Sunday’s early games.",
-        "publisher": "The42",
-        "publisherDomain": "the42.ie",
-        "publishedAt": "2026-12-20T22:18:27.000Z",
-        "url": "https://www.the42.ie/charlie-smyth-saints-tampa-bay-7265350-Dec2026",
-        "imageUrl": "https://img2.thejournal.ie/article/7265350/river/?height=400&version=7265352",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-7eb9b3c3-3009-5828-82e9-1d604444cae4",
-        "title": "RCMP say a 14-year-old Calgary boy is dead following an avalanche in Golden, B.C.",
-        "description": "VICTORIA - A 14-year-old boy from Calgary has died following an avalanche in the Quartz Creek snowmobiling area west of Golden, B.C.",
+        "id": "currents-47af8109-67af-5a53-bcfd-abc0acfcace5",
+        "title": "'They came out better than us': Sceptres learn lesson in loss to expansion Sea Lions",
+        "description": "TORONTO - It was a lesson learned for Pascal Rhéaume",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-20T22:13:15.000Z",
-        "url": "https://www.winnipegfreepress.com/canada/2026/12/20/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-b-c",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/4bc0ae3cf500b683993811b7f90f31bbcf84ba5485f87248479dfa5178635cb4.jpg?w=1600",
+        "publishedAt": "2026-12-21T01:45:59.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/20/they-came-out-better-than-us-sceptres-learn-lesson-in-loss-to-expansion-sea-lions",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b28820457117ee7a6ca020djpeg.jpg?w=1600",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-c63c0a7a-795b-5487-9b27-1f2d60ee16f4",
-        "title": "Rattler, Young help Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
-        "description": "TAMPA, Fla. (AP) — Spencer Rattler threw a 65-yard touchdown pass to Chris Olave and Chase Young had three of New Orleans",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-20T22:12:24.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/20/rattler-young-help-saints-rally-for-33-20-win-to-stop-4-game-skid-and-end-buccaneers-playoff-hopes",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2852b8ee2dadfe34d6e251jpeg.jpg?w=1600",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-4cd10441-817b-5eb0-b428-cb80f0023846",
-        "title": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
-        "description": "Cowboys wide receiver George Pickens was disciplined for off-field issues as he was kept off the field for the first series Sunday against the Rams.",
+        "id": "currents-118cd66e-5765-502c-b041-2252820188d3",
+        "title": "Jenkins details 'difficult day for Bucks' in wake of NBA probe",
+        "description": "In the wake of the NBA's punishment of the Bucks for cap circumvention, coach Taylor Jenkins said the organization is \"going to be better from this.\"",
         "publisher": "ESPN",
         "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-20T22:12:02.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
-        "imageUrl": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756690_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-21T01:31:04.000Z",
+        "url": "https://www.espn.com/nba/story/_/id/50843767/bucks-jenkins-details-difficult-day-wake-nba-probe",
+        "imageUrl": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1221%2Fr1762652_1024x576_16%2D9.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-9062b62c-61af-5329-a929-4adf410f2010",
-        "title": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-        "description": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-20T22:12:02.000Z",
-        "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
-        "imageUrl": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1205%2Fr1755722_1296x729_16%2D9.jpg",
+        "id": "currents-7b400a26-43d4-5b48-812d-95e9a5261c06",
+        "title": "Patriots get bad news on TreVeyon Henderson’s availability Monday",
+        "description": "TreVeyon Henderson had been listed as \"questionable\" for Monday's game against the Chiefs, but was ruled out on Sunday.",
+        "publisher": "Boston",
+        "publisherDomain": "boston.com",
+        "publishedAt": "2026-12-21T01:26:47.000Z",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/20/treveyon-henderson-nfl-football-new-england-patriots-chiefs",
+        "imageUrl": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/6YG4RHCZ2W5ESKNMFFJ2L7UJ4E-6b286adfcd4f1-768x432.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-53cec12a-1ef9-5203-8e70-9f2177e087a3",
-        "title": "Mbappe double helps Real Madrid close out 2026 with win over Deportivo",
-        "description": "Kylian Mbappe scores twice as Real Madrid beat Deportivo 3-0 Read more at straitstimes.com.",
-        "publisher": "Straitstimes",
-        "publisherDomain": "straitstimes.com",
-        "publishedAt": "2026-12-20T22:11:59.000Z",
-        "url": "https://www.straitstimes.com/sport/football/mbappe-double-helps-real-madrid-close-out-2026-with-win-over-deportivo",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/09e1c3003917aa2fea62c99f498ecb83b074b3a48d4067ad68ebd5bc37e0ad71?t=og",
+        "id": "currents-ad646de9-e57f-5af8-b16f-7102f165226b",
+        "title": "Spinner joins growing Australian Test injury list",
+        "description": "A spinner has joined an increasing list of injured players in Australia's Test squad.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-21T01:21:50.000Z",
+        "url": "https://thewest.com.au/sport/cricket/spinner-joins-growing-australian-test-injury-list-c-23326233",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23326233/63b25c477d7bcaa03ca33655a7e5c2a19de4fe69-16x9-x0y0w1280h720.jpg?imwidth=1200",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-67dbba68-e493-5c70-a7fa-266035a7e106",
-        "title": "Gary Neville names three signings 'sleepwalking' Man Utd must make",
-        "description": "Gary Neville has urged Manchester United to buy two new centre-halves in addition to a new full-back in January .",
-        "publisher": "Metro",
-        "publisherDomain": "metro.co.uk",
-        "publishedAt": "2026-12-20T22:10:16.000Z",
-        "url": "https://metro.co.uk/2026/12/20/gary-neville-names-three-signings-sleepwalking-man-utd-must-make-arsenal-defeat-29857651",
-        "imageUrl": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_322803961-8fd2_1797804621.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-e1a69794-a56a-582d-a732-94f37a9ff0d3",
-        "title": "Darts-Greaves pulls off stunning comeback to advance to third round of World Darts Championship",
-        "description": "Beau Greaves reaches PDC World Darts Championship third round Read more at straitstimes.com.",
-        "publisher": "Straitstimes",
-        "publisherDomain": "straitstimes.com",
-        "publishedAt": "2026-12-20T22:06:40.000Z",
-        "url": "https://www.straitstimes.com/sport/darts-greaves-pulls-off-stunning-comeback-to-advance-to-third-round-of-world-darts-championship",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/39394f712a254a6b69e8f00e3dbfac43ab8e0613051ba1eba7aa9d1c4cf85c5c?t=og",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-8d969353-8087-59c1-85fc-c8a064811ca4",
-        "title": "Why rest of Premier League should fear Manchester United being relegated",
-        "description": "Losing the giant brand would hurt the revenue of every club in the world’s richest football league.",
-        "publisher": "Smh",
-        "publisherDomain": "smh.com.au",
-        "publishedAt": "2026-12-20T22:03:40.000Z",
-        "url": "https://www.smh.com.au/sport/why-rest-of-premier-league-should-fear-manchester-united-being-relegated-20261221-p61nvn.html",
-        "imageUrl": "https://static.ffx.io/images/$zoom_0.15402893518518518%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_271%2C$y_47/t_crop_custom/q_86%2Cf_auto/t_metro_analysis_no_age_social_wm/c23c49c310548fc6add70b7111d2908647ae6ddc",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-885540cf-0a4d-5ed3-b302-07a48284f3e7",
-        "title": "Dolan scores 19, Weber has 16 in 73-51 win for No. 18 Illinois women over Wright State",
-        "description": "CHAMPAIGN, Ill. (AP) — Gretchen Dolan had 19 points and seven rebounds, Maddie Weber scored 16 points, and No. 18 Illinois defeated Wright State 73-51 on Sunday.",
+        "id": "currents-2748fbb2-b0f8-55c2-b426-91b6acd71636",
+        "title": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
+        "description": "MIAMI (AP) — Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-20T22:03:07.000Z",
-        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/20/dolan-scores-19-weber-has-16-in-73-51-win-for-no-18-illinois-women-over-wright-state",
+        "publishedAt": "2026-12-21T01:41:06.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/basketball/2026/12/20/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2883a2ad73e88e60d7fb0djpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-c8784ad8-7d12-51b2-a7fb-00d7f6b2b2be",
+        "title": "Bucks' Jenkins vows to 'lead the charge' as team deals with penalties handed down by the NBA",
+        "description": "MILWAUKEE (AP) — Milwaukee Bucks first-year head coach Taylor Jenkins said he remains fully committed to building a competitive culture and expressed excitement at the team’s long-term prospects, even as the franchise deals with severe penalties handed down by the NBA for violating salary cap circum...",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T01:37:38.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/basketball/2026/12/20/bucks-jenkins-vows-to-lead-the-charge-as-team-deals-with-penalties-handed-down-by-the-nba",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2882de11dd643bb9373c33jpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-84599691-e5d1-5844-aa14-e09732e4bc2b",
+        "title": "Carson Beck's performance one of the few bright spots in Cardinals' 35-14 loss to Jets",
+        "description": "GLENDALE, Ariz. (AP) — The Arizona Cardinals had a week off to enjoy a stirring comeback they hoped would spur a strong finish to an uneven first season under coach Mike LaFleur.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T01:18:12.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/20/carson-becks-performance-one-of-the-few-bright-spots-in-cardinals-35-14-loss-to-jets",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b287e4e11dd643bb937391ejpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-5dcba506-33a2-504e-ade2-d54ad4080ae6",
+        "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+        "description": "A New York City hospital serving a low-income community has fired a doctor after inspectors found that dozens of pregnant patients were prescribed medications without being told of the potential risks to themselves or their babies.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T01:15:10.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/12/20/nyc-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b287d98ad73e88e60d7f80djpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-e6793d76-2f1f-5eb0-b7bc-6bc3564ab6c8",
+        "title": "Warren says Steelers lacking game plan, culture after tie against Ravens",
+        "description": "Jaylen Warren said the Steelers were missing a \"game plan\" and \"culture\" after their unsettling tie Sunday versus the Ravens.",
+        "publisher": "ESPN",
+        "publisherDomain": "espn.com",
+        "publishedAt": "2026-12-21T01:08:26.000Z",
+        "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+        "imageUrl": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762587_1296x729_16%2D9.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-6e13ff24-8b62-5fd8-9b14-b8f6e434a743",
+        "title": "Benn has 2 goals and an assist, Stars beat Jets 5-3 to avenge Saturday loss",
+        "description": "WINNIPEG, Manitoba (AP) — Jamie Benn had two goals and an assist and the Dallas Stars beat Winnipeg 5-3 on Sunday night, avenging a 4-2 loss to the Jets on Saturday.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T01:04:33.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/20/benn-has-2-goals-and-an-assist-stars-beat-jets-5-3-to-avenge-saturday-loss",
         "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-de815ad3-395f-5a5c-913a-da9fcf7a923d",
-        "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie",
-        "description": "PITTSBURGH (AP) — The Pittsburgh Steelers and Baltimore Ravens added perhaps the oddest chapter to one of the NFL",
+        "id": "currents-be66cde9-4b89-5e45-bf47-4f53be6ae6f6",
+        "title": "Murray-Boyles stepping up with key Raptors out",
+        "description": "Collin Murray-Boyles has found a new recipe for success over his past two games with the Toronto Raptors.",
+        "publisher": "Global News",
+        "publisherDomain": "globalnews.ca",
+        "publishedAt": "2026-12-21T01:00:36.000Z",
+        "url": "https://globalnews.ca/news/12200613/murray-boyles-stepping-up-with-key-raptors-out",
+        "imageUrl": "https://globalnews.ca/wp-content/uploads/2026/12/da9b374492f4d7efdb16e6d731f7d3d6612ff7a493aea0a26db1abf0418db2a4.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-cc8ddb9a-a166-598b-aff0-0d7f9130efd5",
+        "title": "Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season",
+        "description": "Mbappé scores twice and assists on his 28th birthday as Mourinho’s side claim a hard-fought win at Abanca-Riazor",
+        "publisher": "Managingmadrid",
+        "publisherDomain": "managingmadrid.com",
+        "publishedAt": "2026-12-21T00:59:51.000Z",
+        "url": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116927/real-madrid-3-0-deportivo-la-coruna-la-liga-2026-mbappe",
+        "imageUrl": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/12/gettyimages-2310910864.jpg?quality=90&strip=all&crop=0%2C10.737186221038%2C100%2C78.525627557924&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-23daf3a4-5c1c-52f1-9caa-3187125d1b0a",
+        "title": "Istanbulluoglu ties season high with 19 points, No. 9 Louisville cashes in at line to rout Clemson",
+        "description": "LOUISVILLE, Ky. (AP) — Elif Istanbulluoglu scored 11 of her 19 points in the first half, Tajianna Roberts sank five 3-pointers and finished with 18 points and No. 9 Louisville made 13 of 16 free throws to outscore Clemson 24-9 in the third quarter and pull away for a 69-46 victory on Sunday.",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-20T22:00:25.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/20/steelers-and-ravens-play-to-an-ugly-and-mystifying-13-13-tie",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b284fea0615abe1bdd6627bjpeg.jpg?w=1600",
+        "publishedAt": "2026-12-21T00:58:33.000Z",
+        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/20/istanbulluoglu-ties-season-high-with-19-points-no-9-louisville-cashes-in-at-line-to-rout-clemson",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-8ec83818-07bc-5ed1-bf28-2ab04d6e34ca",
+        "title": "Faulk, Edvinsson score goals to lift Red Wings to 4-1 victory over Lightning",
+        "description": "DETROIT (AP) — Justin Faulk had a goal and an assist, Simon Edvinsson scored his first goal of the season, and the Detroit Red Wings beat the Tampa Bay Lightning 4-1 on Sunday.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T00:55:50.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/20/faulk-edvinsson-score-goals-to-lift-red-wings-to-4-1-victory-over-lightning",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b287907ad73e88e60d7f49cjpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-df8fcc38-f3e0-596c-87f5-2c847eaf14e6",
+        "title": "Giants rally past Browns 21-13 to stay on track for the NFC East title",
+        "description": "EAST RUTHERFORD, N.J. (AP) — Abdul Carter forced a fumble and had 10 tackles as part of a monster effort, Malik Nabers made six catches for 91 yards and a touchdown, and the New York Giants rallied from a 10-point halftime deficit to defeat the Cleveland Browns 21-13 on Sunday, keeping them on track...",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T00:54:10.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/20/giants-rally-past-browns-21-13-to-stay-on-track-for-the-nfc-east-title",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2878afad73e88e60d7f43djpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-eb7eb814-61f2-553d-be45-52b95e372b3b",
+        "title": "Benn helps Stars snap three-game skid with 5-3 win over Jets",
+        "description": "WINNIPEG - Jamie Benn scored twice and added an assist to lead the Dallas Stars to a 5-3 triumph over Winnipeg on Sunday night, avenging a 4-2 loss to the Jets on Saturday.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-21T00:53:29.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/20/benn-helps-stars-snap-three-game-skid-with-5-3-win-over-jets",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b28706357117ee7a6c9ffbbjpeg.jpg?w=1600",
         "categories": [
           "Sports"
         ]
@@ -1408,208 +1491,209 @@
     ],
     "Entertainment": [
       {
-        "id": "currents-f6ad355d-ed6d-5423-a602-74a2f7fb8ca5",
-        "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
-        "description": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-20T22:03:12.000Z",
-        "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-9c74dbf1-3b20-5790-8fa9-f542a611d339",
-        "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails",
-        "description": "Actor Timothée Chalamet used the NBC show’s curtain call to make an appeal to decision-makers and the public.",
-        "publisher": "The Washington Post",
-        "publisherDomain": "washingtonpost.com",
-        "publishedAt": "2026-12-20T22:15:00.000Z",
-        "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-6705a73f-ec54-505c-abe6-c8488db60e80",
-        "title": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon",
-        "description": "Bozoma Saint John- Watson shared with followers that a railing gave way during their trip, causing her to fall three stories down onto concrete.",
-        "publisher": "NBC News",
-        "publisherDomain": "nbcnews.com",
-        "publishedAt": "2026-12-20T21:36:59.000Z",
-        "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/real-housewives-beverly-hills-star-suffers-fall-honeymoon-rcna615668",
-        "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261218-bozoma-rhoa-bf-1633-f8d5e5.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-91752cd5-d041-58d6-87a3-48b25cfebe4d",
-        "title": "Strictly's Cach Mercer and Maddie Ingoldsby fuel romance rumours",
-        "description": "The duo were voted out of the BBC show at the quarter-finals, but returned alongside the other celebrity pairs for a group performance.",
+        "id": "currents-f0109519-3f60-57c0-87cd-a412e2b71073",
+        "title": "Brandi Glanville suspects agonizing health battle began with dentist",
+        "description": "Glanville, 54, explained that a dentist dismissed her concerns about a possible infection, despite her having 'swollen and red' gums.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-20T22:13:36.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16384137/Strictlys-Cach-Mercer-Maddie-Ingoldsby-romance-rumours-cosy-snap.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/22/113199783-0-image-m-103_1797804722672.jpg",
+        "publishedAt": "2026-12-21T00:35:10.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384253/Brandi-Glanville-health-battle-began-dentist-appointment.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/23/113200359-0-image-m-45_1797809537535.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-c6af9c52-3820-539f-9e95-051b13a52bd1",
-        "title": "Julie Chen Moonves reveals Leah Remini didn't want to do RHOBH",
-        "description": "Moonves, 56, said she encouraged the former King of Queens actress, also 56, to take the opportunity.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-20T22:11:33.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16384031/julie-chen-moonves-leah-remini-real-housewives-beverly-hills.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/20/113198267-0-image-m-31_1797798198635.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-463173e9-c62c-5879-a06c-041d47292ec6",
-        "title": "CHRISTOPHER STEVENS reviews The Other Bennet Sister",
-        "description": "Here is the sequel Jane Austen never got round to writing: Pride And Progeny, the story of how her best-loved characters got themselves in the family way.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-20T22:01:18.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16384113/CHRISTOPHER-STEVENS-reviews-Bennet-Sister-Mrs-Hayward.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/21/113199023-0-image-a-24_1797800936790.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-6d834f0a-dc63-55bd-b4b6-14a082bc1a31",
-        "title": "Royal Variety Performance is lauded by viewers",
-        "description": "King Charles and Queen Camilla were among the big names in attendance for the annual event at London's Royal Albert Hall, which featured stars including James Blunt, Steps and Andrea Bocelli.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-20T21:41:11.000Z",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16384051/Royal-Variety-Performance-lauded-viewers-Jason-Manford.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/20/113198717-0-image-m-85_1797799026740.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-17c4c7fc-55c8-5909-9934-a0b922a17692",
-        "title": "Timothée Chalamet's 'SNL' AI Speech Praised By Elizabeth Warren, Chuck Schumer",
-        "description": "As Timothée Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening.",
-        "publisher": "Deadline",
-        "publisherDomain": "deadline.com",
-        "publishedAt": "2026-12-20T21:39:37.000Z",
-        "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339",
-        "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Warren-Chalamet-SNL-Chuck-Schumer-3-shot.jpg?w=1024",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-932feb2a-512a-50be-b62a-01604ca68d48",
-        "title": "Prince William & Kate Middleton Share Family Christmas Card",
-        "description": "'Tis the season to be getting the Royal family's Christmas cards ... and the latest from Prince William and Kate Middleton offers a candid look at their holiday cheer.",
-        "publisher": "Tmz",
-        "publisherDomain": "tmz.com",
-        "publishedAt": "2026-12-20T22:26:46.000Z",
-        "url": "https://www.tmz.com/2026/12/20/prince-william-and-kate-middleton-christmas-card",
-        "imageUrl": "https://imagez.tmz.com/image/d1/16by9/2026/12/20/d1a088b721b74455ad51b532df78b02d_xl.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-e21c68c7-70a2-54c7-b5d6-83f3289ba5b3",
-        "title": "Inside Georgia Toffolo and James Watt's relationship as she announces pregnancy",
-        "description": "Made In Chelsea and I'm A Celeb star Georgia 'Toff' Toffolo announced she is expecting her first child with husband James Watt in an uplifting social media post shared days before Christmas 2026",
-        "publisher": "Mirror",
-        "publisherDomain": "mirror.co.uk",
-        "publishedAt": "2026-12-20T22:20:41.000Z",
-        "url": "https://www.mirror.co.uk/3am/celebrity-news/inside-georgia-toff-toffolo-james-37997854",
-        "imageUrl": "https://i2-prod.mirror.co.uk/article37400258.ece/ALTERNATES/s1200d/2_toff-gJPG.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-d568d9f5-e454-5bdd-8ece-edd3a491cdc4",
-        "title": "Timothée Chalamet’s ‘SNL’ AI warning highlights Hollywood’s growing rift over the tech",
-        "description": "Timothée Chalamet is the latest Hollywood figure speaking out about AI. Andrew Garfield, Kevin Feige and David Ellison have also made recent comments.",
-        "publisher": "Latimes",
-        "publisherDomain": "latimes.com",
-        "publishedAt": "2026-12-20T22:16:23.000Z",
-        "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-12-20/timothee-chalamet-ai-guardrails-snl-hollywood-divided",
-        "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/1ced215/2147483647/strip/true/crop/2858x1500+0+111/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F9f%2F62%2F09f3c1e94bbfbcee96f5edb613e9%2F1544211-et-2026-sag-red-carpet-02593-crop.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-66496c1b-23fe-58e1-9652-2898c461eaab",
-        "title": "'Avengers: Doomsday' Premium Format Box Office Share Matches 'Endgame' Thanks to Infinity Vision",
-        "description": "While Imax screens went to \"Dune: Part Three,\" Disney successfully steered hardcore fans to other premium formats",
-        "publisher": "Thewrap",
-        "publisherDomain": "thewrap.com",
-        "publishedAt": "2026-12-20T22:07:11.000Z",
-        "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-infinity-vision-box-office",
-        "imageUrl": "https://www.thewrap.com/wp-content/uploads/2026/09/092326-Infinity-Vision.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-e56b96f6-c548-5c05-a56e-ac32ab596730",
-        "title": "30 Skincare Products That, Trust Me, You’re Going To Want ASAP",
-        "description": "I'm telling ya — once you get your hands on this anti-acne body spray, you'll never want to wear anything else.",
+        "id": "currents-1ae12f2c-eaba-561f-a77b-cf76056c1e1a",
+        "title": "27 Handy Travel Products That’ll Ensure Your Next Vacation Goes Off Without A Hitch",
+        "description": "\"Ahhhhhh\" —that's the sound of you relaxing on vacation.",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-20T22:01:02.000Z",
-        "url": "https://www.buzzfeed.com/dayshavedewi/skincare-products-want-december-2026-an",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/04/thumb/xsx3tl0h3.png?crop=1280:670;0,131%26downsize=1250:*",
+        "publishedAt": "2026-12-21T01:31:03.000Z",
+        "url": "https://www.buzzfeed.com/melanie_aman/handy-travel-products-next-vacation-december-2026-an",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/17/thumb/u22tGibL_.jpg?crop=2999:1570;0,28%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-3cf86f60-e8eb-5bd2-b6b6-914e1a9e7c18",
-        "title": "J Balvin's Ex Valentina Ferrer Gets Sexy for SKIMS Christmas Campaign",
-        "description": "J Balvin's ex Valentina Ferrer is giving Santa a reason to put her on the naughty list ... turning up the heat in a seriously sexy new campaign for Kim Kardashian's SKIMS.",
-        "publisher": "Tmz",
-        "publisherDomain": "tmz.com",
-        "publishedAt": "2026-12-20T21:40:24.000Z",
-        "url": "https://www.tmz.com/2026/12/20/j-balvin-ex-valentina-ferrer-in-skims-campaign",
-        "imageUrl": "https://imagez.tmz.com/image/2e/16by9/2026/12/20/2ef2fe15278e455e82349c419bd314f7_xl.png",
+        "id": "currents-b8daa357-3ee4-5a75-8513-8b44ca328fac",
+        "title": "Prince William and Kate break royal tradition with new Christmas photos",
+        "description": "Why William and Catherine’s new playful Christmas card could spark a royal rivalry.",
+        "publisher": "7news",
+        "publisherDomain": "7news.com.au",
+        "publishedAt": "2026-12-21T01:20:02.000Z",
+        "url": "https://7news.com.au/entertainment/royal-family/prince-william-and-princess-catherine-break-a-royal-christmas-tradition-with-their-children-george-charlotte-and-louis-c-23325855",
+        "imageUrl": "https://images.7news.com.au/publication/C-23325855/4e7d7dbcf27088649c47c4407d9d75d39ca9a960-16x9-x0y0w1280h720.png?imwidth=1200",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-805b3c5f-9284-52ab-acc1-8b7cd09e875c",
-        "title": "'We don't want to die': Timothee Chalamet demands AI guardrails on 'SNL'",
-        "description": "AI pioneer Geoffrey Hinton left Google in 2023 to speak freely about the risks of AI surpassing human intelligence and becoming uncontrollable",
-        "publisher": "Meaww",
-        "publisherDomain": "news.meaww.com",
-        "publishedAt": "2026-12-20T21:36:14.000Z",
-        "url": "https://news.meaww.com/we-dont-want-to-die-timothee-chalamet-demands-ai-guardrails-on-snl",
-        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1797800125405_f1bc44149d53.jpg_1200_630",
+        "id": "currents-77920e50-dfbc-5969-b04e-7a8bcaf7337e",
+        "title": "Diljit Dosanjh Celebrates Bengal's Culture At Kolkata Concert, Sends Special Message: 'Agla Gaana Bengali Mein'",
+        "description": "Diljit Dosanjh Kolkata concert: Singer paid tribute to Bengal at his Kolkata concert, praised its culture, quoted Rabindranath Tagore's 'Ekla Cholo Re'.",
+        "publisher": "News18",
+        "publisherDomain": "news18.com",
+        "publishedAt": "2026-12-21T01:15:29.000Z",
+        "url": "https://www.news18.com/movies/bollywood/diljit-dosanjh-celebrates-bengals-culture-at-kolkata-concert-sends-special-message-agla-gaana-bengali-mein-10475795.html",
+        "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/12/diljit-kolkata-2026-12-2e5b85c8620272199dfb0b0506630f20-1200x675.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-611a55ce-6016-50d3-a815-d1caec73ba94",
-        "title": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
-        "description": "\"Irreplaceable,\" the latest single from Stray Kids, tops this week's new music poll.",
-        "publisher": "Billboard",
-        "publisherDomain": "billboard.com",
-        "publishedAt": "2026-12-20T21:34:19.000Z",
-        "url": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864",
-        "imageUrl": "https://www.billboard.com/wp-content/uploads/2026/08/stray-kids-this-that-press-JYP-Entertainment-billboard-1800.jpg?w=1024",
+        "id": "currents-9ffcb3a1-78ee-538f-a475-6861e610a5f0",
+        "title": "Nicole Kidman and her teen daughters arrive in Sydney for Christmas",
+        "description": "Nicole Kidman attempted to go incognito on Monday when she touched down in Sydney with her two daughters.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-21T01:25:03.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384361/Nicole-Kidman-daughters-Sydney-Christmas.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/21/00/113201577-0-image-m-24_1797812103832.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-b3e41a35-6267-5da1-b960-063104a0ef00",
+        "title": "Kimberly Stewart, 47, shows off her baby bump in unbuttoned shirt",
+        "description": "The 47-year-old socialite stopped by the farmers market in West Hollywood, and for her excursion, she sported a casual-chic ensemble featuring an open button-down shirt that bared her belly.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-21T01:22:26.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384365/kimberly-stewart-baby-bump-los-angeles.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/23/113201129-0-image-m-9_1797810692283.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-966058bf-82ee-5008-84f1-2898493b4e63",
+        "title": "Bachelor alum Ben Higgins welcomes second child with wife Jessica",
+        "description": "On Sunday, the 37-year-old star shared photos of their newborn daughter on Instagram along with a heartfelt caption.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-21T01:19:16.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384421/Bachelor-alum-Ben-Higgins-welcomes-second-child-wife-Jessica-Clarke-shares-heartfelt-message-fatherhood.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/21/00/113201349-0-image-m-67_1797811479888.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-f8c6d35c-f216-5bc7-b1a2-c72fd22b6a9e",
+        "title": "Nick Cannon reveals his holiday co-parenting plans with Mariah Carey",
+        "description": "The Gigolo singer said his 15-year-old twins, Monroe and Moroccan, are spending Christmas in Aspen, Colorado, with their mother as usual.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-21T00:57:01.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384263/Nick-Cannon-holiday-plans-Mariah-Carey.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/21/00/113180411-0-image-m-11_1797811938681.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-5d1dca23-a302-5be2-b14f-a5e3e13ee83e",
+        "title": "Mayhem at Chainsmokers concert as drone flies into singer's head",
+        "description": "Drew Taggart, 36, one half of the musical duo with Alex Pall, 41, was singing the track Sick Boy when a drone could be seen clipping his head.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-21T00:53:55.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384377/chainsmokers-concert-drew-taggart-drone.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/20/23/113200735-0-image-m-11_1797808837405.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-b180a975-19b3-5fcb-a600-825c9a8f6cc2",
+        "title": "RHOBH star Boz Saint John hospitalized with 'devastating' injuries",
+        "description": "In heartbreaking video posted to her Instagram, John described how she suffered 'devastating' injuries after falling three floors on the first day of her honeymoon.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-21T00:46:59.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16384095/rhobh-bozoma-saint-john-hospitalized-honeymoon-fall.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/21/00/113198985-0-image-m-17_1797811458289.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-05890117-d3d3-560f-9725-72156f590e50",
+        "title": "Match These Cities To Their Famous Winter Traditions To Prove You're A Travel Expert",
+        "description": "Even Santa has trouble visiting all of these cities in one go.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-21T01:21:02.000Z",
+        "url": "https://www.buzzfeed.com/laurenohmacht/match-these-cities-to-their-famous-winter-traditions-and-pro",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/07/16/thumb/YG7dKkWbP.jpg?crop=1250:654;0,28%26downsize=1250:*",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-599d15f3-c2af-5767-bb45-407b9fa442ab",
+        "title": "Nicole Richie Shares Rare Family Video With Husband Joel Madden, Daughter Kate Madden",
+        "description": "Nicole Richie and husband Joel Madden both shared a rare look at a family outing with their daughter Kate Madden, 18, posting a sweet group video from a recent fashion event.",
+        "publisher": "E! News",
+        "publisherDomain": "eonline.com",
+        "publishedAt": "2026-12-21T01:08:41.000Z",
+        "url": "https://www.eonline.com/news/1438976/nicole-richie-shares-rare-video-with-joel-madden-daughter-kate-madden",
+        "imageUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/20261220/ab975c91-a3a1-4a2c-8da2-b762adde5479_1797815006.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-c1acc494-97bf-532a-9958-e40d96dda83a",
+        "title": "If You’re In Your “Rich Auntie” Era, Here Are 38 Luxe But Affordable Products You’ll Love",
+        "description": "It's hard work being the cool one in the fam, but someone has to burn this $20 viral luxe candle and wear these gorgeous Gucci-inspired platform loafers.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-21T01:01:02.000Z",
+        "url": "https://www.buzzfeed.com/emmalord9/rich-auntie-era-products",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/21/thumb/tHoFdMSFD.jpg?crop=2999:1570;0,2%26downsize=1250:*",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-1a489dc8-6676-5d4b-824e-55595ede002e",
+        "title": "2026 SBS Drama Awards Announces Daesang Nominees",
+        "description": "The 2026 SBS Drama Awards has revealed this year’s nominees for the Daesang (Grand Prize)! On December 21, SBS announced the four Daesang nominees for its upcoming annual award ceremony through a special teaser. The four nominated actors can be found below: Lim Ji Yeon (“My Royal Nemesis”) So Ji Sub...",
+        "publisher": "Soompi",
+        "publisherDomain": "soompi.com",
+        "publishedAt": "2026-12-21T00:46:05.000Z",
+        "url": "https://www.soompi.com/article/1898891wpp/2026-sbs-drama-awards-announces-daesang-nominees",
+        "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/21094339/2026-SBS-Drama-Awards-Daesang-Nominees.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-ab4ae3c1-82ae-5bba-8b82-5b14aa1eeedb",
+        "title": "Sebastian Stan, Letitia Wright Say Russo Brothers Gave Them Conflicting Directions",
+        "description": "Sebastian Stan and Letitia Wright reveal how Anthony and Joe Russo gave them conflicting instructions on the set of Marvel's \"Avengers\" films.",
+        "publisher": "Thewrap",
+        "publisherDomain": "thewrap.com",
+        "publishedAt": "2026-12-21T00:39:05.000Z",
+        "url": "https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright",
+        "imageUrl": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-16.png",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-ca0a1c34-28eb-5382-ad54-3137d7ccde39",
+        "title": "No Hard Pants Here — 27 Comfortable Pieces Of Clothing From Amazon You’ll Be Able To Live In",
+        "description": "These are ~soo~ comfy that you'll actually want to keep them on, even after a long day at work.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-21T00:31:02.000Z",
+        "url": "https://www.buzzfeed.com/beccaglasserbaker/comfortable-pieces-of-clothing-from-amazon",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/16/thumb/fZrU0PbGW.jpg?crop=2999:1570;0,2%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
@@ -1621,6 +1705,6 @@
     "successfulRequests": 5,
     "failedRequests": 0,
     "articleCountBeforeDeduplication": 100,
-    "articleCountAfterDeduplication": 79
+    "articleCountAfterDeduplication": 84
   }
 }
