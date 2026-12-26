@@ -1,1123 +1,1550 @@
 {
   "schemaVersion": 1,
   "provider": "currents",
-  "generatedAt": "2026-12-25T21:30:28.634Z",
-  "sourceFetchedAt": "2026-12-25T21:30:28.634Z",
+  "generatedAt": "2026-12-26T01:35:15.055Z",
+  "sourceFetchedAt": "2026-12-26T01:35:15.055Z",
   "status": "success",
   "categories": {
     "Top": [
       {
-        "id": "currents-111b7531-077e-58c4-91d8-c3fc081d37c4",
-        "title": "Americans can get up to $20K for home improvements as states revive energy rebates: Here’s who qualifies",
-        "description": "The financial relief comes as households across the Northeast brace for a nearly 70% spike in heating oil bills this winter.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-25T21:17:22.000Z",
-        "url": "https://nypost.com/2026/12/25/business/americans-can-get-up-to-20k-for-home-improvements-as-states-revive-energy-rebates-heres-who-qualifies",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153067277.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-e3312405-200c-554b-93fe-358378404971",
+        "title": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
+        "description": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+        "publisher": "CBS News",
+        "publisherDomain": "cbsnews.com",
+        "publishedAt": "2026-12-26T01:29:37.000Z",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks",
+        "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-2e9ce4f1-1301-59ce-bd02-1b515adc1f97",
+        "title": "I Checked My Apache Logs and Found Four AI Crawlers Accounted for 46% of All Requests",
+        "description": "Publishers can pay to produce original research, pay again to serve it to a training crawler and...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:24:21.000Z",
+        "url": "https://dev.to/larsjansen/i-checked-my-apache-logs-and-found-four-ai-crawlers-accounted-for-46-of-all-requests-4lc5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2xemiyu1ztw1ydcdfuaa.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-8c297551-8dd5-5149-877e-eca665a81e87",
+        "title": "Trump in-law Kushner dumps MAGA in glitzy makeover after sex tape plot",
+        "description": "Charles Kushner tapped Chris Christie on the shoulder in a Manhattan restaurant, introduced himself to the prosecutor who had put him behind bars - and offered to buy him dinner.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T01:28:09.000Z",
+        "url": "https://www.dailymail.com/news/article-16354129/charles-kushner-maga-paris-mansion-scandal.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/22/19/113232089-0-image-m-11_1797966598202.jpg",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-f938072c-11f9-542c-bed4-0147b0445875",
+        "title": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
+        "description": "KOTA KINABALU, Dec 26 — Firefighting operations at the Kayu Madang landfill site entered the 10th day today, with 2.1 acres of land still ablaze out of the 21 acres affected by...",
+        "publisher": "Malaymail",
+        "publisherDomain": "malaymail.com",
+        "publishedAt": "2026-12-26T01:22:00.000Z",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505",
+        "imageUrl": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381562.webp",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-6eec2b7a-1727-52cf-988b-a47377c635c9",
+        "title": "Tributes pour in for brothers killed with three kids off Tasmania",
+        "description": "Heartbreaking tributes have poured in for two brothers who died alongside three children in a devastating boating tragedy off Tasmania's coast.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T01:18:13.000Z",
+        "url": "https://www.dailymail.com/news/article-16394363/tasmania-boating-tragedy-brothers-identified-adrian-andrewslater.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/00/113283035-0-image-a-15_1798245305964.jpg",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-aebb3a0c-3607-5b8a-8ae9-40b3b2d854a6",
+        "title": "The RLS migration that passes your happy-path test: catch policy composition in CI",
+        "description": "A migration adds a feature without rewriting any existing authorization policy. The old owner can...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:26:58.000Z",
+        "url": "https://dev.to/anee_dev/the-rls-migration-that-passes-your-happy-path-test-catch-policy-composition-in-ci-1jie",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj1c8tu5if1ydje02s42.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f123fbc0-261d-5842-a46b-957e0f697b5e",
+        "title": "Monolith vs Microservices: what you actually trade",
+        "description": "What a monolith and microservices really are, how a feature flows through each, and the costs that decide which one fits your team.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/monolith-vs-microservices-what-you-actually-trade-4dj9",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fmonolith-vs-microservices%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-9360e426-fd55-5fe8-a800-3085732f04a7",
+        "title": "Double-Entry Hour Ledgers for Community Mutual Aid: Preventing Duplicate Credits Offline",
+        "description": "A time-exchange group records hours of help given and received. The idea is simple, but the ledger is...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:39.000Z",
+        "url": "https://dev.to/aieras2026/double-entry-hour-ledgers-for-community-mutual-aid-preventing-duplicate-credits-offline-1pf6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvhutizft8l8vdf2758a.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-c20f8ab7-cc91-570e-818b-21d67311aaa9",
+        "title": "Paper-First Coordination Systems: Designing Handover Notes That Survive a Busy Week",
+        "description": "Most coordination failures are not caused by a lack of effort. They are caused by information living...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:37.000Z",
+        "url": "https://dev.to/aieras2026/paper-first-coordination-systems-designing-handover-notes-that-survive-a-busy-week-321a",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4q917780pa9i4zfuik7c.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-17834e06-f7e5-5300-8751-e0ffaf7cf3f0",
+        "title": "3 Smart Gateways title matches need deployed-meter ownership checks",
+        "description": "Why Smart Gateways title matches are not a commissioned-device or default-credential census.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:04.000Z",
+        "url": "https://dev.to/johnettwawers/3-smart-gateways-title-matches-need-deployed-meter-ownership-checks-5hm4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faf4ldk4d2mq5v4tcwi3g.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-125b851e-b314-55b7-b70e-296482480757",
+        "title": "Kafka vs Pulsar vs Redpanda: three ways to build a streaming log",
+        "description": "How Apache Kafka, Apache Pulsar and Redpanda store and serve event streams, and what their designs mean for operations and features.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/kafka-vs-pulsar-vs-redpanda-three-ways-to-build-a-streaming-log-3l5i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fkafka-vs-pulsar-vs-redpanda%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-45e0d500-1a01-58ed-bf52-ae3de9330ff7",
+        "title": "Claude Constitution v2: What Tighter Autonomy Boundaries Mean for Agent Architectures",
+        "description": "Anthropic released Constitution v2 to constrain model autonomy. Learn how this shift impacts developer strategies for multi-model agents, emphasizing external guardrails and deterministic verification over pure prompting.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:39.000Z",
+        "url": "https://dev.to/tigersg527/claude-constitution-v2-what-tighter-autonomy-boundaries-mean-for-agent-architectures-8b8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3jnecnz4gan5rd4eb48x.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-72127f2e-7d0c-5b1e-984b-af84a43ccd18",
+        "title": "Anacron Backdoor: Distinguishing Between Ubuntu 26.10 and Debian-Based Fixed Versions",
+        "description": "1. Basic Information Article Name: CVE-2026-159651 Publisher: Ubuntu Publication Date:...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:33.000Z",
+        "url": "https://dev.to/anoymask/anacron-backdoor-distinguishing-between-ubuntu-2610-and-debian-based-fixed-versions-1b4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq40qw9dsmyj210bqrs9e.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6cebc21c-ee93-5692-b476-560160a8fe5c",
+        "title": "A family pass should not partially admit the wrong party",
+        "description": "By Tsukuyomi JP One adult can accompany at most two children. If one adult and three children arrive...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:16.000Z",
+        "url": "https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55n5yh9tmncjaglt9z9x.png",
         "categories": [
           "Top",
           "U.S.",
-          "World"
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-770fb701-0c38-5958-87a5-cc9ffe8d569e",
-        "title": "A joke or a threat? Case against Oregon middle schooler who said he would 'shoot up the ...",
-        "description": "Appeals Court judges found the state never proved the boy knew his words would spread and cause public harm, but they were clear the threat itself ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/a-joke-or-a-threat-case-against-oregon-middle-schooler-who-said-he-would-shoot-up-the-school-overturned.html",
+        "id": "currents-d728983c-ce56-5ab8-b1df-a1eb428333b0",
+        "title": "Reliable Video Download Handoffs for Creator Publishing Jobs (and Why State Wins)",
+        "description": "The safest way to publish a generated promo video is to treat the download URL as a terminal state,...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:09.000Z",
+        "url": "https://dev.to/frosty45/reliable-video-download-handoffs-for-creator-publishing-jobs-and-why-state-wins-4f8h",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxw7jiy8pdaxg1tqe122g.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-96e4015d-7cd8-507c-9e75-5eafe20dd525",
-        "title": "Congress passes bill that gives East Palo Alto $37 million to improve water system",
-        "description": "BY NORAH SHEPPARD-HUTCHINSDaily Post Staff Writer The House and Senate have approved a bill that would give East Palo Alto $37 million to improve its water pipes and storm drains, [...]",
-        "publisher": "Padailypost",
-        "publisherDomain": "padailypost.com",
-        "publishedAt": "2026-12-25T21:21:28.000Z",
-        "url": "https://padailypost.com/2026/12/25/congress-passes-bill-that-gives-east-palo-alto-37-million-to-improve-water-system",
+        "id": "currents-1c0b8164-036a-5111-93a7-64fe1ba7db6a",
+        "title": "How to Build a Binary Search Tree in JavaScript",
+        "description": "A binary search tree is a combination of a tree data structure and the binary search algorithm.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:59.000Z",
+        "url": "https://dev.to/codingbootcampguides/how-to-build-a-binary-search-tree-in-javascript-2e54",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fcover-how-to-build-a-binary-search-tree-in-javascript.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-e710fc33-c060-58dc-a6d0-bc59de34d73d",
-        "title": "Forget the fry up! Garlic is the perfect cure for that hangover",
-        "description": "Scientists in South Korea found party-goers who took a garlic supplement 30 minutes before drinking alcohol had fewer hangover symptoms next morning.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-25T21:26:49.000Z",
-        "url": "https://www.dailymail.com/news/article-16351433/Forget-fry-Garlic-perfect-cure-Christmas-hangover.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/07/15/112948097-0-image-m-16_1796656701791.jpg",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-2f39f577-ae46-524f-b7f6-2d6e4dfec334",
-        "title": "Powerful Christmas storm causes travel chaos, power outages across US",
-        "description": "A powerful winter storm system battered the central and eastern US on Friday — causing travel chaos and plunging hundreds of thousands of homes and businesses into darkness.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-25T21:26:00.000Z",
-        "url": "https://nypost.com/2026/12/25/us-news/powerful-christmas-storm-causes-travel-chaos-power-outages-across-us",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153064863.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-07119638-9dbb-5113-9a3c-0b6789e9f0f4",
-        "title": "‘Jaws’ and ‘Indiana Jones’ actor dead at 95: ‘He lived a long, adventure-filled life’",
-        "description": "Grossman worked with Steven Spielberg on several movies.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-25T21:18:46.000Z",
-        "url": "https://pagesix.com/2026/12/25/celebrity-news/jaws-and-indiana-jones-actor-and-stuntman-dead-at-95",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153066281.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-1cf09f4f-1071-5028-a780-2d566d8b88b9",
-        "title": "'How could this happen?': Woman lost pregnancy, may lose leg after getting hit by ... - Oregon Live",
-        "description": "Ashley Woods, 31, is still unconscious and in critical condition after the Dec. 18 crash.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/how-could-this-happen-woman-lost-pregnancy-may-lose-leg-after-getting-hit-by-allegedly-impaired-driver.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-2123d373-004c-56bc-9736-45b7aaa2262f",
-        "title": "Trump questions whether Russia caused deadly blasts at Serbian plant",
-        "description": "Trump dismissed suggestions that Russia was behind deadly explosions at a Serbian munitions plant, despite U.S. and allied intelligence agencies ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/news/2026/12/trump-questions-whether-russia-caused-deadly-blasts-at-serbian-plant.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-3540f97e-d082-572d-b21a-426c44f6e258",
-        "title": "Oregon high school boys wrestling: 75 top wrestlers to know for 2026-27 season (Nos. 25-1)",
-        "description": "Published: Dec. 25, 2026, 6:15 a.m.. Jeremiah Oliva Crater's Jeremiah Oliva holds down Thurston's Tanner Brumble in the 5A 126-pound final at the ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/highschoolsports/2026/12/oregon-high-school-boys-wrestling-75-top-wrestlers-to-know-for-2026-27-season-nos-25-1.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-526fca59-d3a3-5dd9-83c5-c453ddb5e2d0",
-        "title": "5 new social casinos that launched this year, ready for Christmas Day - Oregon Live",
-        "description": "Published: Dec. 25, 2026, 12:21 p.m.. Le Santa slot game from Hacksaw Gaming at CoinsBack Casino. CoinsBack offers plenty of holiday- ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/sweepstakes/2026/12/5-new-social-casinos-that-launched-this-year-ready-for-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-6d74854d-a465-59a2-841c-a3e5db3a596a",
-        "title": "Polymarket Promo Code “OREGON” launches new $70 bonus for Packers-Bears on Christmas Day",
-        "description": "Polymarket's 'OREGON' promo code offers new users up to $70 in bonus credits for trading on the Christmas Day Packers-Bears game.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/polymarket-promo-code-oregon-launches-free-70-bonus-for-packers-bears-on-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-722b1365-4177-5474-9fd0-57726ba29c2a",
-        "title": "Are roundabouts safer than traffic signals in winter weather?",
-        "description": "Bend roundabout in the snow Dec. 21, 2026. The roundabout sculpture at Mount Washington Drive and Southwest Century Drive in Bend is Mount Bachelor ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/living/2026/12/how-bend-became-the-roundabout-capital-of-oregon-and-why-the-city-keeps-building-more-of-them-with-sculptures.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8e42df58-0f7c-58dc-83cf-777dd15be002",
-        "title": "LeBron James returns to LA: How to watch 76ers vs. Lakers NBA on Christmas Day for FREE",
-        "description": "Philadelphia 76ers star LeBron James returns to Crypto.com Arena for the first time since leaving the Los Angeles Lakers in an NBA Christmas Day ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/tv/2026/12/lebron-james-returns-to-la-how-to-watch-76ers-vs-lakers-nba-on-christmas-day-for-free.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-94803471-da29-5c51-9136-277c3e52d811",
-        "title": "Experts release new Oregon vs. Houston prediction as Ducks, Dylan Raiola face Cougars in ...",
-        "description": "Oregon vs. Houston prediction for the Alamo Bowl: model picks, Kalshi odds and best bets as Dylan Raiola and the No. 17 Ducks face No. 18 Houston.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/experts-release-new-oregon-vs-houston-prediction-as-ducks-dylan-raiola-face-cougars-in-the-alamo-bowl.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a9a6c3ed-ade3-55c0-b9df-32ae1f54877c",
-        "title": "Tree crashes into Salem library on Christmas Eve, smashing windows",
-        "description": "City crews worked Thursday morning to remove the tree, seal the damaged windows and clean interior damage.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/tree-crashes-into-salem-library-on-christmas-eve-smashing-windows.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-d4838afd-f008-5388-9957-f47c7846faa4",
-        "title": "Walmart's 'overall pick' organizing set tames the clutter in every drawer. Now it's on sale for under $13",
-        "description": "The 26-piece Sindcom set includes four bin sizes for cosmetics, craft supplies, utensils and office needs, and it's priced under $13 this week.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/shopping-deals/2026/12/walmarts-overall-pick-organizing-set-tames-the-clutter-in-every-drawer-now-its-on-sale-for-under-13.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       }
     ],
     "U.S.": [
       {
-        "id": "currents-111b7531-077e-58c4-91d8-c3fc081d37c4",
-        "title": "Americans can get up to $20K for home improvements as states revive energy rebates: Here’s who qualifies",
-        "description": "The financial relief comes as households across the Northeast brace for a nearly 70% spike in heating oil bills this winter.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-25T21:17:22.000Z",
-        "url": "https://nypost.com/2026/12/25/business/americans-can-get-up-to-20k-for-home-improvements-as-states-revive-energy-rebates-heres-who-qualifies",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153067277.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-e3312405-200c-554b-93fe-358378404971",
+        "title": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
+        "description": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+        "publisher": "CBS News",
+        "publisherDomain": "cbsnews.com",
+        "publishedAt": "2026-12-26T01:29:37.000Z",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks",
+        "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-2e9ce4f1-1301-59ce-bd02-1b515adc1f97",
+        "title": "I Checked My Apache Logs and Found Four AI Crawlers Accounted for 46% of All Requests",
+        "description": "Publishers can pay to produce original research, pay again to serve it to a training crawler and...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:24:21.000Z",
+        "url": "https://dev.to/larsjansen/i-checked-my-apache-logs-and-found-four-ai-crawlers-accounted-for-46-of-all-requests-4lc5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2xemiyu1ztw1ydcdfuaa.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-aebb3a0c-3607-5b8a-8ae9-40b3b2d854a6",
+        "title": "The RLS migration that passes your happy-path test: catch policy composition in CI",
+        "description": "A migration adds a feature without rewriting any existing authorization policy. The old owner can...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:26:58.000Z",
+        "url": "https://dev.to/anee_dev/the-rls-migration-that-passes-your-happy-path-test-catch-policy-composition-in-ci-1jie",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj1c8tu5if1ydje02s42.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f123fbc0-261d-5842-a46b-957e0f697b5e",
+        "title": "Monolith vs Microservices: what you actually trade",
+        "description": "What a monolith and microservices really are, how a feature flows through each, and the costs that decide which one fits your team.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/monolith-vs-microservices-what-you-actually-trade-4dj9",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fmonolith-vs-microservices%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-9360e426-fd55-5fe8-a800-3085732f04a7",
+        "title": "Double-Entry Hour Ledgers for Community Mutual Aid: Preventing Duplicate Credits Offline",
+        "description": "A time-exchange group records hours of help given and received. The idea is simple, but the ledger is...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:39.000Z",
+        "url": "https://dev.to/aieras2026/double-entry-hour-ledgers-for-community-mutual-aid-preventing-duplicate-credits-offline-1pf6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvhutizft8l8vdf2758a.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-c20f8ab7-cc91-570e-818b-21d67311aaa9",
+        "title": "Paper-First Coordination Systems: Designing Handover Notes That Survive a Busy Week",
+        "description": "Most coordination failures are not caused by a lack of effort. They are caused by information living...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:37.000Z",
+        "url": "https://dev.to/aieras2026/paper-first-coordination-systems-designing-handover-notes-that-survive-a-busy-week-321a",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4q917780pa9i4zfuik7c.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-17834e06-f7e5-5300-8751-e0ffaf7cf3f0",
+        "title": "3 Smart Gateways title matches need deployed-meter ownership checks",
+        "description": "Why Smart Gateways title matches are not a commissioned-device or default-credential census.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:04.000Z",
+        "url": "https://dev.to/johnettwawers/3-smart-gateways-title-matches-need-deployed-meter-ownership-checks-5hm4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faf4ldk4d2mq5v4tcwi3g.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-125b851e-b314-55b7-b70e-296482480757",
+        "title": "Kafka vs Pulsar vs Redpanda: three ways to build a streaming log",
+        "description": "How Apache Kafka, Apache Pulsar and Redpanda store and serve event streams, and what their designs mean for operations and features.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/kafka-vs-pulsar-vs-redpanda-three-ways-to-build-a-streaming-log-3l5i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fkafka-vs-pulsar-vs-redpanda%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-45e0d500-1a01-58ed-bf52-ae3de9330ff7",
+        "title": "Claude Constitution v2: What Tighter Autonomy Boundaries Mean for Agent Architectures",
+        "description": "Anthropic released Constitution v2 to constrain model autonomy. Learn how this shift impacts developer strategies for multi-model agents, emphasizing external guardrails and deterministic verification over pure prompting.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:39.000Z",
+        "url": "https://dev.to/tigersg527/claude-constitution-v2-what-tighter-autonomy-boundaries-mean-for-agent-architectures-8b8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3jnecnz4gan5rd4eb48x.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-72127f2e-7d0c-5b1e-984b-af84a43ccd18",
+        "title": "Anacron Backdoor: Distinguishing Between Ubuntu 26.10 and Debian-Based Fixed Versions",
+        "description": "1. Basic Information Article Name: CVE-2026-159651 Publisher: Ubuntu Publication Date:...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:33.000Z",
+        "url": "https://dev.to/anoymask/anacron-backdoor-distinguishing-between-ubuntu-2610-and-debian-based-fixed-versions-1b4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq40qw9dsmyj210bqrs9e.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6cebc21c-ee93-5692-b476-560160a8fe5c",
+        "title": "A family pass should not partially admit the wrong party",
+        "description": "By Tsukuyomi JP One adult can accompany at most two children. If one adult and three children arrive...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:16.000Z",
+        "url": "https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55n5yh9tmncjaglt9z9x.png",
         "categories": [
           "Top",
           "U.S.",
-          "World"
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-770fb701-0c38-5958-87a5-cc9ffe8d569e",
-        "title": "A joke or a threat? Case against Oregon middle schooler who said he would 'shoot up the ...",
-        "description": "Appeals Court judges found the state never proved the boy knew his words would spread and cause public harm, but they were clear the threat itself ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/a-joke-or-a-threat-case-against-oregon-middle-schooler-who-said-he-would-shoot-up-the-school-overturned.html",
+        "id": "currents-d728983c-ce56-5ab8-b1df-a1eb428333b0",
+        "title": "Reliable Video Download Handoffs for Creator Publishing Jobs (and Why State Wins)",
+        "description": "The safest way to publish a generated promo video is to treat the download URL as a terminal state,...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:09.000Z",
+        "url": "https://dev.to/frosty45/reliable-video-download-handoffs-for-creator-publishing-jobs-and-why-state-wins-4f8h",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxw7jiy8pdaxg1tqe122g.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-96e4015d-7cd8-507c-9e75-5eafe20dd525",
-        "title": "Congress passes bill that gives East Palo Alto $37 million to improve water system",
-        "description": "BY NORAH SHEPPARD-HUTCHINSDaily Post Staff Writer The House and Senate have approved a bill that would give East Palo Alto $37 million to improve its water pipes and storm drains, [...]",
-        "publisher": "Padailypost",
-        "publisherDomain": "padailypost.com",
-        "publishedAt": "2026-12-25T21:21:28.000Z",
-        "url": "https://padailypost.com/2026/12/25/congress-passes-bill-that-gives-east-palo-alto-37-million-to-improve-water-system",
+        "id": "currents-1c0b8164-036a-5111-93a7-64fe1ba7db6a",
+        "title": "How to Build a Binary Search Tree in JavaScript",
+        "description": "A binary search tree is a combination of a tree data structure and the binary search algorithm.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:59.000Z",
+        "url": "https://dev.to/codingbootcampguides/how-to-build-a-binary-search-tree-in-javascript-2e54",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fcover-how-to-build-a-binary-search-tree-in-javascript.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-07119638-9dbb-5113-9a3c-0b6789e9f0f4",
-        "title": "‘Jaws’ and ‘Indiana Jones’ actor dead at 95: ‘He lived a long, adventure-filled life’",
-        "description": "Grossman worked with Steven Spielberg on several movies.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-25T21:18:46.000Z",
-        "url": "https://pagesix.com/2026/12/25/celebrity-news/jaws-and-indiana-jones-actor-and-stuntman-dead-at-95",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153066281.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-0f1df1be-a48d-5cc7-9200-7e599070174c",
+        "title": "URL Shortener System Design: How to Design TinyURL, Step by Step",
+        "description": "Design a URL shortener like TinyURL or Bitly the way interviewers expect: requirements, estimates, API, data model, ID generation, 301 vs. 302, caching and sharding, with a diagram for each step.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:58.000Z",
+        "url": "https://dev.to/codingbootcampguides/url-shortener-system-design-how-to-design-tinyurl-step-by-step-3hkn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F12%2Furl-shortener-system-design-cover.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-2f39f577-ae46-524f-b7f6-2d6e4dfec334",
-        "title": "Powerful Christmas storm causes travel chaos, power outages across US",
-        "description": "A powerful winter storm system battered the central and eastern US on Friday — causing travel chaos and plunging hundreds of thousands of homes and businesses into darkness.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-25T21:26:00.000Z",
-        "url": "https://nypost.com/2026/12/25/us-news/powerful-christmas-storm-causes-travel-chaos-power-outages-across-us",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153064863.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-8c24a678-5bc9-58df-a847-1a405c613859",
+        "title": "Plan Keywords You Can Safely Record in GBase Database",
+        "description": "An execution plan contains useful information, but recognizing a familiar keyword is not the same as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:47.000Z",
+        "url": "https://dev.to/mmllllzcn/plan-keywords-you-can-safely-record-in-gbase-database-4j1e",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9fpt9h8nmi8pna5hz8js.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       },
       {
-        "id": "currents-1cf09f4f-1071-5028-a780-2d566d8b88b9",
-        "title": "'How could this happen?': Woman lost pregnancy, may lose leg after getting hit by ... - Oregon Live",
-        "description": "Ashley Woods, 31, is still unconscious and in critical condition after the Dec. 18 crash.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/how-could-this-happen-woman-lost-pregnancy-may-lose-leg-after-getting-hit-by-allegedly-impaired-driver.html",
+        "id": "currents-deb8ad9f-5320-5381-812b-fa33bdd557a9",
+        "title": "How to Delete a Video Generation Job — Creator Publishing State Checks",
+        "description": "A support team should delete a video generation job only after the backend has proved that the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:40.000Z",
+        "url": "https://dev.to/kenjitanaka6849/how-to-delete-a-video-generation-job-creator-publishing-state-checks-2j21",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmsxifezpwb36tfplp125.png",
         "categories": [
           "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-2123d373-004c-56bc-9736-45b7aaa2262f",
-        "title": "Trump questions whether Russia caused deadly blasts at Serbian plant",
-        "description": "Trump dismissed suggestions that Russia was behind deadly explosions at a Serbian munitions plant, despite U.S. and allied intelligence agencies ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/news/2026/12/trump-questions-whether-russia-caused-deadly-blasts-at-serbian-plant.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-3540f97e-d082-572d-b21a-426c44f6e258",
-        "title": "Oregon high school boys wrestling: 75 top wrestlers to know for 2026-27 season (Nos. 25-1)",
-        "description": "Published: Dec. 25, 2026, 6:15 a.m.. Jeremiah Oliva Crater's Jeremiah Oliva holds down Thurston's Tanner Brumble in the 5A 126-pound final at the ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/highschoolsports/2026/12/oregon-high-school-boys-wrestling-75-top-wrestlers-to-know-for-2026-27-season-nos-25-1.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-526fca59-d3a3-5dd9-83c5-c453ddb5e2d0",
-        "title": "5 new social casinos that launched this year, ready for Christmas Day - Oregon Live",
-        "description": "Published: Dec. 25, 2026, 12:21 p.m.. Le Santa slot game from Hacksaw Gaming at CoinsBack Casino. CoinsBack offers plenty of holiday- ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/sweepstakes/2026/12/5-new-social-casinos-that-launched-this-year-ready-for-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-6d74854d-a465-59a2-841c-a3e5db3a596a",
-        "title": "Polymarket Promo Code “OREGON” launches new $70 bonus for Packers-Bears on Christmas Day",
-        "description": "Polymarket's 'OREGON' promo code offers new users up to $70 in bonus credits for trading on the Christmas Day Packers-Bears game.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/polymarket-promo-code-oregon-launches-free-70-bonus-for-packers-bears-on-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-722b1365-4177-5474-9fd0-57726ba29c2a",
-        "title": "Are roundabouts safer than traffic signals in winter weather?",
-        "description": "Bend roundabout in the snow Dec. 21, 2026. The roundabout sculpture at Mount Washington Drive and Southwest Century Drive in Bend is Mount Bachelor ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/living/2026/12/how-bend-became-the-roundabout-capital-of-oregon-and-why-the-city-keeps-building-more-of-them-with-sculptures.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8e42df58-0f7c-58dc-83cf-777dd15be002",
-        "title": "LeBron James returns to LA: How to watch 76ers vs. Lakers NBA on Christmas Day for FREE",
-        "description": "Philadelphia 76ers star LeBron James returns to Crypto.com Arena for the first time since leaving the Los Angeles Lakers in an NBA Christmas Day ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/tv/2026/12/lebron-james-returns-to-la-how-to-watch-76ers-vs-lakers-nba-on-christmas-day-for-free.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-94803471-da29-5c51-9136-277c3e52d811",
-        "title": "Experts release new Oregon vs. Houston prediction as Ducks, Dylan Raiola face Cougars in ...",
-        "description": "Oregon vs. Houston prediction for the Alamo Bowl: model picks, Kalshi odds and best bets as Dylan Raiola and the No. 17 Ducks face No. 18 Houston.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/experts-release-new-oregon-vs-houston-prediction-as-ducks-dylan-raiola-face-cougars-in-the-alamo-bowl.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a9a6c3ed-ade3-55c0-b9df-32ae1f54877c",
-        "title": "Tree crashes into Salem library on Christmas Eve, smashing windows",
-        "description": "City crews worked Thursday morning to remove the tree, seal the damaged windows and clean interior damage.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/tree-crashes-into-salem-library-on-christmas-eve-smashing-windows.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-d4838afd-f008-5388-9957-f47c7846faa4",
-        "title": "Walmart's 'overall pick' organizing set tames the clutter in every drawer. Now it's on sale for under $13",
-        "description": "The 26-piece Sindcom set includes four bin sizes for cosmetics, craft supplies, utensils and office needs, and it's priced under $13 this week.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/shopping-deals/2026/12/walmarts-overall-pick-organizing-set-tames-the-clutter-in-every-drawer-now-its-on-sale-for-under-13.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-f0a61740-08d4-59bc-a034-4e90775b9006",
-        "title": "NFL Kalshi promo code “OREGONLIVE55” announces $55 Packers-Bears bonus on Christmas Day",
-        "description": "Kalshi offers new users a $55 bonus for trading on the Christmas Day Packers-Bears game using promo code OREGONLIVE55.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/nfl-kalshi-promo-code-oregonlive55-announces-55-packers-bears-bonus-on-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
+          "U.S.",
+          "Technology",
+          "Science"
         ]
       }
     ],
     "World": [
       {
-        "id": "currents-e710fc33-c060-58dc-a6d0-bc59de34d73d",
-        "title": "Forget the fry up! Garlic is the perfect cure for that hangover",
-        "description": "Scientists in South Korea found party-goers who took a garlic supplement 30 minutes before drinking alcohol had fewer hangover symptoms next morning.",
+        "id": "currents-e3312405-200c-554b-93fe-358378404971",
+        "title": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
+        "description": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+        "publisher": "CBS News",
+        "publisherDomain": "cbsnews.com",
+        "publishedAt": "2026-12-26T01:29:37.000Z",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks",
+        "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
+        "categories": [
+          "Top",
+          "World",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-8c297551-8dd5-5149-877e-eca665a81e87",
+        "title": "Trump in-law Kushner dumps MAGA in glitzy makeover after sex tape plot",
+        "description": "Charles Kushner tapped Chris Christie on the shoulder in a Manhattan restaurant, introduced himself to the prosecutor who had put him behind bars - and offered to buy him dinner.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-25T21:26:49.000Z",
-        "url": "https://www.dailymail.com/news/article-16351433/Forget-fry-Garlic-perfect-cure-Christmas-hangover.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/07/15/112948097-0-image-m-16_1796656701791.jpg",
+        "publishedAt": "2026-12-26T01:28:09.000Z",
+        "url": "https://www.dailymail.com/news/article-16354129/charles-kushner-maga-paris-mansion-scandal.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/22/19/113232089-0-image-m-11_1797966598202.jpg",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-111b7531-077e-58c4-91d8-c3fc081d37c4",
-        "title": "Americans can get up to $20K for home improvements as states revive energy rebates: Here’s who qualifies",
-        "description": "The financial relief comes as households across the Northeast brace for a nearly 70% spike in heating oil bills this winter.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-25T21:17:22.000Z",
-        "url": "https://nypost.com/2026/12/25/business/americans-can-get-up-to-20k-for-home-improvements-as-states-revive-energy-rebates-heres-who-qualifies",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153067277.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-770fb701-0c38-5958-87a5-cc9ffe8d569e",
-        "title": "A joke or a threat? Case against Oregon middle schooler who said he would 'shoot up the ...",
-        "description": "Appeals Court judges found the state never proved the boy knew his words would spread and cause public harm, but they were clear the threat itself ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/a-joke-or-a-threat-case-against-oregon-middle-schooler-who-said-he-would-shoot-up-the-school-overturned.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-96e4015d-7cd8-507c-9e75-5eafe20dd525",
-        "title": "Congress passes bill that gives East Palo Alto $37 million to improve water system",
-        "description": "BY NORAH SHEPPARD-HUTCHINSDaily Post Staff Writer The House and Senate have approved a bill that would give East Palo Alto $37 million to improve its water pipes and storm drains, [...]",
-        "publisher": "Padailypost",
-        "publisherDomain": "padailypost.com",
-        "publishedAt": "2026-12-25T21:21:28.000Z",
-        "url": "https://padailypost.com/2026/12/25/congress-passes-bill-that-gives-east-palo-alto-37-million-to-improve-water-system",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-2f39f577-ae46-524f-b7f6-2d6e4dfec334",
-        "title": "Powerful Christmas storm causes travel chaos, power outages across US",
-        "description": "A powerful winter storm system battered the central and eastern US on Friday — causing travel chaos and plunging hundreds of thousands of homes and businesses into darkness.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-25T21:26:00.000Z",
-        "url": "https://nypost.com/2026/12/25/us-news/powerful-christmas-storm-causes-travel-chaos-power-outages-across-us",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153064863.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-3132f391-bd14-544a-b930-73da7536e1f3",
-        "title": "Student List presidential candidate slams rumors of explosion in Serbia as ‘immoral’",
-        "description": "Radomir Saicic emphasized that the causes of the explosion \"are not even known\"",
-        "publisher": "Tass",
-        "publisherDomain": "tass.com",
-        "publishedAt": "2026-12-25T21:23:14.000Z",
-        "url": "https://tass.com/world/2241411",
-        "imageUrl": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "id": "currents-f938072c-11f9-542c-bed4-0147b0445875",
+        "title": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
+        "description": "KOTA KINABALU, Dec 26 — Firefighting operations at the Kayu Madang landfill site entered the 10th day today, with 2.1 acres of land still ablaze out of the 21 acres affected by...",
+        "publisher": "Malaymail",
+        "publisherDomain": "malaymail.com",
+        "publishedAt": "2026-12-26T01:22:00.000Z",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505",
+        "imageUrl": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381562.webp",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-07119638-9dbb-5113-9a3c-0b6789e9f0f4",
-        "title": "‘Jaws’ and ‘Indiana Jones’ actor dead at 95: ‘He lived a long, adventure-filled life’",
-        "description": "Grossman worked with Steven Spielberg on several movies.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-25T21:18:46.000Z",
-        "url": "https://pagesix.com/2026/12/25/celebrity-news/jaws-and-indiana-jones-actor-and-stuntman-dead-at-95",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153066281.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-ad34b751-0536-56cd-b404-a87f91586fe1",
+        "title": "‘Blowout’: Aussies’ Boxing Day warning",
+        "description": "Aussies are being warned about buying on credit as the nation is expected to spend $1.64bn on Boxing Day sales.",
+        "publisher": "Thewest",
+        "publisherDomain": "thewest.com.au",
+        "publishedAt": "2026-12-26T01:29:22.000Z",
+        "url": "https://thewest.com.au/news/warning-over-boxing-day-spending-blowout-as-major-company-shuts-online-payments-c-23341786",
+        "imageUrl": "https://images.thewest.com.au/publication/C-23341786/bab96b1be4560108a55645904d63bb93363980a3-16x9-x0y192w2048h1152.jpg?imwidth=1200",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-1cf09f4f-1071-5028-a780-2d566d8b88b9",
-        "title": "'How could this happen?': Woman lost pregnancy, may lose leg after getting hit by ... - Oregon Live",
-        "description": "Ashley Woods, 31, is still unconscious and in critical condition after the Dec. 18 crash.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/how-could-this-happen-woman-lost-pregnancy-may-lose-leg-after-getting-hit-by-allegedly-impaired-driver.html",
+        "id": "currents-6eec2b7a-1727-52cf-988b-a47377c635c9",
+        "title": "Tributes pour in for brothers killed with three kids off Tasmania",
+        "description": "Heartbreaking tributes have poured in for two brothers who died alongside three children in a devastating boating tragedy off Tasmania's coast.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T01:18:13.000Z",
+        "url": "https://www.dailymail.com/news/article-16394363/tasmania-boating-tragedy-brothers-identified-adrian-andrewslater.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/00/113283035-0-image-a-15_1798245305964.jpg",
         "categories": [
           "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       },
       {
-        "id": "currents-2123d373-004c-56bc-9736-45b7aaa2262f",
-        "title": "Trump questions whether Russia caused deadly blasts at Serbian plant",
-        "description": "Trump dismissed suggestions that Russia was behind deadly explosions at a Serbian munitions plant, despite U.S. and allied intelligence agencies ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/news/2026/12/trump-questions-whether-russia-caused-deadly-blasts-at-serbian-plant.html",
+        "id": "currents-b7bf99e9-a1b1-5efa-bc41-88b38d1a6898",
+        "title": "Sabah’s place in Malaysia final and non-negotiable, says minister after Philippines renews claim",
+        "description": "KOTA KINABALU, Dec 26 — Sabah’s sovereignty as part of Malaysia is final and non-negotiable, as it has been since the formation of the Federation of Malaysia on Sept 16, 1963,...",
+        "publisher": "Malaymail",
+        "publisherDomain": "malaymail.com",
+        "publishedAt": "2026-12-26T01:18:00.000Z",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-final-and-non-negotiable-says-minister-after-philippines-renews-claim/248504",
+        "imageUrl": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381561.webp",
         "categories": [
           "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-3540f97e-d082-572d-b21a-426c44f6e258",
-        "title": "Oregon high school boys wrestling: 75 top wrestlers to know for 2026-27 season (Nos. 25-1)",
-        "description": "Published: Dec. 25, 2026, 6:15 a.m.. Jeremiah Oliva Crater's Jeremiah Oliva holds down Thurston's Tanner Brumble in the 5A 126-pound final at the ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/highschoolsports/2026/12/oregon-high-school-boys-wrestling-75-top-wrestlers-to-know-for-2026-27-season-nos-25-1.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-526fca59-d3a3-5dd9-83c5-c453ddb5e2d0",
-        "title": "5 new social casinos that launched this year, ready for Christmas Day - Oregon Live",
-        "description": "Published: Dec. 25, 2026, 12:21 p.m.. Le Santa slot game from Hacksaw Gaming at CoinsBack Casino. CoinsBack offers plenty of holiday- ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/sweepstakes/2026/12/5-new-social-casinos-that-launched-this-year-ready-for-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-6d74854d-a465-59a2-841c-a3e5db3a596a",
-        "title": "Polymarket Promo Code “OREGON” launches new $70 bonus for Packers-Bears on Christmas Day",
-        "description": "Polymarket's 'OREGON' promo code offers new users up to $70 in bonus credits for trading on the Christmas Day Packers-Bears game.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/polymarket-promo-code-oregon-launches-free-70-bonus-for-packers-bears-on-christmas-day.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-722b1365-4177-5474-9fd0-57726ba29c2a",
-        "title": "Are roundabouts safer than traffic signals in winter weather?",
-        "description": "Bend roundabout in the snow Dec. 21, 2026. The roundabout sculpture at Mount Washington Drive and Southwest Century Drive in Bend is Mount Bachelor ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/living/2026/12/how-bend-became-the-roundabout-capital-of-oregon-and-why-the-city-keeps-building-more-of-them-with-sculptures.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-8e42df58-0f7c-58dc-83cf-777dd15be002",
-        "title": "LeBron James returns to LA: How to watch 76ers vs. Lakers NBA on Christmas Day for FREE",
-        "description": "Philadelphia 76ers star LeBron James returns to Crypto.com Arena for the first time since leaving the Los Angeles Lakers in an NBA Christmas Day ...",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/tv/2026/12/lebron-james-returns-to-la-how-to-watch-76ers-vs-lakers-nba-on-christmas-day-for-free.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-94803471-da29-5c51-9136-277c3e52d811",
-        "title": "Experts release new Oregon vs. Houston prediction as Ducks, Dylan Raiola face Cougars in ...",
-        "description": "Oregon vs. Houston prediction for the Alamo Bowl: model picks, Kalshi odds and best bets as Dylan Raiola and the No. 17 Ducks face No. 18 Houston.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/prediction-markets/2026/12/experts-release-new-oregon-vs-houston-prediction-as-ducks-dylan-raiola-face-cougars-in-the-alamo-bowl.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a9a6c3ed-ade3-55c0-b9df-32ae1f54877c",
-        "title": "Tree crashes into Salem library on Christmas Eve, smashing windows",
-        "description": "City crews worked Thursday morning to remove the tree, seal the damaged windows and clean interior damage.",
-        "publisher": "Oregonlive",
-        "publisherDomain": "oregonlive.com",
-        "publishedAt": "2026-12-25T21:28:10.000Z",
-        "url": "https://www.oregonlive.com/crime/2026/12/tree-crashes-into-salem-library-on-christmas-eve-smashing-windows.html",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
+          "World"
         ]
       }
     ],
     "Business": [
       {
-        "id": "currents-337b2f3c-4f0c-5c2d-a15d-8aa2c7143803",
-        "title": "'Another grotesque first': Outrage as Trump admin delivers brutal 'affront' to workers",
-        "description": "The Trump administration sent a brutal message to workers this month, one that left a couple of political analysts outraged. President Donald Trump hosted global leaders at his Doral resort outside Miami, Florida, for a couple of days of meetings about the state of the global economy. However, labor...",
-        "publisher": "Rawstory",
-        "publisherDomain": "rawstory.com",
-        "publishedAt": "2026-12-25T20:51:27.000Z",
-        "url": "https://www.rawstory.com/trump-admin-2678848756",
-        "imageUrl": "https://www.rawstory.com/media-library/president-donald-trump-speaks-to-the-press-at-the-white-house-after-returning-from-a-weekend-at-mar-a-lago-in-washington-d-c.jpg?id=69004971&width=1200&height=600&coordinates=0%2C83%2C0%2C84",
+        "id": "currents-54e3d8a9-0a39-5161-8033-f81c6cb4749d",
+        "title": "Japan Tech & Manufacturing Daily (25 Dec): Trump to Sign Chip Export Bill; SOX",
+        "description": "Applied Materials fell 1.5%, Lam Research 1.2% and ASML's ADR 1.5%; ServiceNow rose 2.8%. We expect Japanese equipment names to face renewed ...",
+        "publisher": "Smartkarma",
+        "publisherDomain": "smartkarma.com",
+        "publishedAt": "2026-12-26T00:29:15.000Z",
+        "url": "https://www.smartkarma.com/insights/japan-tech-manufacturing-daily-25-dec-trump-to-sign-chip-export-bill-sox-0-9-software-firm",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-b7f45e54-4513-5910-98d1-c8b319590e39",
-        "title": "King Charles says AI shouldn't eclipse humanity in Christmas address",
-        "description": "King Charles used his annual Christmas address to talk about rapidly advancing technology, joining Pope Leo in emphasizing humanity.",
-        "publisher": "Businessinsider",
-        "publisherDomain": "businessinsider.com",
-        "publishedAt": "2026-12-25T20:31:21.000Z",
-        "url": "https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
-        "imageUrl": "https://i.insider.com/6b2eca690d57e526fdfced08?width=1200&format=jpeg",
+        "id": "currents-2c6f80ff-4a5b-56c4-a008-d52d19dd4b8b",
+        "title": "Centre may extend ₹1 trillion farm infra fund by five years | Mint",
+        "description": "With lending under the Agriculture Infrastructure Fund crossing its original target, the government is considering a longer disbursement window to sustain credit for warehouses, cold chains and other farm infrastructure.",
+        "publisher": "Livemint",
+        "publisherDomain": "livemint.com",
+        "publishedAt": "2026-12-26T00:30:22.000Z",
+        "url": "https://www.livemint.com/industry/agriculture/centre-may-extend-1-trillion-farm-infra-fund-by-five-years-11798187610769.html",
+        "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Farm-workers-harvest-tomatoes-in-Karad--Maharashtr_1689697961597_1798206413254_B4Xw_88192a4b-0f3b-4b24-a782-f4de21aeb9f6_maWo.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-635965a6-7007-5775-a19a-847c38de0e19",
-        "title": "Taiwan's 'family friendly' tech industry holds back working moms",
-        "description": "Interviews reveal regrets and career setbacks from having children",
-        "publisher": "Nikkei",
-        "publisherDomain": "asia.nikkei.com",
-        "publishedAt": "2026-12-25T21:15:06.000Z",
-        "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms",
-        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F7%2F4%2F7%2F13667475-1-eng-GB%2Fddef1b1bc304-Taiwan-women_main-darker.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+        "id": "currents-95c03b42-0712-574c-9950-8f635eba3001",
+        "title": "Britain to ban unlicensed gambling sponsorships from August 2027 By Investing.com",
+        "description": "Britain to ban unlicensed gambling sponsorships from August 2027",
+        "publisher": "Investing.com",
+        "publisherDomain": "investing.com",
+        "publishedAt": "2026-12-26T00:26:02.000Z",
+        "url": "https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+        "imageUrl": "https://content-media.investing.com/news/Onlinegambling_800x533_L_1675074100.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-b59c44ba-8306-579a-a8a5-6fb4738c712c",
-        "title": "XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027",
-        "description": "XRP and Dogecoin fell 58% in 2026; XRP needs institutional demand and utility, while Dogecoin depends on renewed retail adoption and payment use in 2027.",
-        "publisher": "Benzinga",
-        "publisherDomain": "benzinga.com",
-        "publishedAt": "2026-12-25T21:00:05.000Z",
-        "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64441117/xrp-dogecoin-crashed-58-in-2026-what-to-watch-for-in-2027",
-        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/25/xrp-dogecoin.jpg",
+        "id": "currents-31501a0e-e647-55f7-9904-7140b63588ea",
+        "title": "Ramayana Box Office Collection Day 51: Tamil Version Boosts Earnings On Christmas Amid Slowdown",
+        "description": "Ramayana witnessed a Christmas boost, with collections rising 25% on Day 51, taking its India net to Rs 1,101.29 crore and worldwide gross to Rs 1,955.72 crore.",
+        "publisher": "Ndtvprofit",
+        "publisherDomain": "ndtvprofit.com",
+        "publishedAt": "2026-12-26T01:10:01.000Z",
+        "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-51-tamil-version-boosts-earnings-on-christmas-amid-slowdown-12513553",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/u0czhrogq_ramayana_625x300_26_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-2e043a02-39e3-5e77-a412-9f2a20c188a1",
-        "title": "Which is better for retirement: Rental income or high CPF LIFE payouts",
-        "description": "Rental income or CPF LIFE payouts? How to weigh property income against guaranteed retirement income in Singapore. Read more at straitstimes.com.",
+        "id": "currents-f3171b22-5e29-5d79-bbaa-40b6be213874",
+        "title": "Govt Proposes Interoperability, Portability In Messaging Apps, Verification Of Online Accounts",
+        "description": "Vaishnaw also said that there should be interoperability between social media messaging apps and any app developed in India.",
+        "publisher": "Ndtvprofit",
+        "publisherDomain": "ndtvprofit.com",
+        "publishedAt": "2026-12-26T01:03:16.000Z",
+        "url": "https://www.ndtvprofit.com/business/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts-12513045",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/mim26i5jn_bb_625x300_26_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-37ef78e5-e9c6-5943-acce-d1db8d92182f",
+        "title": "2 Canadian Stocks Every New TFSA Investor Should Consider for 2027",
+        "description": "These TSX dividend stars have increased their distributions annually for decades.",
+        "publisher": "Fool",
+        "publisherDomain": "fool.ca",
+        "publishedAt": "2026-12-26T01:00:00.000Z",
+        "url": "https://www.fool.ca/2026/12/25/2-canadian-stocks-every-new-tfsa-investor-should-consider-for-2027",
+        "imageUrl": "https://www.fool.ca/wp-content/uploads/2025/07/GettyImages-1487065930-1200x800.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-a30172db-2915-596b-8763-08940e182f40",
+        "title": "Pass the eggnog: Boston Celtics taste the NBA’s second-biggest Christmas Day blowout",
+        "description": "Celtics crush Heat 131-85 on Christmas Day as Jayson Tatum scores 30 in Boston’s 11th straight regular-season win. Read more at straitstimes.com.",
         "publisher": "Straitstimes",
         "publisherDomain": "straitstimes.com",
-        "publishedAt": "2026-12-25T21:00:00.000Z",
-        "url": "https://www.straitstimes.com/business/invest/which-is-better-for-retirement-rental-income-or-high-cpf-life-payouts",
-        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/7a6afbe3b30fea177b97b5644af438a24a457ac7964ddcc51d062915c82942ad?t=og",
+        "publishedAt": "2026-12-26T00:50:00.000Z",
+        "url": "https://www.straitstimes.com/sport/basketball/pass-the-eggnog-boston-celtics-taste-the-nbas-second-biggest-christmas-day-blowout",
+        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/216cdb3107e789044bdd31a18604618e9bb425e08a475879ae54cc0af9bc0026?t=og",
         "categories": [
+          "Sports",
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-fb736599-06d8-5831-a928-7617e4fbd53f",
-        "title": "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
-        "description": "The trend involves actions like sending emails late at night and highlighting personal achievements in meetings.",
-        "publisher": "Pbs",
-        "publisherDomain": "pbs.org",
-        "publishedAt": "2026-12-25T20:35:27.000Z",
-        "url": "https://www.pbs.org/newshour/nation/its-a-time-of-collective-career-anxiety-some-employees-are-turning-to-loud-working",
-        "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2022/10/GettyImages-1180183363-1024x725-1024x725.jpeg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-3bd46e93-fe59-5ff8-8881-b892b2f4317f",
-        "title": "Coffee instead of cocktails: morning dance parties gain popularity in Quebec",
-        "description": "MONTREAL - On the first Thursday of every month, dozens of people of all ages gather in Sherbrooke, Que., to dance to the music of a DJ between 7:30 and 8:30 a.m.",
+        "id": "currents-0e8fde6c-f4aa-54b8-9cf8-e2ceb538e304",
+        "title": "Raiders' Maxx Crosby questionable vs Titans; Michael Mayer, Jeremy Chinn out",
+        "description": "HENDERSON, Nev. (AP) — Raiders defensive end Maxx Crosby is questionable for Sunday",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-25T20:20:58.000Z",
-        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/25/coffee-instead-of-cocktails-morning-dance-parties-gain-popularity-in-quebec",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/56caba9ef14310a70ccaca6fb9efb491b402fb1d41c9fef49c7638f99b1ad164.jpg?w=1600",
+        "publishedAt": "2026-12-26T00:32:11.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/25/raiders-maxx-crosby-questionable-vs-titans-michael-mayer-jeremy-chinn-out",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2f0b0811dd643bb93ba635jpeg.jpg?w=1600",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-2073599d-8419-5b46-b4e8-edeb9830f031",
-        "title": "Cybersecurity ETFs Hit Records, But Hide The Same Trap - Global X Cybersecurity ETF (NASDAQ:BUG)",
-        "description": "Cybersecurity ETFs are hitting records, but overlapping holdings and concentrated bets on AI winners raise questions about diversification in 2027.",
-        "publisher": "Benzinga",
-        "publisherDomain": "benzinga.com",
-        "publishedAt": "2026-12-25T20:15:06.000Z",
-        "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64441084/cybersecurity-etfs-are-breaking-records-but-investors-may-be-walking-into-the-same-trap",
-        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/25/Cybersecurity-Phishing-Scam-Hacker-Conce.jpg",
+        "id": "currents-1477a8d8-93ab-5120-9475-2d1b820eb9f2",
+        "title": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
+        "description": "A week of naturopathy with raw food, movement and rest in the lush Kerala hills",
+        "publisher": "Nikkei",
+        "publisherDomain": "asia.nikkei.com",
+        "publishedAt": "2026-12-26T00:18:14.000Z",
+        "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat",
+        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F8%2F4%2F7%2F13647487-2-eng-GB%2F71aa580d8e72-1A-Prakriti-Shakti-CGH-Earth.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-98f5d7e5-74ed-59eb-99b0-5058ead85ffe",
-        "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-        "description": "ISLAMABAD (AP) — Pakistan said Friday that Al Jazeera could no longer operate its office in the country without meeting regulatory requirements, following a dispute over the Qatar-based network’s coverage of a militant attack that killed eight hostages.",
+        "id": "currents-19b89ce4-243c-5e10-bcdc-9d54b415dbb4",
+        "title": "Stronger cryptography is key to building US alliances in Asia and beyond",
+        "description": "Nations must be able to share sensitive information without fear of interception",
+        "publisher": "Nikkei",
+        "publisherDomain": "asia.nikkei.com",
+        "publishedAt": "2026-12-26T00:18:14.000Z",
+        "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
+        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F9%2F8%2F2%2F13642893-1-eng-GB%2Ff35353444ae4-illust_SXM2026121700014145-1-f.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-b0ad671a-a8d9-5564-aa15-efaa0429db87",
+        "title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+        "description": "Shobien's Japanese-style batik recently featured at a Cartier event in the city",
+        "publisher": "Nikkei",
+        "publisherDomain": "asia.nikkei.com",
+        "publishedAt": "2026-12-26T00:18:14.000Z",
+        "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
+        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F8%2F0%2F9%2F13569083-1-eng-GB%2F5c4b10bf05e3-photo_SXM2026120400002289.png?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-9b4c700a-77b7-534d-831a-814fe074b1a1",
+        "title": "'Million Dollar Baby' actor Hilary Swank announces the birth of her third child",
+        "description": "BELLINGHAM, Wash. (AP) — Actor Hilary Swank has given birth to her third child, she announced Friday in Instagram posts captioned “best Christmas gift ever\" and “home at last.”",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-25T20:13:43.000Z",
-        "url": "https://www.winnipegfreepress.com/world/2026/12/25/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2ece7411dd643bb93b82e3jpeg.jpg?w=1600",
+        "publishedAt": "2026-12-26T00:06:37.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/25/million-dollar-baby-actor-hilary-swank-announces-the-birth-of-her-third-child",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2f050bad73e88e60dcb407jpeg.jpg?w=1600",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-bc3eb41f-abd5-5772-8f84-ff28a9d51973",
-        "title": "Visa executive working at FIFA World Cup says hotel won't pay for losing $100,000 in jewelry",
-        "description": "NEW YORK (AP) — A top FIFA executive",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-25T20:13:39.000Z",
-        "url": "https://www.winnipegfreepress.com/world/2026/12/25/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2ece6f11dd643bb93b82b0jpeg.jpg?w=1600",
+        "id": "currents-f4adf91a-bed8-5076-822b-1b21deb84a28",
+        "title": "Home buyers from outside London ‘make up one in 10 purchases in the capital’",
+        "description": "A growing proportion of home buyers moving from outside the capital are from northern areas, Hamptons said.",
+        "publisher": "Independent",
+        "publisherDomain": "independent.co.uk",
+        "publishedAt": "2026-12-26T00:01:00.000Z",
+        "url": "https://www.independent.co.uk/money/london-home-counties-england-north-north-west-b3108508.html",
+        "imageUrl": "https://static.independent.co.uk/2026/12/26/00/00c977c132b7bc4ac96a42165e1e0f2bY29udGVudHNlYXJjaGFwaSwxNzk3NjEyMDc4-2.73406289.jpg?width=1200&height=800&crop=1200:800",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-e1fe1c4b-7492-556e-9cf7-477c48754171",
-        "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
-        "description": "PORT-OF-SPAIN, Trinidad (AP) — Trinidad and Tobago",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-25T19:49:38.000Z",
-        "url": "https://www.winnipegfreepress.com/world/2026/12/25/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2ec8cfcbe5abc914333214jpeg.jpg?w=1600",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-dae4e69f-7200-5cd1-b968-68ffd8af2eff",
-        "title": "Walmart’s pricing controversy is now under federal scrutiny",
-        "description": "Two shoppers, same aisle, different totals at checkout.",
+        "id": "currents-f2455446-a21a-5891-ab52-e626fd139d25",
+        "title": "Warren Buffett’s successor sends a $357 billion signal",
+        "description": "Greg Abel is sitting on one of the largest cash piles in corporate history. One move would tell investors he thinks stocks are finally cheap.",
         "publisher": "Thestreet",
         "publisherDomain": "thestreet.com",
-        "publishedAt": "2026-12-25T20:17:00.000Z",
-        "url": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry",
+        "publishedAt": "2026-12-26T00:47:00.000Z",
+        "url": "https://www.thestreet.com/investing/warren-buffetts-successor-sends-a-357-billion-signal",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-e2ec50a7-65e4-5727-9035-587cf671f324",
-        "title": "L.A.B Golf Tips Off NBA Partnership With Team-Themed VZN.1i Putters",
-        "description": "L.A.B Golf collaborates with the National Basketball Association(NBA) for a limited edition putter collection honoring the original NBA teams.",
-        "publisher": "Forbes",
-        "publisherDomain": "forbes.com",
-        "publishedAt": "2026-12-25T20:16:05.000Z",
-        "url": "https://www.forbes.com/sites/mikefore/2026/12/25/lab-golf-tips-off-nba-partnership-with-team-themed-vzn1i-putters",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-e42ed1cb-8eae-5bf9-b8d5-7b3fc8d16175",
-        "title": "Walmart’s 42-inch wrapping paper storage bag also holds ribbons, bows, and cards for $20",
-        "description": "This organizer helps take the stress out of the post-holiday season.",
+        "id": "currents-19eefebb-7a6f-57dc-a800-f9e23585c185",
+        "title": "OpenAI missed a warning from its own system",
+        "description": "The alert was there. The reason no one at OpenAI checked it is surprisingly simple.",
         "publisher": "Thestreet",
         "publisherDomain": "thestreet.com",
-        "publishedAt": "2026-12-25T20:15:00.000Z",
-        "url": "https://www.thestreet.com/deals/maidmax-christmas-wrapping-storage-walmart-sale",
+        "publishedAt": "2026-12-26T00:33:00.000Z",
+        "url": "https://www.thestreet.com/technology/openai-missed-warning-own-system",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-e73c1a4d-942c-5b6b-8a2b-aa90beadf500",
-        "title": "Woodside agrees to sell 10.67% of Browse gas project to XRG",
-        "description": "Woodside agrees to sell XRG 10.67% of the Browse gas project in Western Australia for up to $400 million.",
-        "publisher": "Energynews",
-        "publisherDomain": "energynews.pro",
-        "publishedAt": "2026-12-25T20:06:11.000Z",
-        "url": "https://energynews.pro/woodside-agrees-to-sell-1067-of-browse-gas-project-to-xrg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-21b73be0-ece2-5307-83cd-9248ccd97672",
-        "title": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? - ProShares Ultra Bloomberg",
-        "description": "UCO ETF has surged nearly 140% in 2026 as geopolitical tensions lift crude prices. Can the leveraged oil fund extend its rally into 2027?",
-        "publisher": "Benzinga",
-        "publisherDomain": "benzinga.com",
-        "publishedAt": "2026-12-25T20:22:55.000Z",
-        "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64441097/this-oil-etf-crushed-nvidia-and-bitcoin-in-2026-what-could-go-wrong-in-2027",
-        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/25/Oil-Industry-Growth-Price-Market-conflic.jpg",
+        "id": "currents-bfb1a0e5-0ab0-58d1-9c60-0cf58af123f2",
+        "title": "Walmart's $33 3-piece farmhouse quilt set comes 9 colors",
+        "description": "The set includes a quilt and two matching pillow shams.",
+        "publisher": "Thestreet",
+        "publisherDomain": "thestreet.com",
+        "publishedAt": "2026-12-26T00:30:00.000Z",
+        "url": "https://www.thestreet.com/deals/exclusivo-mezcla-3-piece-farmhouse-quilt-set-walmart-sale-december-2026",
         "categories": [
           "Top",
           "Business"
         ]
       }
     ],
-    "Technology": [],
-    "Science": [],
+    "Technology": [
+      {
+        "id": "currents-2e9ce4f1-1301-59ce-bd02-1b515adc1f97",
+        "title": "I Checked My Apache Logs and Found Four AI Crawlers Accounted for 46% of All Requests",
+        "description": "Publishers can pay to produce original research, pay again to serve it to a training crawler and...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:24:21.000Z",
+        "url": "https://dev.to/larsjansen/i-checked-my-apache-logs-and-found-four-ai-crawlers-accounted-for-46-of-all-requests-4lc5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2xemiyu1ztw1ydcdfuaa.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-aebb3a0c-3607-5b8a-8ae9-40b3b2d854a6",
+        "title": "The RLS migration that passes your happy-path test: catch policy composition in CI",
+        "description": "A migration adds a feature without rewriting any existing authorization policy. The old owner can...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:26:58.000Z",
+        "url": "https://dev.to/anee_dev/the-rls-migration-that-passes-your-happy-path-test-catch-policy-composition-in-ci-1jie",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj1c8tu5if1ydje02s42.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f123fbc0-261d-5842-a46b-957e0f697b5e",
+        "title": "Monolith vs Microservices: what you actually trade",
+        "description": "What a monolith and microservices really are, how a feature flows through each, and the costs that decide which one fits your team.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/monolith-vs-microservices-what-you-actually-trade-4dj9",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fmonolith-vs-microservices%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-9360e426-fd55-5fe8-a800-3085732f04a7",
+        "title": "Double-Entry Hour Ledgers for Community Mutual Aid: Preventing Duplicate Credits Offline",
+        "description": "A time-exchange group records hours of help given and received. The idea is simple, but the ledger is...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:39.000Z",
+        "url": "https://dev.to/aieras2026/double-entry-hour-ledgers-for-community-mutual-aid-preventing-duplicate-credits-offline-1pf6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvhutizft8l8vdf2758a.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-c20f8ab7-cc91-570e-818b-21d67311aaa9",
+        "title": "Paper-First Coordination Systems: Designing Handover Notes That Survive a Busy Week",
+        "description": "Most coordination failures are not caused by a lack of effort. They are caused by information living...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:37.000Z",
+        "url": "https://dev.to/aieras2026/paper-first-coordination-systems-designing-handover-notes-that-survive-a-busy-week-321a",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4q917780pa9i4zfuik7c.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-17834e06-f7e5-5300-8751-e0ffaf7cf3f0",
+        "title": "3 Smart Gateways title matches need deployed-meter ownership checks",
+        "description": "Why Smart Gateways title matches are not a commissioned-device or default-credential census.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:04.000Z",
+        "url": "https://dev.to/johnettwawers/3-smart-gateways-title-matches-need-deployed-meter-ownership-checks-5hm4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faf4ldk4d2mq5v4tcwi3g.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-125b851e-b314-55b7-b70e-296482480757",
+        "title": "Kafka vs Pulsar vs Redpanda: three ways to build a streaming log",
+        "description": "How Apache Kafka, Apache Pulsar and Redpanda store and serve event streams, and what their designs mean for operations and features.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/kafka-vs-pulsar-vs-redpanda-three-ways-to-build-a-streaming-log-3l5i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fkafka-vs-pulsar-vs-redpanda%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-45e0d500-1a01-58ed-bf52-ae3de9330ff7",
+        "title": "Claude Constitution v2: What Tighter Autonomy Boundaries Mean for Agent Architectures",
+        "description": "Anthropic released Constitution v2 to constrain model autonomy. Learn how this shift impacts developer strategies for multi-model agents, emphasizing external guardrails and deterministic verification over pure prompting.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:39.000Z",
+        "url": "https://dev.to/tigersg527/claude-constitution-v2-what-tighter-autonomy-boundaries-mean-for-agent-architectures-8b8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3jnecnz4gan5rd4eb48x.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-72127f2e-7d0c-5b1e-984b-af84a43ccd18",
+        "title": "Anacron Backdoor: Distinguishing Between Ubuntu 26.10 and Debian-Based Fixed Versions",
+        "description": "1. Basic Information Article Name: CVE-2026-159651 Publisher: Ubuntu Publication Date:...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:33.000Z",
+        "url": "https://dev.to/anoymask/anacron-backdoor-distinguishing-between-ubuntu-2610-and-debian-based-fixed-versions-1b4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq40qw9dsmyj210bqrs9e.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6cebc21c-ee93-5692-b476-560160a8fe5c",
+        "title": "A family pass should not partially admit the wrong party",
+        "description": "By Tsukuyomi JP One adult can accompany at most two children. If one adult and three children arrive...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:16.000Z",
+        "url": "https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55n5yh9tmncjaglt9z9x.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-d728983c-ce56-5ab8-b1df-a1eb428333b0",
+        "title": "Reliable Video Download Handoffs for Creator Publishing Jobs (and Why State Wins)",
+        "description": "The safest way to publish a generated promo video is to treat the download URL as a terminal state,...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:09.000Z",
+        "url": "https://dev.to/frosty45/reliable-video-download-handoffs-for-creator-publishing-jobs-and-why-state-wins-4f8h",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxw7jiy8pdaxg1tqe122g.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-1c0b8164-036a-5111-93a7-64fe1ba7db6a",
+        "title": "How to Build a Binary Search Tree in JavaScript",
+        "description": "A binary search tree is a combination of a tree data structure and the binary search algorithm.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:59.000Z",
+        "url": "https://dev.to/codingbootcampguides/how-to-build-a-binary-search-tree-in-javascript-2e54",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fcover-how-to-build-a-binary-search-tree-in-javascript.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-0f1df1be-a48d-5cc7-9200-7e599070174c",
+        "title": "URL Shortener System Design: How to Design TinyURL, Step by Step",
+        "description": "Design a URL shortener like TinyURL or Bitly the way interviewers expect: requirements, estimates, API, data model, ID generation, 301 vs. 302, caching and sharding, with a diagram for each step.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:58.000Z",
+        "url": "https://dev.to/codingbootcampguides/url-shortener-system-design-how-to-design-tinyurl-step-by-step-3hkn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F12%2Furl-shortener-system-design-cover.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-8c24a678-5bc9-58df-a847-1a405c613859",
+        "title": "Plan Keywords You Can Safely Record in GBase Database",
+        "description": "An execution plan contains useful information, but recognizing a familiar keyword is not the same as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:47.000Z",
+        "url": "https://dev.to/mmllllzcn/plan-keywords-you-can-safely-record-in-gbase-database-4j1e",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9fpt9h8nmi8pna5hz8js.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-deb8ad9f-5320-5381-812b-fa33bdd557a9",
+        "title": "How to Delete a Video Generation Job — Creator Publishing State Checks",
+        "description": "A support team should delete a video generation job only after the backend has proved that the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:40.000Z",
+        "url": "https://dev.to/kenjitanaka6849/how-to-delete-a-video-generation-job-creator-publishing-state-checks-2j21",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmsxifezpwb36tfplp125.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-c35fa2ef-c225-538f-98c9-2737f1884820",
+        "title": "Site acceptance test checklist for an inspection robot",
+        "description": "By the engineering team at YUANZHI ROBOTICS. We design and build sensor payloads for robot dogs, UGVs...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:37.000Z",
+        "url": "https://dev.to/yuanzhirobotics/site-acceptance-test-checklist-for-an-inspection-robot-2cl",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0i6lmycf7ptjcf60i6oa.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      }
+    ],
+    "Science": [
+      {
+        "id": "currents-2e9ce4f1-1301-59ce-bd02-1b515adc1f97",
+        "title": "I Checked My Apache Logs and Found Four AI Crawlers Accounted for 46% of All Requests",
+        "description": "Publishers can pay to produce original research, pay again to serve it to a training crawler and...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:24:21.000Z",
+        "url": "https://dev.to/larsjansen/i-checked-my-apache-logs-and-found-four-ai-crawlers-accounted-for-46-of-all-requests-4lc5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2xemiyu1ztw1ydcdfuaa.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-aebb3a0c-3607-5b8a-8ae9-40b3b2d854a6",
+        "title": "The RLS migration that passes your happy-path test: catch policy composition in CI",
+        "description": "A migration adds a feature without rewriting any existing authorization policy. The old owner can...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:26:58.000Z",
+        "url": "https://dev.to/anee_dev/the-rls-migration-that-passes-your-happy-path-test-catch-policy-composition-in-ci-1jie",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj1c8tu5if1ydje02s42.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f123fbc0-261d-5842-a46b-957e0f697b5e",
+        "title": "Monolith vs Microservices: what you actually trade",
+        "description": "What a monolith and microservices really are, how a feature flows through each, and the costs that decide which one fits your team.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/monolith-vs-microservices-what-you-actually-trade-4dj9",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fmonolith-vs-microservices%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-9360e426-fd55-5fe8-a800-3085732f04a7",
+        "title": "Double-Entry Hour Ledgers for Community Mutual Aid: Preventing Duplicate Credits Offline",
+        "description": "A time-exchange group records hours of help given and received. The idea is simple, but the ledger is...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:39.000Z",
+        "url": "https://dev.to/aieras2026/double-entry-hour-ledgers-for-community-mutual-aid-preventing-duplicate-credits-offline-1pf6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvhutizft8l8vdf2758a.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-c20f8ab7-cc91-570e-818b-21d67311aaa9",
+        "title": "Paper-First Coordination Systems: Designing Handover Notes That Survive a Busy Week",
+        "description": "Most coordination failures are not caused by a lack of effort. They are caused by information living...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:37.000Z",
+        "url": "https://dev.to/aieras2026/paper-first-coordination-systems-designing-handover-notes-that-survive-a-busy-week-321a",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4q917780pa9i4zfuik7c.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-17834e06-f7e5-5300-8751-e0ffaf7cf3f0",
+        "title": "3 Smart Gateways title matches need deployed-meter ownership checks",
+        "description": "Why Smart Gateways title matches are not a commissioned-device or default-credential census.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:25:04.000Z",
+        "url": "https://dev.to/johnettwawers/3-smart-gateways-title-matches-need-deployed-meter-ownership-checks-5hm4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faf4ldk4d2mq5v4tcwi3g.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-125b851e-b314-55b7-b70e-296482480757",
+        "title": "Kafka vs Pulsar vs Redpanda: three ways to build a streaming log",
+        "description": "How Apache Kafka, Apache Pulsar and Redpanda store and serve event streams, and what their designs mean for operations and features.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:50.000Z",
+        "url": "https://dev.to/abdeldjalilchougui/kafka-vs-pulsar-vs-redpanda-three-ways-to-build-a-streaming-log-3l5i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fabdeldjalilchougui.biz%2Fimages%2Fblog%2Fkafka-vs-pulsar-vs-redpanda%2Fcover-en.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-45e0d500-1a01-58ed-bf52-ae3de9330ff7",
+        "title": "Claude Constitution v2: What Tighter Autonomy Boundaries Mean for Agent Architectures",
+        "description": "Anthropic released Constitution v2 to constrain model autonomy. Learn how this shift impacts developer strategies for multi-model agents, emphasizing external guardrails and deterministic verification over pure prompting.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:39.000Z",
+        "url": "https://dev.to/tigersg527/claude-constitution-v2-what-tighter-autonomy-boundaries-mean-for-agent-architectures-8b8",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3jnecnz4gan5rd4eb48x.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-72127f2e-7d0c-5b1e-984b-af84a43ccd18",
+        "title": "Anacron Backdoor: Distinguishing Between Ubuntu 26.10 and Debian-Based Fixed Versions",
+        "description": "1. Basic Information Article Name: CVE-2026-159651 Publisher: Ubuntu Publication Date:...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:23:33.000Z",
+        "url": "https://dev.to/anoymask/anacron-backdoor-distinguishing-between-ubuntu-2610-and-debian-based-fixed-versions-1b4",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq40qw9dsmyj210bqrs9e.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6cebc21c-ee93-5692-b476-560160a8fe5c",
+        "title": "A family pass should not partially admit the wrong party",
+        "description": "By Tsukuyomi JP One adult can accompany at most two children. If one adult and three children arrive...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:16.000Z",
+        "url": "https://dev.to/tsukuyomi_jp/a-family-pass-should-not-partially-admit-the-wrong-party-36oa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55n5yh9tmncjaglt9z9x.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-d728983c-ce56-5ab8-b1df-a1eb428333b0",
+        "title": "Reliable Video Download Handoffs for Creator Publishing Jobs (and Why State Wins)",
+        "description": "The safest way to publish a generated promo video is to treat the download URL as a terminal state,...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:17:09.000Z",
+        "url": "https://dev.to/frosty45/reliable-video-download-handoffs-for-creator-publishing-jobs-and-why-state-wins-4f8h",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxw7jiy8pdaxg1tqe122g.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-1c0b8164-036a-5111-93a7-64fe1ba7db6a",
+        "title": "How to Build a Binary Search Tree in JavaScript",
+        "description": "A binary search tree is a combination of a tree data structure and the binary search algorithm.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:59.000Z",
+        "url": "https://dev.to/codingbootcampguides/how-to-build-a-binary-search-tree-in-javascript-2e54",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fcover-how-to-build-a-binary-search-tree-in-javascript.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-0f1df1be-a48d-5cc7-9200-7e599070174c",
+        "title": "URL Shortener System Design: How to Design TinyURL, Step by Step",
+        "description": "Design a URL shortener like TinyURL or Bitly the way interviewers expect: requirements, estimates, API, data model, ID generation, 301 vs. 302, caching and sharding, with a diagram for each step.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:58.000Z",
+        "url": "https://dev.to/codingbootcampguides/url-shortener-system-design-how-to-design-tinyurl-step-by-step-3hkn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcodingbootcampguides.com%2Fwp-content%2Fuploads%2F2026%2F12%2Furl-shortener-system-design-cover.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-8c24a678-5bc9-58df-a847-1a405c613859",
+        "title": "Plan Keywords You Can Safely Record in GBase Database",
+        "description": "An execution plan contains useful information, but recognizing a familiar keyword is not the same as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:47.000Z",
+        "url": "https://dev.to/mmllllzcn/plan-keywords-you-can-safely-record-in-gbase-database-4j1e",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9fpt9h8nmi8pna5hz8js.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-deb8ad9f-5320-5381-812b-fa33bdd557a9",
+        "title": "How to Delete a Video Generation Job — Creator Publishing State Checks",
+        "description": "A support team should delete a video generation job only after the backend has proved that the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:40.000Z",
+        "url": "https://dev.to/kenjitanaka6849/how-to-delete-a-video-generation-job-creator-publishing-state-checks-2j21",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmsxifezpwb36tfplp125.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      },
+      {
+        "id": "currents-c35fa2ef-c225-538f-98c9-2737f1884820",
+        "title": "Site acceptance test checklist for an inspection robot",
+        "description": "By the engineering team at YUANZHI ROBOTICS. We design and build sensor payloads for robot dogs, UGVs...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-26T01:16:37.000Z",
+        "url": "https://dev.to/yuanzhirobotics/site-acceptance-test-checklist-for-an-inspection-robot-2cl",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0i6lmycf7ptjcf60i6oa.png",
+        "categories": [
+          "Top",
+          "U.S.",
+          "Technology",
+          "Science"
+        ]
+      }
+    ],
     "Sports": [
       {
-        "id": "currents-2cddce87-c1f6-5186-8a5a-0a4e9e5c7413",
-        "title": "Netflix reporter sparks health fears after slurring words on air",
-        "description": "Football fans shared their concern for Netflix sideline reporter MJ Acosta as she appeared to slur her speech during her first on-air update on Christmas Day.",
+        "id": "currents-24c7b35d-1745-5818-bdaa-76725bb837d6",
+        "title": "LeBron James earns historic moment with son Bronny on Christmas Day",
+        "description": "With a chance to make American sports history, Philadelphia 76ers star LeBron James and Los Angeles Lakers rotation player Bronny James hoped to take to the court at the same time.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-25T19:58:44.000Z",
-        "url": "https://www.dailymail.com/sport/nfl/article-16394219/netflix-mj-acosta-health-fears-bears-packers.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/25/19/113281397-0-image-m-28_1798228593481.jpg",
+        "publishedAt": "2026-12-26T01:22:07.000Z",
+        "url": "https://www.dailymail.com/sport/nba/article-16394407/lebron-james-bronny-james-lakers-sixers-history.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/01/113283433-0-image-m-14_1798248098625.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-9183cf8a-0517-55f9-9e5b-d51e595c0a60",
-        "title": "Wet and wild weather throws Sydney to Hobart wide open",
-        "description": "An Olympic champion is looming as a key weapon for one of the favourites.",
-        "publisher": "7news",
-        "publisherDomain": "7news.com.au",
-        "publishedAt": "2026-12-25T21:05:09.000Z",
-        "url": "https://7news.com.au/sport/sailing/wet-and-wild-weather-throws-sydney-to-hobart-wide-open-c-23341439",
-        "imageUrl": "https://images.7news.com.au/publication/C-23341439/021872b3b5be529471eab33febc2168bf1afc2d0-16x9-x0y0w1280h720.jpg?imwidth=1200",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-5e3772d3-67a5-53db-ad1a-8ca71dba31ce",
-        "title": "Morgan Supersport review: an analogue oasis in a digital world",
-        "description": "Two seats, no roof, BMW turbo six power, RWD and not a touchscreen in sight - and that's not even what makes the Morgan Supersport special.",
-        "publisher": "Drivencarguide",
-        "publisherDomain": "drivencarguide.co.nz",
-        "publishedAt": "2026-12-25T21:05:00.000Z",
-        "url": "https://www.drivencarguide.co.nz/reviews/morgan-supersport-review-an-analogue-oasis-in-a-digital-world",
-        "imageUrl": "https://www.drivencarguide.co.nz/media/ynmp2zuv/morgan-supersport-009.jpg?v=1dd41ef7057bbd0",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-f21f555c-0a3d-5993-8920-e190ceffc134",
-        "title": "Spurs 93-91 Knicks (Dec 25, 2026) Final Score",
-        "description": "Game summary of the San Antonio Spurs vs. New York Knicks NBA game, final score 93-91, from December 25, 2026 on ESPN.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T20:09:12.000Z",
-        "url": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
-        "imageUrl": "http://s.espncdn.com/stitcher/sports/basketball/nba/events/401909097.png?templateId=espn.com.share.1",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-8f466ae7-2bf6-5f82-a844-ed93c5144063",
-        "title": "Man United target Fernandez opens door for move to Premier League",
-        "description": "United are desperate for reinforcements as they attempt to avoid relegation, with Mauricio Pochettino's side bottom of the table on Christmas Day.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-25T19:32:01.000Z",
-        "url": "https://www.dailymail.com/sport/football/article-16394203/Man-United-target-Roberto-Fernandez-opens-door-spectacular-Premier-League-Red-Devils-eye-attacking-reinforcements-month.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/25/18/113281055-0-image-m-22_1798224502905.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-eb9b5cd3-0190-5496-9da6-659c1c2e9516",
-        "title": "Switching play from left to right: The gulf between Toni Kroos and everyone else",
-        "description": "Over his 10 seasons at Real Madrid, Toni Kroos completed 228 more long switches from left to right than his nearest colleague in Europe’s five major leagues, Sergio Ramos.",
-        "publisher": "Managingmadrid",
-        "publisherDomain": "managingmadrid.com",
-        "publishedAt": "2026-12-25T20:05:43.000Z",
-        "url": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/117045/switching-play-from-left-to-right-the-gulf-between-toni-kroos-and-everyone-else",
-        "imageUrl": "https://platform.managingmadrid.com/wp-content/uploads/sites/103/2026/12/gettyimages-2155989147.jpg?quality=90&strip=all&crop=0%2C10.728746997876%2C100%2C78.542506004247&w=1200",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-7c798a14-80f1-5af9-b695-16912daad9cd",
-        "title": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-        "description": "Cardinals rookie running back Jeremiyah Love was activated to the 53-man roster Friday, and the plan is for him to play Sunday against the Saints, albeit under a watchful eye, coach Mike LaFleur said Friday.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T20:04:01.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
-        "imageUrl": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0907%2Fr1712808_1296x729_16%2D9.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-079a1048-c535-5dd8-8a4d-d5dcc094aa8a",
-        "title": "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
-        "description": "Iowa guard Kade Pieper, an All-America selection and possible first-round pick, and safety Zach Lutmer will return to the Hawkeyes in 2027, they announced on Friday.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T19:51:47.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50879376/iowa-ol-pieper-db-lutmer-announce-returns-2027-season",
-        "imageUrl": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760515_1296x729_16%2D9.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-a68bce31-8359-5c58-b83b-629efd44493b",
-        "title": "College basketball's Christmas wish list: What Duke, Kentucky and other powers desperately need",
-        "description": "As college basketball teams take a brief holiday break before conference play begins, coaches are using the downtime to assess what needs fixing before the stakes get higher.",
-        "publisher": "Stltoday",
-        "publisherDomain": "stltoday.com",
-        "publishedAt": "2026-12-25T19:30:00.000Z",
-        "url": "https://www.stltoday.com/sports/college/basketball/men/article_4504f2d5-6550-5d19-80e1-b8177833390c.html",
-        "imageUrl": "https://bloximages.newyork1.vip.townnews.com/stltoday.com/content/tncms/assets/v3/editorial/4/50/4504f2d5-6550-5d19-80e1-b8177833390c/6b2d572f21c49.preview.jpg?crop=1458%2C765%2C124%2C35&resize=1200%2C630&order=crop%2Cresize",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-52e4a5a6-2d38-5902-9c1b-f234d71b2830",
-        "title": "Bears center Jones replaces Bradbury, makes first NFL start",
-        "description": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T19:22:06.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
-        "imageUrl": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0720%2Fr1691846_1296x729_16%2D9.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-16d396ef-a473-519f-b1f2-71f45079b2d8",
-        "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-        "description": "Check here for top moments and TDs from Week 16.",
-        "publisher": "ESPN",
-        "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T19:14:26.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-        "imageUrl": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1225%2Fr1764122_1296x729_16%2D9.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-eed331b8-ece3-579c-a76f-697d42613f19",
-        "title": "Water main break shifts house; others without water for Christmas",
-        "description": "EASTGATE - A resident of a small British Columbia community says he is spending Christmas Day with his mother after he was forced to evacuate his home with only a suitcase and his seven pet rats due to a water main break that left him unable to even open his front door.",
+        "id": "currents-65a1f070-7a3f-5daf-a9ac-c0352cba6b14",
+        "title": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
+        "description": "DENVER (AP) — Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and ending Denver",
         "publisher": "Winnipegfreepress",
         "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-25T19:05:50.000Z",
-        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/25/water-main-break-shifts-house-others-without-water-for-christmas",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/9c1a8db77ab6c2cb80076e7465e611b126ab87380e204387409ba54be5f8adff.jpg?w=1600",
+        "publishedAt": "2026-12-26T01:06:51.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/25/josh-allens-late-46-yard-td-stuns-the-broncos-snapping-denvers-18-game-one-score-streak",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2f131bad73e88e60dcbafdjpeg.jpg?w=1600",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-603b4930-8c55-56dd-af02-62f6b806e2a2",
-        "title": "Wayne Bailey: Fleur In The Park can blossom and upset the big guns in Kempton showpiece",
-        "description": "There was a spell when making money by backing favourites in the King George VI Chase (2.30 Kempton) was almost as much a St Stephen’s Day tradition for punters as eating cold turkey, and considerably more rewarding.",
-        "publisher": "Independent",
-        "publisherDomain": "independent.ie",
-        "publishedAt": "2026-12-25T19:00:00.000Z",
-        "url": "https://www.independent.ie/sport/horse-racing/wayne-bailey-fleur-in-the-park-can-blossom-and-upset-the-big-guns-in-kempton-showpiece/a/166691397.html",
-        "imageUrl": "https://prod-img.independent.ie/public/incoming/oj84qc-punchestown-premiere-weekend-day-two/alternates/SIXTEEN_NINE_1200/Punchestown%20Premiere%20Weekend%20-%20Day%20Two",
+        "id": "currents-00d722ab-8c02-5b58-8570-d40338af4e4d",
+        "title": "What Packers’ Christmas Day loss to Bears means for Rams’ playoff chances",
+        "description": "The Packers’ Christmas Day loss to the Bears gives the Rams more margin for error and preserves multiple paths to the NFC playoffs.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T01:05:53.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/what-packers-christmas-day-loss-to-bears-means-for-rams-playoff-chances",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-0xcfm3bvy-1798246745951.jpg?quality=75&strip=all&1798228790&w=1200",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-3b730656-f5ec-56ba-8190-a7fb4eb4b026",
-        "title": "Kansas City Chiefs history on Christmas Day",
-        "description": "Chiefs Christmas Day Game History. Dec. 25, 1971 – Miami 27, Kansas City 24 (2OT – Divisional Round). The first ever Christmas Day games in the NFL ...",
-        "publisher": "Fox4kc",
-        "publisherDomain": "fox4kc.com",
-        "publishedAt": "2026-12-25T20:57:19.000Z",
-        "url": "https://fox4kc.com/sports/chiefs/chiefs-christmas-day-game-history",
+        "id": "currents-7a932a31-0d0a-5bd6-9a06-d9d80994c17a",
+        "title": "Sydney to Hobart Yacht Race LIVE updates: 91 boats prepare for 81st Boxing Day race",
+        "description": "It’s the 81st edition of the Sydney to Hobart Yacht Race, where 91 boats will begin their voyage when the cannon fires at 1pm today. Follow all the action.",
+        "publisher": "Theage",
+        "publisherDomain": "theage.com.au",
+        "publishedAt": "2026-12-26T00:52:03.000Z",
+        "url": "https://www.theage.com.au/sport/sailing/sydney-to-hobart-yacht-race-live-updates-91-boats-prepare-for-81st-boxing-day-race-20261226-p61olw.html",
+        "imageUrl": "https://static.ffx.io/images/$zoom_0.9806%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_82/t_crop_custom/q_86%2Cf_auto/fbabf727ae175f2abcc4db054aba3861ccd4734c45bc6687b79e361ce8805074",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-15b2b4e1-0073-5b47-b506-b941e26712fe",
-        "title": "Falcons without star RB Robinson, WR London vs. Buccaneers",
-        "description": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the Falcons for their game Sunday against the Buccaneers.",
+        "id": "currents-7a7b8fb0-adb0-5e7b-ba17-e23e11a9bb8d",
+        "title": "Bucky Irving’s status for Week 16 revealed amid possible Buccaneers retirement drama",
+        "description": "The Bucs running back caused a stir before Week 15 when he hinted in a string of social media posts that he was retiring from football.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T00:59:40.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/bucky-irvings-buccaneers-status-for-week-16-revealed",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-06k92v5kl-1798246668445.jpg?quality=75&strip=all&1798228687&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-7f32851e-1458-5449-b693-36bf944fa8b8",
+        "title": "LeBron James, Maxey lead 76ers past Lakers 126-104",
+        "description": "LOS ANGELES (AP) — LeBron James had 24 points and 12 rebounds in his return to Los Angeles and his record 21st Christmas game while leading the Philadelphia 76ers to a 126-104 victory over the Lakers on Friday.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-26T00:53:21.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/basketball/2026/12/25/lebron-james-leads-76ers-past-lakers-126-104-and-even-guards-bronny-in-his-la-return",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b2f0ff2cbe5abc9143344f2jpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-a30172db-2915-596b-8763-08940e182f40",
+        "title": "Pass the eggnog: Boston Celtics taste the NBA’s second-biggest Christmas Day blowout",
+        "description": "Celtics crush Heat 131-85 on Christmas Day as Jayson Tatum scores 30 in Boston’s 11th straight regular-season win. Read more at straitstimes.com.",
+        "publisher": "Straitstimes",
+        "publisherDomain": "straitstimes.com",
+        "publishedAt": "2026-12-26T00:50:00.000Z",
+        "url": "https://www.straitstimes.com/sport/basketball/pass-the-eggnog-boston-celtics-taste-the-nbas-second-biggest-christmas-day-blowout",
+        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/216cdb3107e789044bdd31a18604618e9bb425e08a475879ae54cc0af9bc0026?t=og",
+        "categories": [
+          "Sports",
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-55999d38-a332-51e0-91c6-735e2ac93654",
+        "title": "Kamala Harris attends Lakers’ Christmas Day matchup against 76ers",
+        "description": "It wasn’t clear when they arrived at Crypto.com Arena, but the pair was seen walking up to their seats midway through the third quarter.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T00:44:09.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/kamala-harris-attends-lakers-christmas-day-game-vs-76ers",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ek43zvslf-1798243599174.jpg?quality=75&strip=all&1798225639&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-f134a573-3d5e-50df-ab3d-9b48c58db464",
+        "title": "Giants’ run defense faces a test on a whole different level against Jahmyr Gibbs",
+        "description": "Challenges. They arise every week, every game.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T00:40:24.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/giants-run-defense-faces-a-test-on-a-whole-different-level-against-lions",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-wia3bi795-1798245439919.jpg?quality=75&strip=all&1798227459&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-b0ea99cc-bc67-5f79-a356-7dfb2729e7d8",
+        "title": "Josh Kushner attends Christmas Day matchup between Lakers and 76ers",
+        "description": "Kushner and Bob Iger bought the team from Mark Walter in August at a valuation of $12.5 billion, just 14 months after Walter bought the team from the Buss family for a valuation of $10 billion in J…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T00:39:52.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/josh-kushner-spotted-courtside-at-lakers-76ers-christmas-day-matchup",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-dawaul5t2-1798238378631.jpg?quality=75&strip=all&1798220404&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-b3434234-6768-53ad-a703-c9f1bf551906",
+        "title": "Raiders provide critical update on superstar edge rusher",
+        "description": "Raiders defensive end Maxx Crosby will be a game-day decision against the Titans on Sunday. Crosby is dealing with a shoulder injury he suffered against the Broncos. “He’s made strides,…",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T00:38:48.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/maxx-crosby-injury-update-raiders-titans",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/radiersoutninfnf.jpg?quality=75&strip=all&1798227519&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-398bd4f8-db80-51b3-aa09-a3536facba06",
+        "title": "Rams vs. Seahawks (Dec 25, 2026) Live Score",
+        "description": "Live coverage of the Los Angeles Rams vs. Seattle Seahawks NFL game on ESPN, including live score, highlights and updated stats.",
         "publisher": "ESPN",
         "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T20:52:15.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+        "publishedAt": "2026-12-26T00:24:39.000Z",
+        "url": "https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks",
+        "imageUrl": "http://s.espncdn.com/stitcher/sports/football/nfl/events/401873143.png?templateId=espn.com.share.1",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-ac66a236-9351-5651-85dc-3e98dcaa66e5",
-        "title": "Titans rookie WR Tate ruled out vs. Raiders with ankle injury",
-        "description": "The Titans will be without rookie wide receiver Carnell Tate when they face the Raiders on Sunday. Tate was ruled out after missing practice this week due to an ankle injury.",
+        "id": "currents-d12a53f8-e116-579e-a5bf-52c71ddf1e09",
+        "title": "Jake Paul re-thinks retirement after clash with rival",
+        "description": "It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumb...",
+        "publisher": "Rthk",
+        "publisherDomain": "news.rthk.hk",
+        "publishedAt": "2026-12-26T00:23:49.000Z",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1882882-20261226.htm",
+        "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882882_1_M_20261226082353.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-ff3d558a-f3c2-5490-b30b-6484f0878253",
+        "title": "Warriors’ top Christmas wish is one thing they can’t have",
+        "description": "Warriors fans must have woken up Christmas morning wondering if they’d been naughty.",
+        "publisher": "Nypost",
+        "publisherDomain": "nypost.com",
+        "publishedAt": "2026-12-26T00:20:17.000Z",
+        "url": "https://nypost.com/2026/12/25/sports/warriors-top-wish-steph-curry-healthy",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pblox2bg9-1798242243918.jpg?quality=75&strip=all&1798224285&w=1200",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-703ec0e6-a46c-5b1b-8e94-9e9dac11143e",
+        "title": "Tribe out of English Test side for eye surgery",
+        "description": "England batsman Asa Tribe will miss the rest of the Test series against South Africa after undergoing eye surgery in Joh...",
+        "publisher": "Rthk",
+        "publisherDomain": "news.rthk.hk",
+        "publishedAt": "2026-12-26T00:16:09.000Z",
+        "url": "https://news.rthk.hk/rthk/en/component/k2/1882881-20261226.htm",
+        "imageUrl": "https://newsstatic.rthk.hk/images/mfile_1882881_1_M_20261226081611.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-254db7d4-5d83-5d61-85f9-20fc15374c20",
+        "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+        "description": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the No. 1 seed.",
         "publisher": "ESPN",
         "publisherDomain": "espn.com",
-        "publishedAt": "2026-12-25T20:43:01.000Z",
-        "url": "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury",
+        "publishedAt": "2026-12-26T01:10:24.000Z",
+        "url": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
         "categories": [
           "Sports"
         ]
@@ -1125,209 +1552,207 @@
     ],
     "Entertainment": [
       {
-        "id": "currents-f53d465c-6155-51fe-ae83-17aabf472fee",
-        "title": "Bruce Willis' wife Emma Heming Willis calls for US national dementia registry",
-        "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-25T21:01:04.000Z",
-        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+        "id": "currents-21b8d299-f4ce-5cfe-8a4c-13207dac91c3",
+        "title": "Zac Efron spotted working out in a Gold Coast gym alongside NRLW star",
+        "description": "Zac Efron was spotted getting in a workout at a Gold Coast gym on Wednesday, just days before the festive season.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T01:05:10.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16393569/Zac-Efron-spotted-working-Gold-Coast-gym-alongside-NRLW-star-reports-emerged-secret-Australian-rainforest-retreat.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/01/113283323-0-image-m-13_1798246905828.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-9ba9819e-4aab-5e64-97a3-933717dc07fe",
-        "title": "Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke'Zyah Jean Darring",
-        "description": "Singer Keke Wyatt shared that her son Ke'Zyah Jean Darring died on December 23 at the age of 4 after facing health battles: \"My heart.\"",
-        "publisher": "E! News",
-        "publisherDomain": "eonline.com",
-        "publishedAt": "2026-12-25T20:33:14.000Z",
-        "url": "https://www.eonline.com/news/1439089/keke-wyatts-son-kezyah-jean-darring-dies-at-4",
-        "imageUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/20261225/f959dbb1-4512-4c59-861b-c63eccbcbdfe_1798229908.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "id": "currents-b283f17d-4da1-55cd-b501-20ebff8d01a1",
+        "title": "Seoul puts creative spirit into 30 new souvenirs - The Korea Times",
+        "description": "Seoul is turning its streets, landmarks and everyday culture into objects people can take home, unveiling 30 new souvenirs designed by independent...",
+        "publisher": "Co",
+        "publisherDomain": "koreatimes.co.kr",
+        "publishedAt": "2026-12-26T01:12:03.000Z",
+        "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261226/seoul-puts-creative-spirit-into-30-new-souvenirs",
+        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/22/59f5acfb-c758-4bf4-86d3-2020a23635d0.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-28a74263-e5c6-5826-9e13-591891cbdcc9",
-        "title": "Guitar World's 5 favorite amps and modelers of 2026",
-        "description": "This year proved there's room for tube amps, models and captures in our rigs and hearts",
-        "publisher": "Guitarworld",
-        "publisherDomain": "guitarworld.com",
-        "publishedAt": "2026-12-25T21:14:55.000Z",
-        "url": "https://www.guitarworld.com/gear/amp-modeler-pedals/guitar-worlds-5-favorite-amps-and-modelers-of-2026",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/WAD8Ena2NXda5VkurpRfoM-2100-80.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-52256244-56de-5746-b307-ee0397de3787",
-        "title": "Save Your Pillows From A Gross, Yellow Fate With This $8 Fix",
-        "description": "Reviewers call these a “godsend” for allergies and extending the life of pillows.",
-        "publisher": "Buzzfeed",
-        "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-25T21:01:02.000Z",
-        "url": "https://www.buzzfeed.com/ericakam/save-your-pillows-from-a-gross-yellow-fate-with-this-8-fix",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/17/thumb/zb1OXE7k8.png?crop=800:419;0,57%26downsize=1250:*",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-90e180fc-f993-5287-af56-3d6f0962d75c",
-        "title": "Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle",
-        "description": "Regan Hutsell says joining the Radio City Rockettes at 18 was her hardest challenge yet, laying the grit that carried her to the Miss America crown.",
-        "publisher": "Fox News",
-        "publisherDomain": "foxnews.com",
-        "publishedAt": "2026-12-25T21:00:08.000Z",
-        "url": "https://www.foxnews.com/entertainment/ex-rockette-crowned-miss-america-2027-faith-saved-injury-secret-eating-disorder-battle",
-        "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Miss-America-2027-Santa-1.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-cfea8e77-9a9f-584a-9a43-3576595b029d",
-        "title": "Korn Once Turned a Beloved Christmas Song Into a Death Metal Nightmare",
-        "description": "Korn has done some wild stuff in their day. Maybe one of the wildest, though, was when they turned a beloved Christmas song into a death metal nightmare. Back in the late 90s, while doing recording sessions for their third full-length studio album, Follow the Leader, Korn laid down their extreme ren...",
-        "publisher": "Vice",
-        "publisherDomain": "vice.com",
-        "publishedAt": "2026-12-25T21:00:00.000Z",
-        "url": "https://www.vice.com/en/article/korn-once-turned-a-beloved-christmas-song-into-a-death-metal-nightmare",
-        "imageUrl": "https://www.vice.com/wp-content/uploads/sites/2/2026/07/Korns-%E2%80%98Freak-on-a-Leash-Somehow-Sounds-Even-More-Unhinged-With-a-Live-Orchestra.jpg?w=1200",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-8f51435c-263a-5b7d-b58e-775c27bd6f44",
-        "title": "5 After School Cartoons That Helped Define '80s Television",
-        "description": "The 1980s were a golden age for cartoons, and these five TV shows were watched by many kids. Here's how each cartoon helped define the decade.",
+        "id": "currents-c9be9546-0e78-5086-99de-9db8bc0452d7",
+        "title": "Trinity Star Kirk Acevedo Played One Of The Arrowverse's Most Divisive DC Villains",
+        "description": "Kirk Acevedo, known in the show Trinity as Captain John \"Jock\" Campbell, played Ricardo \"The Dragon\" Diaz, a drug kingpin, in Arrow's sixth and seventh season.",
         "publisher": "Tvline",
         "publisherDomain": "tvline.com",
-        "publishedAt": "2026-12-25T20:52:00.000Z",
-        "url": "https://www.tvline.com/2352262/after-school-cartoons-define-80s-television",
-        "imageUrl": "https://www.tvline.com/img/gallery/5-after-school-cartoons-that-helped-define-80s-television/l-intro-1797609897.jpg",
+        "publishedAt": "2026-12-26T01:12:00.000Z",
+        "url": "https://www.tvline.com/2352571/trinity-kirk-acevedo-divisive-dc-villain-arrowverse-ricardo-diaz",
+        "imageUrl": "https://www.tvline.com/img/gallery/trinity-star-kirk-acevedo-played-one-of-the-arrowverses-most-divisive-dc-villains/l-intro-1797870383.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-d508605b-2ef8-5383-ae6c-d3fd4e56a216",
-        "title": "Nick Wayne Reveals Whether He Was Punished for Dropping F-Bomb on AEW TV",
-        "description": "Nick Wayne thought he was absolutely screwed after accidentally dropping an F-bomb on live AEW television. But apparently, Tony Khan wasn't losing any",
-        "publisher": "Ringsidenews",
-        "publisherDomain": "ringsidenews.com",
-        "publishedAt": "2026-12-25T20:49:46.000Z",
-        "url": "https://www.ringsidenews.com/nick-wayne-reveals-whether-he-punished-dropping-f-bomb-aew-tv",
-        "imageUrl": "https://www.ringsidenews.com/wp-content/uploads/2026/12/nick-wayne-reveals-whether-he-was-punished-for-dropping-f-bomb-on-aew-tv-58.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-2bc64cb2-3809-5a98-9e16-12e019379ba6",
-        "title": "National Lampoon's Christmas Vacation Will Never Be The Same After Learning These 25 Facts",
-        "description": "Drumroll, please......drumroll.",
+        "id": "currents-a63462f9-c0da-56ce-ab3e-de2f57934122",
+        "title": "If You’re In Need Of A New Bra, Here Are 27 Excellent Options From Macy's",
+        "description": "Demi and full-coverage and pushup, oh my!",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-25T20:31:02.000Z",
-        "url": "https://www.buzzfeed.com/jeremyhayes/national-lampoons-christmas-vacation-movie-facts-fs",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2025-12/08/20/thumb/2JPQekeD-.jpg?crop=3000:1571;0,0%26downsize=1250:*",
+        "publishedAt": "2026-12-26T01:01:02.000Z",
+        "url": "https://www.buzzfeed.com/jamiesanders/excellent-bras-from-macys",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/15/thumb/Tj7GuVVYK.jpg?crop=3000:1571;0,0%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-ff2b774a-050e-5330-94be-92d19ba77282",
-        "title": "Chicago Church Adds Live Camel To Nativity Scene, on Video",
-        "description": "A church outside Chicago is going viral for its super realistic nativity scene ... featuring a live camel!!!",
-        "publisher": "Tmz",
-        "publisherDomain": "tmz.com",
-        "publishedAt": "2026-12-25T20:30:14.000Z",
-        "url": "https://www.tmz.com/2026/12/25/chicago-church-nativity-scene-real-camel",
-        "imageUrl": "https://imagez.tmz.com/image/ed/16by9/2026/12/25/ed068c0ae34b45d7a24853397bfae635_xl.png",
+        "id": "currents-de711a66-f49e-522d-a929-dd07813d5896",
+        "title": "JK Rowling tells family 'this time, we did it right' with Harry Potter",
+        "description": "The billionaire author was one of the executive producers of the series as well as its creator, which has defied controversy and received overwhelmingly positive reviews.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T01:03:34.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16394379/Rowling-watched-new-Harry-Potter-series.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/00/113283307-0-image-a-30_1798246029804.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-186dc7c9-67a0-5a8d-9523-3533c24d0174",
-        "title": "Donald Trump Spent Christmas Being Peak Donald Trump, And Here Is Everything That Happened",
-        "description": "We somehow went from murder statistics to Resy. Merry Christmas!",
-        "publisher": "Buzzfeed",
-        "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-25T20:23:43.000Z",
-        "url": "https://www.buzzfeed.com/mjs538/donald-trump-had-a-very-donald-trump-christmas",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/20/thumb/8Gzu_hdNJ.jpg?crop=2999:1570;0,2%26downsize=1250:*",
+        "id": "currents-b6b70d08-9f3e-5cc3-907c-6cb386115609",
+        "title": "Tom Cruise's box office flop Digger could make a shock Oscars comeback",
+        "description": "It was the biggest box office disaster of the year, but Tom Cruise's Digger could be headed for a major comeback.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T01:03:11.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16394371/Tom-Cruise-digger-oscars-comeback.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/00/113283201-0-image-m-43_1798246575674.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-e1b9ec97-cab3-5bb3-bd69-4d50b4460d35",
-        "title": "We found Nigella Lawson’s red velvet jumpsuit from Christmas Bake Off, and similar styles from £28",
-        "description": "Nigella, Mrs Claus called, she wants her outfit back",
-        "publisher": "Goodhousekeeping",
-        "publisherDomain": "goodhousekeeping.com",
-        "publishedAt": "2026-12-25T20:15:00.000Z",
-        "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74756795/nigella-lawson-christmas-bake-off-red-velvet-jumpsuit",
-        "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/aeaf5917-c0a4-4216-a61e-a0f81f6c296c.png?crop=1.00xw:0.751xh;0,0.0352xh&resize=1200:*",
+        "id": "currents-b782f619-b36e-53a2-a909-1177857d5c70",
+        "title": "Angela Rippon performs her iconic high kick on Strictly",
+        "description": "The TV faces may have changed in the past 50 years but if there's one thing viewers can rely upon, it's Angela Rippon's high kicks.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-26T00:32:33.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16394401/Angela-Rippon-performs-iconic-high-kick-Strictly-50-years-dance-Morecambe-Wise-Neil-Jones-celebrates-final-dance-show.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/00/113283109-0-image-m-76_1798244283878.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-66ee7f60-2b7a-557f-9c63-d0050c9f5ca8",
-        "title": "Police drone catches Florida porch pirate with over 60 stolen Christmas packages from 11 homes",
-        "description": "Police Chief Doug Goerke called 44-year-old Andy Joseph Ponce the 'real Grinch', saying his thefts left families without Christmas gifts",
-        "publisher": "Meaww",
-        "publisherDomain": "news.meaww.com",
-        "publishedAt": "2026-12-25T20:13:06.000Z",
-        "url": "https://news.meaww.com/police-drone-catches-florida-porch-pirate-with-over-60-stolen-christmas-packages-from-11-homes",
-        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1798225671205_64af1272f128.jpg_1200_630",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-cd44dbc5-71fd-50ee-bb98-c0128b5626f1",
-        "title": "5 Best Pride And Prejudice TV Adaptations, Ranked",
-        "description": "Jane Austen's most famous novel has been adapted for the small screen on a handful of occasions. Here, we take a look at the best of the bunch.",
+        "id": "currents-2dc7b560-2962-5b2e-a834-19bc1c4de42f",
+        "title": "5 Best Cozy Anime Series To Watch During The Winter Season",
+        "description": "Sporting strong art direction, great animation, and wintery atmosphere, anime like Frieren, Fruits Basket, and Yuri!! on Ice are perfect winter watches.",
         "publisher": "Tvline",
         "publisherDomain": "tvline.com",
-        "publishedAt": "2026-12-25T20:12:00.000Z",
-        "url": "https://www.tvline.com/2352412/pride-and-prejudice-best-tv-adaptations-ranked",
-        "imageUrl": "https://www.tvline.com/img/gallery/5-best-pride-and-prejudice-tv-adaptations-ranked/l-intro-1797867753.jpg",
+        "publishedAt": "2026-12-26T00:52:00.000Z",
+        "url": "https://www.tvline.com/2356329/5-best-cozy-anime-series-winter-season",
+        "imageUrl": "https://www.tvline.com/img/gallery/5-best-cozy-anime-series-to-watch-during-the-winter-season/l-intro-1798135030.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-9c971c7e-7c21-5258-b7df-6439ad53f5de",
-        "title": "Chronic Pain Can Wreck a Workweek, but What Would Medicaid Accept As Proof?",
-        "description": "When my lower back acts up, it feels like somebody wedged a yardstick between my belt and my back po",
-        "publisher": "Pjmedia",
-        "publisherDomain": "pjmedia.com",
-        "publishedAt": "2026-12-25T20:11:00.000Z",
-        "url": "https://pjmedia.com/david-manney/2026/12/25/chronic-pain-can-wreck-a-workweek-what-would-medicaid-accept-as-proof-n4960783",
-        "imageUrl": "https://media.townhall.com/cdn/hodl/pj/images/up/2025/154/6a49329c-86d1-4647-b513-04c5ff002f72-1200x630.png",
+        "id": "currents-d6fc4a59-6a83-5b44-be7a-7ee632100ab9",
+        "title": "Just 17 Really, Really Great Movies You've Probably Never Seen Before That Are Streaming For Free Right Now",
+        "description": "Lance Oppenheim's kooky debut feature, Olivia Wilde's *other* boozy four-hander, and a pre-Anthropic drama about AI that shockingly still hits.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-26T00:31:04.000Z",
+        "url": "https://www.buzzfeed.com/colingorenstein/best-movies-streaming-free-right-now",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/19/00/thumb/m5b3CXjrV.jpg?crop=2999:1570;0,2%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-b66fd830-cb00-5f77-8620-f22b03f7e33b",
-        "title": "Kat Slater says she wants Max Branning dead in explosive EastEnders special",
-        "description": "Linda Carter was also having a difficult Christmas as she faced conflicting emotions about her upcoming wedding to Max.",
-        "publisher": "Standard",
-        "publisherDomain": "standard.co.uk",
-        "publishedAt": "2026-12-25T20:10:13.000Z",
-        "url": "https://www.standard.co.uk/showbiz/kat-slater-max-branning-mick-carter-alfie-moon-queen-b1310225.html",
-        "imageUrl": "https://static.standard.co.uk/2026/12/25/20/aa99a52242e114e484ce52fe23ec8831Y29udGVudHNlYXJjaGFwaSwxNzk4MjkwMjg5-2.81560575.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+        "id": "currents-3f353c92-bc78-5376-80e9-f382ce9327d2",
+        "title": "If You Hate The Sight Of A Messy Kitchen, These 29 Products Are For You",
+        "description": "And no, that doesn't mean just shove everything in drawers or cabinets. In fact, we're gonna organize those too.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-26T00:31:02.000Z",
+        "url": "https://www.buzzfeed.com/jessicahall2/kitchen-clean-organized",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/03/thumb/wPgWJtMP-.jpg?crop=3000:1571;0,63%26downsize=1250:*",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-a027ce50-4b95-5ca2-a85a-e482e18a094a",
+        "title": "BTS closes its 2026 concert calendar in Jakarta, where about 180,000 fans are expected over three nights",
+        "description": "BTS plays Jakarta on Dec. 26, 27 and 29, its last concerts of 2026, with about 180,000 fans expected and landmarks lit purple.",
+        "publisher": "Kpopstarz",
+        "publisherDomain": "kpopstarz.com",
+        "publishedAt": "2026-12-26T00:18:53.000Z",
+        "url": "https://www.kpopstarz.com/articles/323698/20261225/bts-three-night-jakarta-concerts-2026.htm",
+        "imageUrl": "https://d.kpopstarz.com/en/full/1727699/bts-group-photo-singapore-arirang-world-tour.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-930d27f7-6b82-5c13-bfe1-ce05916a1217",
+        "title": "Lisa wrapped her Las Vegas residency with tequila, flower crowns and gifts for the whole crew",
+        "description": "BLACKPINK’s Lisa surprised the Las Vegas residency crew with Louis Vuitton gifts on SBS’ “Secretary Jin,” aired Christmas night.",
+        "publisher": "Kpopstarz",
+        "publisherDomain": "kpopstarz.com",
+        "publishedAt": "2026-12-26T00:17:21.000Z",
+        "url": "https://www.kpopstarz.com/articles/323697/20261225/blackpink-lisa-las-vegas-residency-crew-gifts.htm",
+        "imageUrl": "https://d.kpopstarz.com/en/full/1727698/blackpink-lisa-dancers-viva-la-lisa-las-vegas.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-924dc528-82c3-5055-9cec-6fed35be7a14",
+        "title": "Brown Eyed Girls are back with a 2026 version of 'Abracadabra,' 17 years after the original",
+        "description": "Brown Eyed Girls released a 2026 performance video of “Abracadabra” on Christmas Day, with original choreographer Bae Yoon-jung.",
+        "publisher": "Kpopstarz",
+        "publisherDomain": "kpopstarz.com",
+        "publishedAt": "2026-12-26T00:15:34.000Z",
+        "url": "https://www.kpopstarz.com/articles/323696/20261225/brown-eyed-girls-abracadabra-performance-video-2026.htm",
+        "imageUrl": "https://d.kpopstarz.com/en/full/1727697/brown-eyed-girls-2026-promotional-photo.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-adb8c62f-5dbe-5c32-8267-c41d8afe557d",
+        "title": "5 Classic Disney Channel Sitcoms Perfect For A Modern Reboot",
+        "description": "\"Reboot\" isn't our favorite word, but we can think of five classic Disney Channel sitcoms that deserve a second life.",
+        "publisher": "Tvline",
+        "publisherDomain": "tvline.com",
+        "publishedAt": "2026-12-26T00:12:00.000Z",
+        "url": "https://www.tvline.com/2352273/classic-disney-channel-sitcoms-modern-reboot",
+        "imageUrl": "https://www.tvline.com/img/gallery/5-classic-disney-channel-sitcoms-perfect-for-a-modern-reboot/l-intro-1797864636.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-96177022-8f86-501f-92ce-ed7962d700d5",
+        "title": "'Avengers: Doomsday' box office collection day 9 vs 'Dune: Part Three' day 7",
+        "description": "Avengers: Doomsday earned Rs 17.75 crore net in India on Christmas, rising 51.7% from Thursday. Its domestic net total reached Rs 448.40 crore, while gross collections stood at Rs 534.75 crore. Dune: Part Three collected Rs 1.85 crore on day seven, bringing its net total to Rs 33.15 crore. The repor...",
+        "publisher": "Indiatimes",
+        "publisherDomain": "timesofindia.indiatimes.com",
+        "publishedAt": "2026-12-26T00:45:42.000Z",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-box-office-collection-day-9-vs-dune-part-three-day-7-marvel-film-records-51-7-growth-earns-rs-17-75-cr-denis-villeneuves-epic-collects-rs-1-85-cr/articleshow/137051197.cms",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-8860e3f6-060d-525d-b9cc-272f90e31235",
+        "title": "'Irandu Vaanam' BO day 1: Mamitha film at 70.69% in night shows",
+        "description": "On its December 25 opening, Irandu Vaanam brought in Rs 2.75 crore net and Rs 3.20 crore gross. Average occupancy was 51 percent, rising to 70.69 percent for Tamil 2D night screenings nationwide. Tamil Nadu delivered Rs 2.60 crore gross, with Karnataka and Kerala next. It links Jeeva and Kayal acros...",
+        "publisher": "Indiatimes",
+        "publisherDomain": "timesofindia.indiatimes.com",
+        "publishedAt": "2026-12-26T00:37:29.000Z",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-box-office-collections-day-1-mamitha-baiju-and-vishnu-vishal-film-opens-to-rs-3-20-cr-india-gross-ram-kumar-directorial-peaks-at-70-69-in-night-shows/articleshow/137051175.cms",
         "categories": [
           "Entertainment"
         ]
@@ -1338,7 +1763,7 @@
     "requestCount": 5,
     "successfulRequests": 5,
     "failedRequests": 0,
-    "articleCountBeforeDeduplication": 100,
-    "articleCountAfterDeduplication": 80
+    "articleCountBeforeDeduplication": 98,
+    "articleCountAfterDeduplication": 85
   }
 }
