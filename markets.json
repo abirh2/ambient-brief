@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "provider": "finnhub",
+  "generatedAt": "2026-12-26T00:53:39.586Z",
+  "marketSession": "after-hours",
+  "freshness": "fresh",
+  "instruments": [
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF Proxy",
+      "type": "etf-proxy",
+      "proxyFor": "S&P 500",
+      "price": 740.23,
+      "previousClose": 734.44,
+      "change": 5.79,
+      "changePercent": 0.7884,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "DIA",
+      "name": "Dow Jones ETF Proxy",
+      "type": "etf-proxy",
+      "proxyFor": "Dow Jones",
+      "price": 504.53,
+      "previousClose": 500.17,
+      "change": 4.36,
+      "changePercent": 0.8717,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Nasdaq-100 ETF Proxy",
+      "type": "etf-proxy",
+      "proxyFor": "Nasdaq-100",
+      "price": 680.84,
+      "previousClose": 677.26,
+      "change": 3.58,
+      "changePercent": 0.5286,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "type": "company",
+      "price": 345.67,
+      "previousClose": 342.43,
+      "change": 3.24,
+      "changePercent": 0.9462,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "type": "company",
+      "price": 466.63,
+      "previousClose": 460.21,
+      "change": 6.42,
+      "changePercent": 1.395,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "type": "company",
+      "price": 141.83,
+      "previousClose": 140.81,
+      "change": 1.02,
+      "changePercent": 0.7244,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "type": "company",
+      "price": 274.21,
+      "previousClose": 273.24,
+      "change": 0.97,
+      "changePercent": 0.355,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "type": "company",
+      "price": 292.91,
+      "previousClose": 289.42,
+      "change": 3.49,
+      "changePercent": 1.2059,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "type": "company",
+      "price": 736.89,
+      "previousClose": 730.22,
+      "change": 6.67,
+      "changePercent": 0.9134,
+      "providerTimestamp": "2026-12-24T21:00:00.000Z",
+      "stale": false
+    }
+  ],
+  "errors": []
+}
