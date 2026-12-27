@@ -1,437 +1,495 @@
 {
   "schemaVersion": 1,
   "provider": "currents",
-  "generatedAt": "2026-12-26T22:59:02.687Z",
-  "sourceFetchedAt": "2026-12-26T22:59:02.687Z",
+  "generatedAt": "2026-12-27T02:25:45.920Z",
+  "sourceFetchedAt": "2026-12-27T02:25:45.920Z",
   "status": "success",
   "categories": {
     "Top": [
       {
-        "id": "currents-f0170446-a89c-563b-bf0b-a698e119f0c6",
-        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-        "description": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat",
-        "publisher": "The Guardian",
-        "publisherDomain": "theguardian.com",
-        "publishedAt": "2026-12-26T22:47:40.000Z",
-        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-        "imageUrl": "https://i.guim.co.uk/img/media/7d4bb749a36c3eadee8981e4f3fef19c58a7968e/610_0_3052_2441/master/3052.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a7c6693e56336063358894a47be65631",
+        "id": "currents-304c5936-ed52-56e6-a31b-6732694020d6",
+        "title": "WAF Before vs After HTTP/2 Downgrade: Choosing the Boundary You Can Verify",
+        "description": "A request smuggling finding changes the question a security owner should ask about WAF placement....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:30.000Z",
+        "url": "https://dev.to/_eb0609572b9efcf27472066/waf-before-vs-after-http2-downgrade-choosing-the-boundary-you-can-verify-3c2i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjlesnsdyoh231jf9x92j.png",
         "categories": [
           "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-d897b71e-ab9b-5d86-8e79-6eddf266f730",
-        "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
-        "description": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-        "publisher": "CBS News",
-        "publisherDomain": "cbsnews.com",
-        "publishedAt": "2026-12-26T22:32:03.000Z",
-        "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa",
-        "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
-        "categories": [
-          "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-329d795b-e0f2-565f-a69a-90bbde5ebf9c",
-        "title": "King drives right past Andrew's home but swerves face-to-face meeting",
-        "description": "The apparent snub served to underline how low the former Duke of York's reputation has sunk over his links to paedophile financier Jeffrey Epstein.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:49:21.000Z",
-        "url": "https://www.dailymail.com/news/royals/article-16395323/King-drives-past-Andrews-home.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/21/113290373-0-image-m-21_1798322394978.jpg",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-0466b63b-c3ab-5870-bdb2-10539350f108",
-        "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-        "description": "PM Gadi Eisenkot warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder”.",
-        "publisher": "Theage",
-        "publisherDomain": "theage.com.au",
-        "publishedAt": "2026-12-26T22:48:45.000Z",
-        "url": "https://www.theage.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html",
-        "imageUrl": "https://static.ffx.io/images/$zoom_0.18856837606837606%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/8f723cc6fff80fa2c86877b59f0e946e4ee44f68",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-804209cf-72ff-571d-a171-b24b24d43be8",
-        "title": "‘Star Trek’ icon William Shatner says he was broke and homeless after show’s cancellation",
-        "description": "After Star Trek was canceled in 1969, actor William Shatner was broke, divorced, and living in a truck, unable to cash a $15 check.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-26T22:55:03.000Z",
-        "url": "https://pagesix.com/2026/12/26/entertainment/star-trek-icon-william-shatner-says-he-was-broke-and-homeless-after-shows-cancellation",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153109833.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a189309f-c99c-5957-9cae-cae3ca157b00",
-        "title": "Goodbye Boeing 747 & 767: Paris Charles de Gaulle To Ban Its Noisiest Jets Completely In 6 Years",
-        "description": "Some older 747s and 767s could be shut out by 2033, with cargo airlines likely to feel the biggest impact.",
-        "publisher": "Simpleflying",
-        "publisherDomain": "simpleflying.com",
-        "publishedAt": "2026-12-26T22:53:08.000Z",
-        "url": "https://simpleflying.com/paris-charles-de-gaulle-ban-noisiest-jets-completely-6-years",
-        "imageUrl": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/n835mh_at_str_cropped.jpg?w=1600&h=900&fit=crop",
-        "categories": [
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a05f8871-f00c-55d9-a910-711a29b2177d",
-        "title": "Knicks appear primed to get much-needed Landry Shamet boost",
-        "description": "The Knicks will probably get a winning boost to their rotation.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:52:39.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/knicks-are-primed-to-get-a-needed-landry-shamet-boost",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42877497.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-354b92b7-9ecf-5891-9818-4514b1b726d1",
-        "title": "Patriots injury report: TreVeyon Henderson ruled out, Christian Gonzalez questionable ahead of Jets game",
-        "description": "TreVeyon Henderson won't yet return, and a trio of Patriots were ruled questionable — including Christian Gonzalez — ahead of Sunday's game.",
-        "publisher": "Boston",
-        "publisherDomain": "boston.com",
-        "publishedAt": "2026-12-26T22:47:39.000Z",
-        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/26/patriots-jets-week-16-injury-report",
-        "imageUrl": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/JVROLCGS4TKGWUSCFFQR4T462I-6b303e7eeb258-768x432.jpg",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a2cf1967-6ee9-57a8-8a12-a25c55ffaccd",
-        "title": "Suffolk County braces for more coastal flooding ahead of Nor'easter",
-        "description": "As residents continue recovering from a Christmas Eve storm that caused significant beach erosion and coastal flooding, Suffolk County officials are warning of the next storm that could bring additional flooding to vulnerable areas",
-        "publisher": "Abc7ny",
-        "publisherDomain": "abc7ny.com",
-        "publishedAt": "2026-12-26T22:45:33.000Z",
-        "url": "https://abc7ny.com/post/suffolk-county-braces-more-coastal-flooding-ahead-noreaster/20198152",
-        "imageUrl": "https://cdn.abcotvs.com/dip/images/20198144_122626-wabc-suffolk-county-prepares-img.jpg?w=1600",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-791a11f6-39b5-51d8-a071-51fa5273a18c",
-        "title": "Celtics surge, Lakers and Knicks fall in Post’s NBA Power Rankings",
-        "description": "Each week, the California Post will power rank the NBA’s 30 teams. Records are as of Saturday morning: 1. Boston Celtics (23-8) Boston Celtics forward Jayson Tatum reacts after a three point basket…",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:45:22.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/celtics-lakers-knicks-post-nba-rankings",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-bnlw8pejr-1798321937329.jpg?quality=75&strip=all&1798303954&w=1200",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-22653856-dc89-5d0b-88f2-27b70fc9ab86",
-        "title": "Philly shined in 2026. Mostly. Here are the winners and losers.",
-        "description": "The 250th, the World Cup, the Vatican, and a whole lot more in a huge Philly year.",
-        "publisher": "Inquirer",
-        "publisherDomain": "inquirer.com",
-        "publishedAt": "2026-12-26T22:43:42.000Z",
-        "url": "https://www.inquirer.com/news/winners-and-losers-2026-20261226.html",
-        "imageUrl": "https://www.inquirer.com/resizer/v2/35EB4IVUAJBQJMMD2A432NDBYM.JPG?auth=7ac02ca435c90b87463b8e3bfb4ced28f7dee6914b11efbc67e74cf60b2f8093&focal=1273,1161&width=760&height=507",
-        "categories": [
-          "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-36419f65-42cd-58d0-a05f-b764ceb277d7",
-        "title": "A 16-year-old has died after being injured in an East Falls accidental shooting",
-        "description": "The 16-year-old boy, identified as Noah Fowler, died about 4 a.m. Friday, according to police.",
-        "publisher": "Inquirer",
-        "publisherDomain": "inquirer.com",
-        "publishedAt": "2026-12-26T22:43:42.000Z",
-        "url": "https://www.inquirer.com/news/philadelphia/east-falls-philadelphia-shooting-police-20261226.html",
-        "imageUrl": "https://www.inquirer.com/resizer/v2/GQPXRS5NRHPOLBTGQO6YEZU2RI.jpg?auth=a4aea26b35b19aa5f45d1ceec9e3038f19f2949b8b6f8a1b1b7e23bf674119f2&width=760&height=507&smart=true",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-51cda6f7-77b9-5ab6-b632-809c1503a1e8",
-        "title": "Epic 10 feet of snow could fall on California's Sierra as big storms pound state",
-        "description": "California is being hit by a wide array of powerful winter storms, blanketing the mountains with snowfall and bringing a risk of flooding to the coast and valleys.",
-        "publisher": "Latimes",
-        "publisherDomain": "latimes.com",
-        "publishedAt": "2026-12-26T22:38:33.000Z",
-        "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms",
-        "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/df551e1/2147483647/strip/true/crop/4500x2363+0+292/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F8f%2Fb0%2F588a62044db8a5943f12847bfede%2F1277206-me-mammoth-lakes-dangerous-onslaught-snow-26-gmf.jpg",
-        "categories": [
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-51951919-7d55-5b21-a5eb-3151d9d50d0f",
-        "title": "Windows to finally get real NVMe support",
-        "description": "So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface…",
-        "publisher": "Osnews",
-        "publisherDomain": "osnews.com",
-        "publishedAt": "2026-12-26T22:38:20.000Z",
-        "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support",
-        "imageUrl": "https://www.osnews.com/wp-content/uploads/osnews-share-1200x630.png",
-        "categories": [
-          "Top",
-          "U.S.",
           "Technology",
-          "Science"
+          "Science",
+          "U.S."
         ]
       },
       {
-        "id": "currents-96376ae8-a24c-5f86-a833-88d5f9209236",
-        "title": "IDF targets Hezbollah military chief in major strike near Beirut",
-        "description": "Hezbollah Chief of Staff Bilal Abu Issa was struck in a hideout in Mount Lebanon in order to prevent an “immediate threat,” the IDF announced in a post on X.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:36:59.000Z",
-        "url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153105061.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-adc4b54f-40a1-5187-b5da-b296c3223054",
+        "title": "PSALM urged to factor in BARMM stake in Mindanao hydros",
+        "description": "CAGAYAN DE ORO CITY — A Moro advocacy group has warned the Power Sector Assets and Liabilities Management (PSALM) Corp. against proceeding with the rehabilitation of the Agus-Pulangi Hydropower Complex without first recognizing the Bangsamoro government’s co-management rights and revenue share over ...",
+        "publisher": "Inquirer",
+        "publisherDomain": "newsinfo.inquirer.net",
+        "publishedAt": "2026-12-27T02:12:00.000Z",
+        "url": "https://newsinfo.inquirer.net/2364016/psalm-urged-to-factor-in-barmm-stake-in-mindanao-hydros",
         "categories": [
           "Top",
-          "U.S.",
           "World"
         ]
       },
       {
-        "id": "currents-330f2620-8c24-53e2-b40a-2b783fe4f8fc",
-        "title": "Brian Schottenheimer reveals what college team really found amid Cowboys game plan drama",
-        "description": "Brian Schottenheimer was not worried after papers left behind by the Cowboys were discovered by members of the New Mexico staff.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:36:17.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/cowboys-brian-schottenheimer-reveals-what-college-team-found-in-locker-room",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42876608.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-e091f014-096e-559f-825e-683060c0c1c2",
+        "title": "US military repositions key aircraft near Cuba",
+        "description": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/c316f4bb5ddf5720d7f4ecde242b3f6c?impolicy=wcms_watermark_news&cropH=1969&cropW=3500&xPos=0&yPos=182&width=862&height=485&imformat=generic",
         "categories": [
           "Top",
-          "U.S.",
-          "Sports"
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-2348ca1a-0243-5655-9a2f-cf8479b0e5ee",
+        "title": "El NiÑo-linked Rains Leave 101 Dead, Affect More Than 372,000 In Ecuador",
+        "description": "Ecuador, El Niño phenomenon, wreak havoc, nation",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-27T02:23:32.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2652238",
+        "imageUrl": "https://www.bernama.com/storage/photos/56e7ce4f775b6c9a91dd5550a9134bbd6b306a7d31c36-medium",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-4b606990-7ad8-53b6-bff2-f7a322573782",
+        "title": "Shipping audio-pack-qc v0.2.0 and @prfabr_slopcheck_bot v2: Zero-Dependency Checks for Audio and Copy",
+        "description": "Most release mistakes are boring. A master clips by half a decibel, a 16:9 YouTube thumbnail sneaks...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/ameobius/shipping-audio-pack-qc-v020-and-prfabrslopcheckbot-v2-zero-dependency-checks-for-audio-and-2enf",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9c27annkavhuo3nhwyv.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-d7a2bf17-3caf-5d9d-bce7-e47c5b275995",
+        "title": "Signup CAPTCHA Explained in Go (Recovery-Aware Public Form Acceptance)",
+        "description": "A developer-tools signup must not create an account merely because a CAPTCHA widget appeared in the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/calderhayes9638/signup-captcha-explained-in-go-recovery-aware-public-form-acceptance-3j6n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxo6795pq9x08leu77fr7.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f09fa112-3f82-5563-b8f7-cd68a45d4398",
+        "title": "My dashboard quoted $1.28 for a plan that costs $0.45",
+        "description": "Two catalogs held the same prices. One of them was wrong, and it was the one customers read. ...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:47.000Z",
+        "url": "https://dev.to/mamalubitlal/my-dashboard-quoted-128-for-a-plan-that-costs-045-2mhe",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj797aua948v0jv8gvwec.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-bd67a930-d204-54db-9eb7-76e9aa3d7cfd",
+        "title": "How to Set Up a WAF Review of HTTP/2 Downgrade Risks After Request Smuggling Findings",
+        "description": "A request smuggling finding calls for a review of how every proxy in your application path interprets...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:29.000Z",
+        "url": "https://dev.to/lialiago/how-to-set-up-a-waf-review-of-http2-downgrade-risks-after-request-smuggling-findings-2dhh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfgdbjaagvfuecqyg618.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-7a95729f-20b1-5392-8710-5a7c6537b917",
+        "title": "Review a Codex Navigation Change on a Static Site",
+        "description": "A pull request adds a Tools link to a documentation homepage. The label looks right in the diff, but...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:07.000Z",
+        "url": "https://dev.to/lingwei_zheng_297dc7de04d/review-a-codex-navigation-change-on-a-static-site-2aca",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fol96nywmws5a1npgtqq1.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-83d51ab8-1238-5520-a852-88b09326a20c",
+        "title": "A 90% Eval Gate Passed Every Bad Prompt: Pydantic's Zero-Tolerance CI Lesson",
+        "description": "Most teams adding evals to CI start with a pass-rate threshold. It feels reasonable: require 90% or...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:40.000Z",
+        "url": "https://dev.to/peng_zhou_502d2d972ff7418/a-90-eval-gate-passed-every-bad-prompt-pydantics-zero-tolerance-ci-lesson-1gi",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flfhqljgwgs0l9haetx8f.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-68291f40-fd7f-5f13-8a23-35788170a97f",
+        "title": "545 Akaunting title matches help find finance portals, not vulnerable .env writers",
+        "description": "Interpreting 545 Akaunting title matches and .env review requirements for CVE-2026-159176.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:29.000Z",
+        "url": "https://dev.to/bianliang/545-akaunting-title-matches-help-find-finance-portals-not-vulnerable-env-writers-3lfn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2z69tlwvxu06z9llmnpm.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-77e827d0-a123-5617-85d9-6cb5887c0fd6",
+        "title": "Roundelay: a balloon puzzle flown by your breath and your own recorded ghost",
+        "description": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:18.000Z",
+        "url": "https://dev.to/vincentt/roundelay-a-balloon-puzzle-flown-by-your-breath-and-your-own-recorded-ghost-571n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0dsb63mw3rzkcwv6ru7l.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-0fb5de2f-e039-5d42-87cc-6bbc7ceedaac",
+        "title": "Vybase Remote MCP and AI for Apps: Connect Cursor, Claude, and ChatGPT",
+        "description": "Vybase has two separate AI features. The Remote MCP Server lets a developer's AI client, such as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:13.000Z",
+        "url": "https://dev.to/vybase/vybase-remote-mcp-and-ai-for-apps-connect-cursor-claude-and-chatgpt-2joa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3dvk4ghec7c00k0aks21.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6f01fed8-e96e-52f6-a784-7a6af37d0d1a",
+        "title": "Why We Built 20 Browser-Only Calculators for Japanese Construction Estimates",
+        "description": "When you stand in a Japanese hardware store with a pile of blueprints, the question is rarely about...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:12.000Z",
+        "url": "https://dev.to/lee_anleey_f40d230a3da751/why-we-built-20-browser-only-calculators-for-japanese-construction-estimates-2aok",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0hf5uszmyhp1114fy5lp.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-a4451d99-f388-5c6f-af64-5cc8a0d5f9dc",
+        "title": "Why a one-character bug gets through a Codex diff review, traced with git and osFoundry",
+        "description": "A customer brings a kayak back exactly 15 minutes late. The shop's rule says the first 15 minutes are...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:17:55.000Z",
+        "url": "https://dev.to/bbt_c84feb0f535/why-a-one-character-bug-gets-through-a-codex-diff-review-traced-with-git-and-osfoundry-34b5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvq68m707z4sysmor9m06.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-183c2921-0665-5aa2-b4d1-697ad5687b16",
+        "title": "Your dictionary is a port, not a product",
+        "description": "I have been thinking about why lexical tools lose trust even when their word count grows. A product...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:11:12.000Z",
+        "url": "https://dev.to/danielenglish1996/your-dictionary-is-a-port-not-a-product-4hfk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flytrf3zxf8nom81qm2av.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
         ]
       }
     ],
     "U.S.": [
       {
-        "id": "currents-d897b71e-ab9b-5d86-8e79-6eddf266f730",
-        "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
-        "description": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-        "publisher": "CBS News",
-        "publisherDomain": "cbsnews.com",
-        "publishedAt": "2026-12-26T22:32:03.000Z",
-        "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa",
-        "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
+        "id": "currents-304c5936-ed52-56e6-a31b-6732694020d6",
+        "title": "WAF Before vs After HTTP/2 Downgrade: Choosing the Boundary You Can Verify",
+        "description": "A request smuggling finding changes the question a security owner should ask about WAF placement....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:30.000Z",
+        "url": "https://dev.to/_eb0609572b9efcf27472066/waf-before-vs-after-http2-downgrade-choosing-the-boundary-you-can-verify-3c2i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjlesnsdyoh231jf9x92j.png",
         "categories": [
           "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-329d795b-e0f2-565f-a69a-90bbde5ebf9c",
-        "title": "King drives right past Andrew's home but swerves face-to-face meeting",
-        "description": "The apparent snub served to underline how low the former Duke of York's reputation has sunk over his links to paedophile financier Jeffrey Epstein.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:49:21.000Z",
-        "url": "https://www.dailymail.com/news/royals/article-16395323/King-drives-past-Andrews-home.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/21/113290373-0-image-m-21_1798322394978.jpg",
-        "categories": [
-          "Top",
-          "World",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-804209cf-72ff-571d-a171-b24b24d43be8",
-        "title": "‘Star Trek’ icon William Shatner says he was broke and homeless after show’s cancellation",
-        "description": "After Star Trek was canceled in 1969, actor William Shatner was broke, divorced, and living in a truck, unable to cash a $15 check.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-26T22:55:03.000Z",
-        "url": "https://pagesix.com/2026/12/26/entertainment/star-trek-icon-william-shatner-says-he-was-broke-and-homeless-after-shows-cancellation",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153109833.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-4b606990-7ad8-53b6-bff2-f7a322573782",
+        "title": "Shipping audio-pack-qc v0.2.0 and @prfabr_slopcheck_bot v2: Zero-Dependency Checks for Audio and Copy",
+        "description": "Most release mistakes are boring. A master clips by half a decibel, a 16:9 YouTube thumbnail sneaks...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/ameobius/shipping-audio-pack-qc-v020-and-prfabrslopcheckbot-v2-zero-dependency-checks-for-audio-and-2enf",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9c27annkavhuo3nhwyv.png",
         "categories": [
           "Top",
-          "World",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-a189309f-c99c-5957-9cae-cae3ca157b00",
-        "title": "Goodbye Boeing 747 & 767: Paris Charles de Gaulle To Ban Its Noisiest Jets Completely In 6 Years",
-        "description": "Some older 747s and 767s could be shut out by 2033, with cargo airlines likely to feel the biggest impact.",
-        "publisher": "Simpleflying",
-        "publisherDomain": "simpleflying.com",
-        "publishedAt": "2026-12-26T22:53:08.000Z",
-        "url": "https://simpleflying.com/paris-charles-de-gaulle-ban-noisiest-jets-completely-6-years",
-        "imageUrl": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/n835mh_at_str_cropped.jpg?w=1600&h=900&fit=crop",
+        "id": "currents-d7a2bf17-3caf-5d9d-bce7-e47c5b275995",
+        "title": "Signup CAPTCHA Explained in Go (Recovery-Aware Public Form Acceptance)",
+        "description": "A developer-tools signup must not create an account merely because a CAPTCHA widget appeared in the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/calderhayes9638/signup-captcha-explained-in-go-recovery-aware-public-form-acceptance-3j6n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxo6795pq9x08leu77fr7.png",
         "categories": [
           "Top",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-a05f8871-f00c-55d9-a910-711a29b2177d",
-        "title": "Knicks appear primed to get much-needed Landry Shamet boost",
-        "description": "The Knicks will probably get a winning boost to their rotation.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:52:39.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/knicks-are-primed-to-get-a-needed-landry-shamet-boost",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42877497.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-f09fa112-3f82-5563-b8f7-cd68a45d4398",
+        "title": "My dashboard quoted $1.28 for a plan that costs $0.45",
+        "description": "Two catalogs held the same prices. One of them was wrong, and it was the one customers read. ...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:47.000Z",
+        "url": "https://dev.to/mamalubitlal/my-dashboard-quoted-128-for-a-plan-that-costs-045-2mhe",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj797aua948v0jv8gvwec.png",
         "categories": [
           "Top",
-          "World",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-354b92b7-9ecf-5891-9818-4514b1b726d1",
-        "title": "Patriots injury report: TreVeyon Henderson ruled out, Christian Gonzalez questionable ahead of Jets game",
-        "description": "TreVeyon Henderson won't yet return, and a trio of Patriots were ruled questionable — including Christian Gonzalez — ahead of Sunday's game.",
-        "publisher": "Boston",
-        "publisherDomain": "boston.com",
-        "publishedAt": "2026-12-26T22:47:39.000Z",
-        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/26/patriots-jets-week-16-injury-report",
-        "imageUrl": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/JVROLCGS4TKGWUSCFFQR4T462I-6b303e7eeb258-768x432.jpg",
+        "id": "currents-bd67a930-d204-54db-9eb7-76e9aa3d7cfd",
+        "title": "How to Set Up a WAF Review of HTTP/2 Downgrade Risks After Request Smuggling Findings",
+        "description": "A request smuggling finding calls for a review of how every proxy in your application path interprets...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:29.000Z",
+        "url": "https://dev.to/lialiago/how-to-set-up-a-waf-review-of-http2-downgrade-risks-after-request-smuggling-findings-2dhh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfgdbjaagvfuecqyg618.png",
         "categories": [
-          "Sports",
           "Top",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-a2cf1967-6ee9-57a8-8a12-a25c55ffaccd",
-        "title": "Suffolk County braces for more coastal flooding ahead of Nor'easter",
-        "description": "As residents continue recovering from a Christmas Eve storm that caused significant beach erosion and coastal flooding, Suffolk County officials are warning of the next storm that could bring additional flooding to vulnerable areas",
-        "publisher": "Abc7ny",
-        "publisherDomain": "abc7ny.com",
-        "publishedAt": "2026-12-26T22:45:33.000Z",
-        "url": "https://abc7ny.com/post/suffolk-county-braces-more-coastal-flooding-ahead-noreaster/20198152",
-        "imageUrl": "https://cdn.abcotvs.com/dip/images/20198144_122626-wabc-suffolk-county-prepares-img.jpg?w=1600",
+        "id": "currents-7a95729f-20b1-5392-8710-5a7c6537b917",
+        "title": "Review a Codex Navigation Change on a Static Site",
+        "description": "A pull request adds a Tools link to a documentation homepage. The label looks right in the diff, but...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:07.000Z",
+        "url": "https://dev.to/lingwei_zheng_297dc7de04d/review-a-codex-navigation-change-on-a-static-site-2aca",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fol96nywmws5a1npgtqq1.jpg",
         "categories": [
           "Top",
-          "World",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-791a11f6-39b5-51d8-a071-51fa5273a18c",
-        "title": "Celtics surge, Lakers and Knicks fall in Post’s NBA Power Rankings",
-        "description": "Each week, the California Post will power rank the NBA’s 30 teams. Records are as of Saturday morning: 1. Boston Celtics (23-8) Boston Celtics forward Jayson Tatum reacts after a three point basket…",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:45:22.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/celtics-lakers-knicks-post-nba-rankings",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-bnlw8pejr-1798321937329.jpg?quality=75&strip=all&1798303954&w=1200",
+        "id": "currents-83d51ab8-1238-5520-a852-88b09326a20c",
+        "title": "A 90% Eval Gate Passed Every Bad Prompt: Pydantic's Zero-Tolerance CI Lesson",
+        "description": "Most teams adding evals to CI start with a pass-rate threshold. It feels reasonable: require 90% or...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:40.000Z",
+        "url": "https://dev.to/peng_zhou_502d2d972ff7418/a-90-eval-gate-passed-every-bad-prompt-pydantics-zero-tolerance-ci-lesson-1gi",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flfhqljgwgs0l9haetx8f.png",
         "categories": [
-          "Sports",
           "Top",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-22653856-dc89-5d0b-88f2-27b70fc9ab86",
-        "title": "Philly shined in 2026. Mostly. Here are the winners and losers.",
-        "description": "The 250th, the World Cup, the Vatican, and a whole lot more in a huge Philly year.",
-        "publisher": "Inquirer",
-        "publisherDomain": "inquirer.com",
-        "publishedAt": "2026-12-26T22:43:42.000Z",
-        "url": "https://www.inquirer.com/news/winners-and-losers-2026-20261226.html",
-        "imageUrl": "https://www.inquirer.com/resizer/v2/35EB4IVUAJBQJMMD2A432NDBYM.JPG?auth=7ac02ca435c90b87463b8e3bfb4ced28f7dee6914b11efbc67e74cf60b2f8093&focal=1273,1161&width=760&height=507",
+        "id": "currents-68291f40-fd7f-5f13-8a23-35788170a97f",
+        "title": "545 Akaunting title matches help find finance portals, not vulnerable .env writers",
+        "description": "Interpreting 545 Akaunting title matches and .env review requirements for CVE-2026-159176.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:29.000Z",
+        "url": "https://dev.to/bianliang/545-akaunting-title-matches-help-find-finance-portals-not-vulnerable-env-writers-3lfn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2z69tlwvxu06z9llmnpm.png",
         "categories": [
           "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-36419f65-42cd-58d0-a05f-b764ceb277d7",
-        "title": "A 16-year-old has died after being injured in an East Falls accidental shooting",
-        "description": "The 16-year-old boy, identified as Noah Fowler, died about 4 a.m. Friday, according to police.",
-        "publisher": "Inquirer",
-        "publisherDomain": "inquirer.com",
-        "publishedAt": "2026-12-26T22:43:42.000Z",
-        "url": "https://www.inquirer.com/news/philadelphia/east-falls-philadelphia-shooting-police-20261226.html",
-        "imageUrl": "https://www.inquirer.com/resizer/v2/GQPXRS5NRHPOLBTGQO6YEZU2RI.jpg?auth=a4aea26b35b19aa5f45d1ceec9e3038f19f2949b8b6f8a1b1b7e23bf674119f2&width=760&height=507&smart=true",
-        "categories": [
-          "Top",
-          "World",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-d83ce5c0-c9ef-5540-9992-dcbbc5199d29",
-        "title": "Jacob Elordi, Lewis Hamilton Just Reached a Major Kardashian-Jenner Boyfriend Milestone",
-        "description": "Jacob Elordi and Lewis Hamilton joined in on a sweet Kardashian-Jenner family tradition amid their respective romances with Kendall Jenner and Kim Kardashian.",
-        "publisher": "E! News",
-        "publisherDomain": "eonline.com",
-        "publishedAt": "2026-12-26T22:39:10.000Z",
-        "url": "https://www.eonline.com/news/1439108/jacob-elordi-lewis-hamilton-join-kardashian-gingerbread-house-tradition",
-        "imageUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/52e888bd-a111-4028-b5f2-181cebe847ad_1798323671.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "id": "currents-77e827d0-a123-5617-85d9-6cb5887c0fd6",
+        "title": "Roundelay: a balloon puzzle flown by your breath and your own recorded ghost",
+        "description": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:18.000Z",
+        "url": "https://dev.to/vincentt/roundelay-a-balloon-puzzle-flown-by-your-breath-and-your-own-recorded-ghost-571n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0dsb63mw3rzkcwv6ru7l.jpg",
         "categories": [
           "Top",
-          "U.S.",
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-51cda6f7-77b9-5ab6-b632-809c1503a1e8",
-        "title": "Epic 10 feet of snow could fall on California's Sierra as big storms pound state",
-        "description": "California is being hit by a wide array of powerful winter storms, blanketing the mountains with snowfall and bringing a risk of flooding to the coast and valleys.",
-        "publisher": "Latimes",
-        "publisherDomain": "latimes.com",
-        "publishedAt": "2026-12-26T22:38:33.000Z",
-        "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms",
-        "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/df551e1/2147483647/strip/true/crop/4500x2363+0+292/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F8f%2Fb0%2F588a62044db8a5943f12847bfede%2F1277206-me-mammoth-lakes-dangerous-onslaught-snow-26-gmf.jpg",
-        "categories": [
-          "Top",
+          "Technology",
+          "Science",
           "U.S."
         ]
       },
       {
-        "id": "currents-51951919-7d55-5b21-a5eb-3151d9d50d0f",
-        "title": "Windows to finally get real NVMe support",
-        "description": "So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface…",
-        "publisher": "Osnews",
-        "publisherDomain": "osnews.com",
-        "publishedAt": "2026-12-26T22:38:20.000Z",
-        "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support",
-        "imageUrl": "https://www.osnews.com/wp-content/uploads/osnews-share-1200x630.png",
+        "id": "currents-0fb5de2f-e039-5d42-87cc-6bbc7ceedaac",
+        "title": "Vybase Remote MCP and AI for Apps: Connect Cursor, Claude, and ChatGPT",
+        "description": "Vybase has two separate AI features. The Remote MCP Server lets a developer's AI client, such as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:13.000Z",
+        "url": "https://dev.to/vybase/vybase-remote-mcp-and-ai-for-apps-connect-cursor-claude-and-chatgpt-2joa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3dvk4ghec7c00k0aks21.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6f01fed8-e96e-52f6-a784-7a6af37d0d1a",
+        "title": "Why We Built 20 Browser-Only Calculators for Japanese Construction Estimates",
+        "description": "When you stand in a Japanese hardware store with a pile of blueprints, the question is rarely about...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:12.000Z",
+        "url": "https://dev.to/lee_anleey_f40d230a3da751/why-we-built-20-browser-only-calculators-for-japanese-construction-estimates-2aok",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0hf5uszmyhp1114fy5lp.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-a4451d99-f388-5c6f-af64-5cc8a0d5f9dc",
+        "title": "Why a one-character bug gets through a Codex diff review, traced with git and osFoundry",
+        "description": "A customer brings a kayak back exactly 15 minutes late. The shop's rule says the first 15 minutes are...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:17:55.000Z",
+        "url": "https://dev.to/bbt_c84feb0f535/why-a-one-character-bug-gets-through-a-codex-diff-review-traced-with-git-and-osfoundry-34b5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvq68m707z4sysmor9m06.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-183c2921-0665-5aa2-b4d1-697ad5687b16",
+        "title": "Your dictionary is a port, not a product",
+        "description": "I have been thinking about why lexical tools lose trust even when their word count grows. A product...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:11:12.000Z",
+        "url": "https://dev.to/danielenglish1996/your-dictionary-is-a-port-not-a-product-4hfk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flytrf3zxf8nom81qm2av.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-77044c14-266c-5ec1-822c-823a7f8dde4e",
+        "title": "The Visitor Never Said \"Red Star\" and Still Got the Umbrella",
+        "description": "This is a submission for the Sentry Agent Tracing Challenge. A simulated visitor asks my...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:36.000Z",
+        "url": "https://dev.to/luan-sudo/the-visitor-never-said-red-star-and-still-got-the-umbrella-15ck",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FBuildwithLuan%2FEchoKit%2Fbf052d363e26f81fadeb5e5aa096245ec6c514d8%2Fmedia%2Fcover.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-0ef1a458-fc16-5db6-ad41-ba18d0e1652c",
+        "title": "Reconciling Stripe Payouts Against Bank Deposits with Python: Fees, Refunds and Timing Gaps",
+        "description": "An online store's Stripe balance and its bank account rarely tell the same story on the same day....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:35.000Z",
+        "url": "https://dev.to/jessdevtools/reconciling-stripe-payouts-against-bank-deposits-with-python-fees-refunds-and-timing-gaps-19j6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3lbyf02q882geipix2qs.png",
         "categories": [
           "Top",
           "U.S.",
@@ -440,278 +498,87 @@
         ]
       },
       {
-        "id": "currents-96376ae8-a24c-5f86-a833-88d5f9209236",
-        "title": "IDF targets Hezbollah military chief in major strike near Beirut",
-        "description": "Hezbollah Chief of Staff Bilal Abu Issa was struck in a hideout in Mount Lebanon in order to prevent an “immediate threat,” the IDF announced in a post on X.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:36:59.000Z",
-        "url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153105061.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-d4168588-170d-56c3-a20f-5740413da0ea",
+        "title": "Excel #SPILL! Error: 7 Causes and the Fix for Each (FILTER, UNIQUE, VLOOKUP)",
+        "description": "A planner typed =UNIQUE(Orders[Customer]) in an empty column and pressed Enter. Instead of a list she...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:27.000Z",
+        "url": "https://dev.to/worktoolkitlab/excel-spill-error-7-causes-and-the-fix-for-each-filter-unique-vlookup-joc",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqjemmo9csxzb1eoh32w9.png",
         "categories": [
           "Top",
           "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-330f2620-8c24-53e2-b40a-2b783fe4f8fc",
-        "title": "Brian Schottenheimer reveals what college team really found amid Cowboys game plan drama",
-        "description": "Brian Schottenheimer was not worried after papers left behind by the Cowboys were discovered by members of the New Mexico staff.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:36:17.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/cowboys-brian-schottenheimer-reveals-what-college-team-found-in-locker-room",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42876608.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-55aa81f1-ccb8-5b4c-a8f9-01cb5b905f22",
-        "title": "Cristiano Ronaldo outscores Lionel Messi in 2026 club goals, but remains far behind Ivan Toney",
-        "description": "Cristiano Ronaldo and Lionel Messi ended 2026 with trophies and plenty of goals, but neither is anywhere near the top of this list.",
-        "publisher": "Worldsoccertalk",
-        "publisherDomain": "worldsoccertalk.com",
-        "publishedAt": "2026-12-26T22:34:00.000Z",
-        "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-outscores-lionel-messi-in-2026-club-goals-but-remains-far-behind-ivan-toney",
-        "imageUrl": "https://media.worldsoccertalk.com/wp-content/uploads/sites/6/2026/12/26164212/messi-ronaldo-toney-1200x740.webp",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Sports"
+          "Technology",
+          "Science"
         ]
       }
     ],
     "World": [
       {
-        "id": "currents-f0170446-a89c-563b-bf0b-a698e119f0c6",
-        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-        "description": "Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat",
-        "publisher": "The Guardian",
-        "publisherDomain": "theguardian.com",
-        "publishedAt": "2026-12-26T22:47:40.000Z",
-        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-        "imageUrl": "https://i.guim.co.uk/img/media/7d4bb749a36c3eadee8981e4f3fef19c58a7968e/610_0_3052_2441/master/3052.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a7c6693e56336063358894a47be65631",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-d897b71e-ab9b-5d86-8e79-6eddf266f730",
-        "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
-        "description": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-        "publisher": "CBS News",
-        "publisherDomain": "cbsnews.com",
-        "publishedAt": "2026-12-26T22:32:03.000Z",
-        "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa",
-        "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
-        "categories": [
-          "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-329d795b-e0f2-565f-a69a-90bbde5ebf9c",
-        "title": "King drives right past Andrew's home but swerves face-to-face meeting",
-        "description": "The apparent snub served to underline how low the former Duke of York's reputation has sunk over his links to paedophile financier Jeffrey Epstein.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:49:21.000Z",
-        "url": "https://www.dailymail.com/news/royals/article-16395323/King-drives-past-Andrews-home.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/21/113290373-0-image-m-21_1798322394978.jpg",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-0466b63b-c3ab-5870-bdb2-10539350f108",
-        "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-        "description": "PM Gadi Eisenkot warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder”.",
-        "publisher": "Theage",
-        "publisherDomain": "theage.com.au",
-        "publishedAt": "2026-12-26T22:48:45.000Z",
-        "url": "https://www.theage.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html",
-        "imageUrl": "https://static.ffx.io/images/$zoom_0.18856837606837606%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/8f723cc6fff80fa2c86877b59f0e946e4ee44f68",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-804209cf-72ff-571d-a171-b24b24d43be8",
-        "title": "‘Star Trek’ icon William Shatner says he was broke and homeless after show’s cancellation",
-        "description": "After Star Trek was canceled in 1969, actor William Shatner was broke, divorced, and living in a truck, unable to cash a $15 check.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-26T22:55:03.000Z",
-        "url": "https://pagesix.com/2026/12/26/entertainment/star-trek-icon-william-shatner-says-he-was-broke-and-homeless-after-shows-cancellation",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153109833.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a05f8871-f00c-55d9-a910-711a29b2177d",
-        "title": "Knicks appear primed to get much-needed Landry Shamet boost",
-        "description": "The Knicks will probably get a winning boost to their rotation.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:52:39.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/knicks-are-primed-to-get-a-needed-landry-shamet-boost",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42877497.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-a2cf1967-6ee9-57a8-8a12-a25c55ffaccd",
-        "title": "Suffolk County braces for more coastal flooding ahead of Nor'easter",
-        "description": "As residents continue recovering from a Christmas Eve storm that caused significant beach erosion and coastal flooding, Suffolk County officials are warning of the next storm that could bring additional flooding to vulnerable areas",
-        "publisher": "Abc7ny",
-        "publisherDomain": "abc7ny.com",
-        "publishedAt": "2026-12-26T22:45:33.000Z",
-        "url": "https://abc7ny.com/post/suffolk-county-braces-more-coastal-flooding-ahead-noreaster/20198152",
-        "imageUrl": "https://cdn.abcotvs.com/dip/images/20198144_122626-wabc-suffolk-county-prepares-img.jpg?w=1600",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-543238d8-8831-5042-87c5-91d22566881a",
-        "title": "Selling status, prestige and comfort: The psychology behind your loyalty to an airline",
-        "description": "Loyalty programs that offer passengers perks like priority boarding and free upgrades are now big contributors to airline profits.",
-        "publisher": "Theage",
-        "publisherDomain": "theage.com.au",
-        "publishedAt": "2026-12-26T22:45:28.000Z",
-        "url": "https://www.theage.com.au/business/companies/selling-status-prestige-and-comfort-the-psychology-behind-your-loyalty-to-an-airline-20261227-p61elg.html",
-        "imageUrl": "https://static.ffx.io/images/$zoom_2.118%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/79df3ec953c7bd984a20a15ce10e27e3d75df80b45e1d5b54d6e4041538bde8b",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-5b1b6b0f-d2db-5958-a274-61d9bbe3f802",
-        "title": "From digital media to animation: Key tools for winning cognitive warfare",
-        "description": "Elena Ponomareva, Doctor of Political Science, Professor at the Moscow State Institute of International Relations (MGIMO), spoke about the tools and mechanisms defining the current stage of cognitive warfare in the latest episode of BelTA’s V Teme [On Point] project.",
-        "publisher": "Belta",
-        "publisherDomain": "eng.belta.by",
-        "publishedAt": "2026-12-26T22:44:38.000Z",
-        "url": "https://eng.belta.by/society/view/from-digital-media-to-animation-key-tools-for-winning-cognitive-warfare-191091-2026",
-        "imageUrl": "https://eng.belta.by/images/storage/news/with_archive/2026/000022_1798309967_191091_big.jpg",
-        "categories": [
-          "Top",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-22653856-dc89-5d0b-88f2-27b70fc9ab86",
-        "title": "Philly shined in 2026. Mostly. Here are the winners and losers.",
-        "description": "The 250th, the World Cup, the Vatican, and a whole lot more in a huge Philly year.",
+        "id": "currents-adc4b54f-40a1-5187-b5da-b296c3223054",
+        "title": "PSALM urged to factor in BARMM stake in Mindanao hydros",
+        "description": "CAGAYAN DE ORO CITY — A Moro advocacy group has warned the Power Sector Assets and Liabilities Management (PSALM) Corp. against proceeding with the rehabilitation of the Agus-Pulangi Hydropower Complex without first recognizing the Bangsamoro government’s co-management rights and revenue share over ...",
         "publisher": "Inquirer",
-        "publisherDomain": "inquirer.com",
-        "publishedAt": "2026-12-26T22:43:42.000Z",
-        "url": "https://www.inquirer.com/news/winners-and-losers-2026-20261226.html",
-        "imageUrl": "https://www.inquirer.com/resizer/v2/35EB4IVUAJBQJMMD2A432NDBYM.JPG?auth=7ac02ca435c90b87463b8e3bfb4ced28f7dee6914b11efbc67e74cf60b2f8093&focal=1273,1161&width=760&height=507",
-        "categories": [
-          "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-36419f65-42cd-58d0-a05f-b764ceb277d7",
-        "title": "A 16-year-old has died after being injured in an East Falls accidental shooting",
-        "description": "The 16-year-old boy, identified as Noah Fowler, died about 4 a.m. Friday, according to police.",
-        "publisher": "Inquirer",
-        "publisherDomain": "inquirer.com",
-        "publishedAt": "2026-12-26T22:43:42.000Z",
-        "url": "https://www.inquirer.com/news/philadelphia/east-falls-philadelphia-shooting-police-20261226.html",
-        "imageUrl": "https://www.inquirer.com/resizer/v2/GQPXRS5NRHPOLBTGQO6YEZU2RI.jpg?auth=a4aea26b35b19aa5f45d1ceec9e3038f19f2949b8b6f8a1b1b7e23bf674119f2&width=760&height=507&smart=true",
-        "categories": [
-          "Top",
-          "World",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-96376ae8-a24c-5f86-a833-88d5f9209236",
-        "title": "IDF targets Hezbollah military chief in major strike near Beirut",
-        "description": "Hezbollah Chief of Staff Bilal Abu Issa was struck in a hideout in Mount Lebanon in order to prevent an “immediate threat,” the IDF announced in a post on X.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:36:59.000Z",
-        "url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153105061.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "U.S.",
-          "World"
-        ]
-      },
-      {
-        "id": "currents-1192e809-a3f3-5de2-bcb0-d785191e9e9a",
-        "title": "Olly Murs details mum's sadness over his bitter split with twin brother",
-        "description": "Olly Murs bitterly fell out with his twin brother, Ben, when he did not attend his wedding and pulled out of his best man duties in order to compete on The X Factor",
-        "publisher": "Mirror",
-        "publisherDomain": "mirror.co.uk",
-        "publishedAt": "2026-12-26T22:50:36.000Z",
-        "url": "https://www.mirror.co.uk/3am/celebrity-news/olly-murs-details-mums-sadness-38015147",
+        "publisherDomain": "newsinfo.inquirer.net",
+        "publishedAt": "2026-12-27T02:12:00.000Z",
+        "url": "https://newsinfo.inquirer.net/2364016/psalm-urged-to-factor-in-barmm-stake-in-mindanao-hydros",
         "categories": [
           "Top",
           "World"
         ]
       },
       {
-        "id": "currents-6d3192e5-f0d3-5426-a7e8-4799ac0c5b67",
-        "title": "What to do with your real Christmas tree now that the holiday is over",
-        "description": "Wondering how to dispose of your Christmas tree after the holidays? Here's what to know about recycling and disposal options.",
-        "publisher": "Wltx",
-        "publisherDomain": "wltx.com",
-        "publishedAt": "2026-12-26T22:37:45.000Z",
-        "url": "https://www.wltx.com/article/news/nation-world/christmas-tree-disposal-recycling-what-to-do/507-595a45f0-a8e9-4213-af5b-a6885124f0e8",
+        "id": "currents-2348ca1a-0243-5655-9a2f-cf8479b0e5ee",
+        "title": "El NiÑo-linked Rains Leave 101 Dead, Affect More Than 372,000 In Ecuador",
+        "description": "Ecuador, El Niño phenomenon, wreak havoc, nation",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-27T02:23:32.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2652238",
+        "imageUrl": "https://www.bernama.com/storage/photos/56e7ce4f775b6c9a91dd5550a9134bbd6b306a7d31c36-medium",
         "categories": [
           "Top",
-          "U.S.",
           "World"
         ]
       },
       {
-        "id": "currents-1a6dee81-e51b-5c26-bee4-98d87b15458b",
-        "title": "Vehicle fire closes 2 left lanes of I-77 South near I-26 in Lexington County",
-        "description": "The two left southbound lanes are closed, according to SCDOT.",
-        "publisher": "Wltx",
-        "publisherDomain": "wltx.com",
-        "publishedAt": "2026-12-26T22:35:23.000Z",
-        "url": "https://www.wltx.com/article/news/local/vehicle-fire-closes-2-left-lanes-i77-south-i26-lexington-county/101-75740675-e551-4a26-ad33-aadce94da0c3",
+        "id": "currents-84837b59-abe8-5277-ba0c-bb6391c83852",
+        "title": "Taxi overturns after crashing into minibus changing lane in Marina South",
+        "description": "Drivers of a taxi and private-hire car were taken to hospital after a three-vehicle accident in Marina South on Boxing Day (Dec 26).The incident, which involved a minibus, a taxi and a private-hire car, happened at about 12.30pm along Marina Coastal Drive towards Central Boulevard.Dashcam footage of...",
+        "publisher": "Asiaone",
+        "publisherDomain": "asiaone.com",
+        "publishedAt": "2026-12-27T02:15:28.000Z",
+        "url": "https://www.asiaone.com/singapore/marina-south-accident-taxi-overturns-minibus-lane-change",
+        "imageUrl": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/Marina%20South%20accident%20taxi%20overturns%20minibus%20lane%20change.png?itok=qoV7gKq8",
         "categories": [
           "Top",
-          "U.S.",
           "World"
         ]
       },
       {
-        "id": "currents-faeead75-9e6d-56be-a1b4-75146fb5b457",
-        "title": "Australia vs NZ third Test LIVE: Sunny skies over the MCG as Smith, Green chase runs on day two",
-        "description": "Yet again, Pat Cummins’ men find themselves in early strife with the willow and, yet again, much is left to superstar batsman Steve Smith. Follow all the action of day two of the Boxing Day Test.",
-        "publisher": "Theage",
-        "publisherDomain": "theage.com.au",
-        "publishedAt": "2026-12-26T22:53:03.000Z",
-        "url": "https://www.theage.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html",
-        "imageUrl": "https://static.ffx.io/images/$zoom_0.2566650508967523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/ea51166e863950b0831237b4a23bf983693c9f67",
+        "id": "currents-33d66c2c-f169-5101-860c-3165d3da747e",
+        "title": "Floods Worsen In Terengganu And Pahang As Evacuees Rise",
+        "description": "floods, worsened, Pahang, Terengganu, JPS, JKM, P",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-27T02:23:30.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2652248",
+        "imageUrl": "https://www.bernama.com/storage/photos/bbed17882b604c7d2505eb29a51f231b67a0d08bc40d6-medium",
+        "categories": [
+          "Top",
+          "World"
+        ]
+      },
+      {
+        "id": "currents-08fd384e-4608-51af-a15e-58cdf5bf2077",
+        "title": "Top News Headlines In Indonesia, Philippines & Thailand : Dec 27, 2026",
+        "description": "news, ASEA, headline",
+        "publisher": "Bernama",
+        "publisherDomain": "bernama.com",
+        "publishedAt": "2026-12-27T02:23:31.000Z",
+        "url": "https://www.bernama.com/en/news.php?id=2652241",
+        "imageUrl": "https://www.bernama.com/storage/photos/64d3894d819c6540ca0baa1d1a47799b69d1c3775dc42-medium",
         "categories": [
           "Top",
           "World"
@@ -720,219 +587,220 @@
     ],
     "Business": [
       {
-        "id": "currents-b274c803-94bf-5f26-b318-b03bbc09e7d4",
-        "title": "Chilean court orders extension of shutdown at Anglo American's copper mine",
-        "description": "Dec 26 - A Chilean environmental court ordered on Saturday an extension of the shutdown of Anglo American's Los Bronces copper mine until January ...",
-        "publisher": "Marketscreener",
-        "publisherDomain": "marketscreener.com",
-        "publishedAt": "2026-12-26T22:18:40.000Z",
-        "url": "https://www.marketscreener.com/news/chilean-court-orders-extension-of-shutdown-at-anglo-american-s-copper-mine-ce7959dbdc89f324",
+        "id": "currents-e091f014-096e-559f-825e-683060c0c1c2",
+        "title": "US military repositions key aircraft near Cuba",
+        "description": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/c316f4bb5ddf5720d7f4ecde242b3f6c?impolicy=wcms_watermark_news&cropH=1969&cropW=3500&xPos=0&yPos=182&width=862&height=485&imformat=generic",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-0047bec5-8102-5701-9935-8c0b1a317800",
-        "title": "Coinbase hit by Christmas Day hack via deposit bug By Investing.com",
-        "description": "Coinbase hit by Christmas Day hack via deposit bug",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-26T22:21:26.000Z",
-        "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
-        "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEH87078_L.jpg",
+        "id": "currents-a355b53b-727c-5430-ba74-be29b9199c41",
+        "title": "JEFF PRESTRIDGE: How I'm building a war chest for financial Armageddon",
+        "description": "I'm looking forward to New Year: I will dance the night away with friends at a Gala Ball in a luxury hotel just outside Windsor, Berkshire.",
+        "publisher": "Thisismoney",
+        "publisherDomain": "thisismoney.co.uk",
+        "publishedAt": "2026-12-27T01:01:02.000Z",
+        "url": "https://www.thisismoney.co.uk/money/savemoneymakemoney/article-16386525/JEFF-PRESTRIDGE-Im-building-war-chest-case-financial-Armageddon-Heres-how.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/21/21/112952847-0-image-m-9_1797888106752.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-ad8632c0-a97d-594d-b2cf-fb0856a39366",
-        "title": "Middle East LNG shipping recovers to 50% of precrisis level",
-        "description": "Qatar production site ramps up supplies as carriers transit Strait of Hormuz",
+        "id": "currents-40a67acf-020f-5626-a990-851ebdfb1006",
+        "title": "Samsung Display to unveil world's fastest OLED monitor panel at CES 2027 - The Korea Times",
+        "description": "Samsung Display said Sunday it will showcase a new lineup of quantum dot organic light-emitting diode (QD-OLED) panels at CES 2027, the world's lar...",
+        "publisher": "Co",
+        "publisherDomain": "koreatimes.co.kr",
+        "publishedAt": "2026-12-27T01:27:03.000Z",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261227/samsung-display-to-unveil-worlds-fastest-oled-monitor-panel-at-ces-2027",
+        "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/27/73d41877-715d-4271-9ec5-7c00c60fd9a3.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-da83f182-ef04-551f-a66a-be0ca8e76e2d",
+        "title": "China’s push to build its own AI chip supply chain faces a critical test in 2028",
+        "description": "The performance gap with US chips is expected to widen over the next two years Read more at The Business Times.",
+        "publisher": "Com",
+        "publisherDomain": "businesstimes.com.sg",
+        "publishedAt": "2026-12-27T01:27:01.000Z",
+        "url": "https://www.businesstimes.com.sg/international/global/chinas-push-build-its-own-ai-chip-supply-chain-faces-critical-test-2028",
+        "imageUrl": "https://cassette.sphdigital.com.sg/image/businesstimes/e1e1a19d59f5dcd507f6339772e95f9445a3f2092ada30ae1d83536bc6f048b1?t=og&f=webp&w=240",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-1b16de3e-8f29-5c10-9b3e-c945850104b1",
+        "title": "The niche publications taking back control of video game journalism",
+        "description": "A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/d11ddfdc37c027ae308626c25cfe00d4?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=44&width=862&height=485&imformat=generic",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-9ab90dfa-890f-5a60-bd9d-08f9926aef3f",
+        "title": "Boxing Day break-ins leave two Canberra schools extensively damaged",
+        "description": "ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/d5762a1e834698988ed1c4bdb37c2361?impolicy=wcms_watermark_news&cropH=1701&cropW=3024&xPos=0&yPos=1166&width=862&height=485&imformat=generic",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-9c6fa889-0734-5333-b30b-7edfa8eb5cb9",
+        "title": "Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games",
+        "description": "Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/8181161eab2592ade17694a2c537163a?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-b367de01-266c-522d-bb98-4d32981131fa",
+        "title": "Female rangers' unrivalled knowledge playing key role in feral pig fight",
+        "description": "Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_watermark_news&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485&imformat=generic",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-cb5bca4f-fc81-5a49-8df4-78f38b1e53f0",
+        "title": "What Darwin's deeply rooted love for its banyan trees can teach us about survival",
+        "description": "Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.",
+        "publisher": "Net",
+        "publisherDomain": "abc.net.au",
+        "publishedAt": "2026-12-27T01:27:51.000Z",
+        "url": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/d559ee91e0eaf449664469b128a85d9d?impolicy=wcms_watermark_news&cropH=1152&cropW=2048&xPos=0&yPos=144&width=862&height=485&imformat=generic",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-532098db-43df-5f48-99ec-d8792fc0edd7",
+        "title": "Shares I predict will grow your wealth in 2027, by expert Joanne Hart",
+        "description": "Investors need to be prepared for a bumpy 2027, but these share tips should deliver even in difficult circumstances. From an overlooked mining company to a cancer treatment firm,",
+        "publisher": "Thisismoney",
+        "publisherDomain": "thisismoney.co.uk",
+        "publishedAt": "2026-12-27T01:00:56.000Z",
+        "url": "https://www.thisismoney.co.uk/money/investing/article-16389201/share-tips-readers-richer-two-decades-head-new-year-five-resilient-stocks-boost-wealth-2027-bumpy-year-Midas-shares-expert-JOANNE-HART.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/19/113289479-0-image-a-27_1798314384914.jpg",
+        "categories": [
+          "Top",
+          "Business"
+        ]
+      },
+      {
+        "id": "currents-a99fe32a-86fc-500b-bcab-bbe555dac62b",
+        "title": "Footloose in north Bali: Taking the less-traveled path",
+        "description": "Get away from the island's tourist-choked southern beaches and crowded towns",
         "publisher": "Nikkei",
         "publisherDomain": "asia.nikkei.com",
-        "publishedAt": "2026-12-26T22:24:54.000Z",
-        "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
-        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F9%2F5%2F6%2F13676595-1-eng-GB%2F709bb7192167-20261226N-oil-tanker.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+        "publishedAt": "2026-12-27T00:56:28.000Z",
+        "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path",
+        "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F6%2F3%2F4%2F13534362-2-eng-GB%2F7e6b7b969bdb-The-coastline-of-north-western-Bali-credit-Ian-Neuabuerjpg.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-088d5120-3b11-5140-86f0-bc639337613d",
-        "title": "Baltimore Ravens put Mike Green on injured reserve with a foot injury after 10 sacks in 14 games",
-        "description": "OWINGS MILLS, Md. (AP) — The Baltimore Ravens put edge rusher Mike Green on injured reserve Saturday with a foot injury.",
-        "publisher": "Winnipegfreepress",
-        "publisherDomain": "winnipegfreepress.com",
-        "publishedAt": "2026-12-26T22:03:38.000Z",
-        "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/26/baltimore-ravens-put-mike-green-on-injured-reserve-with-a-foot-injury-after-10-sacks-in-14-games",
-        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b3039b8ad73e88e60dd6d7djpeg.jpg?w=1600",
+        "id": "currents-fb9d9ac4-ec98-5d90-b1c3-03ca7f310c8a",
+        "title": "As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones?",
+        "description": "\"I built an interactive site that allows you to see the estimated ranges of 12 weapons (3 confirmed, 9 hypothetical) if they were launched from Cuba.\"",
+        "publisher": "Zerohedge",
+        "publisherDomain": "zerohedge.com",
+        "publishedAt": "2026-12-27T00:55:00.000Z",
+        "url": "https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones",
+        "imageUrl": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-26_14-05-17.jpg",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-6e98ca02-17b3-545c-b8db-ee532e8b24bb",
-        "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged By Investing.com",
-        "description": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-        "publisher": "Investing.com",
-        "publisherDomain": "investing.com",
-        "publishedAt": "2026-12-26T21:20:03.000Z",
-        "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-        "imageUrl": "https://content-media.investing.com/news/LYNXMPEBBS0BB_L.jpg",
+        "id": "currents-862f81bf-354d-5369-8fcd-72babda69d6f",
+        "title": "Amazon's vintage-style bedding set offers hotel-level comfort for less",
+        "description": "\"It looks really pretty, like the old-fashioned chenille bedspreads from years gone by.\"",
+        "publisher": "Thestreet",
+        "publisherDomain": "thestreet.com",
+        "publishedAt": "2026-12-27T01:30:00.000Z",
+        "url": "https://www.thestreet.com/deals/bedsure-boho-tufter-comforter-set-amazon-sale-december-2026",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-2a92fb72-805a-541b-9f4f-cc1fc979d216",
-        "title": "Copper heads for weekly rise on Chile mine halt",
-        "description": "LONDON: Copper climbed on Thursday and was heading for a slight weekly gain after Anglo American confirmed a longer...",
-        "publisher": "Brecorder",
-        "publisherDomain": "brecorder.com",
-        "publishedAt": "2026-12-26T21:34:42.000Z",
-        "url": "https://www.brecorder.com/news/40455449",
-        "imageUrl": "https://i.brecorder.com/large/2026/05/140055538c19aad.webp",
+        "id": "currents-779572fa-aa7d-524d-99c1-308abe684435",
+        "title": "Asyad Drydock completes 173 projects, attracts 73 new international clients - Times of Oman",
+        "description": "Al Rabaani said these achievements reflected Duqm's growing position as a regional hub for maritime services and industries. ... logistics sector, ...",
+        "publisher": "Timesofoman",
+        "publisherDomain": "timesofoman.com",
+        "publishedAt": "2026-12-27T01:29:19.000Z",
+        "url": "https://timesofoman.com/article/180833-asyad-drydock-completes-173-projects-attracts-73-new-international-clients",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-f2812d7a-2d44-5d7a-8979-47b12772c903",
-        "title": "Are SanDisk and Supermicro the S&P 500's Best Bargains for 2027? - Super Micro Computer (NASDAQ:SMCI), Sa",
-        "description": "Explore whether SanDisk and Supermicro are the best bargains in the S&P 500 Index, amid their strong revenue growth.",
-        "publisher": "Benzinga",
-        "publisherDomain": "benzinga.com",
-        "publishedAt": "2026-12-26T21:30:08.000Z",
-        "url": "https://www.benzinga.com/markets/equities/26/12/64441997/are-sandisk-and-supermicro-the-sp-500s-best-bargains-for-2027",
-        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/26/Sandisk-Company-Logo---EK.jpg",
+        "id": "currents-032b911f-16fd-5796-b6d6-81e329dcb655",
+        "title": "Redefining the Region: South Natomas construction projects",
+        "description": "Here's an overview of South Natomas construction projects in various stages of development.",
+        "publisher": "Bizjournals",
+        "publisherDomain": "bizjournals.com",
+        "publishedAt": "2026-12-27T01:26:23.000Z",
+        "url": "https://www.bizjournals.com/sacramento/news/2026/12/26/redefining-the-region-south-natomas-construction.html?ana=brss_1566",
         "categories": [
           "Top",
           "Business"
         ]
       },
       {
-        "id": "currents-cc30a149-a2bc-56f6-aeeb-0f126e50c182",
-        "title": "3 reasons Sonic Healthcare is a top ASX dividend stock for retirees in 2027",
-        "description": "The ASX dividend stock Sonic Healthcare Ltd (ASX: SHL) could be one of the most compelling options for retirees in 2027 and beyond.",
-        "publisher": "Fool",
-        "publisherDomain": "fool.com.au",
-        "publishedAt": "2026-12-26T21:30:00.000Z",
-        "url": "https://www.fool.com.au/2026/12/27/3-reasons-sonic-healthcare-is-a-top-asx-dividend-stock-for-retirees-in-2027",
-        "imageUrl": "https://www.fool.com.au/wp-content/uploads/2023/10/dividend-2-16.9-1200x675.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-82824e70-f6b2-5f90-8b01-196f86d10f3c",
-        "title": "China’s Lab-Grown Diamond Boom Reshapes Global Industry",
-        "description": "China’s lab-grown diamond boom is flooding markets as weaker demand and shifting tastes squeeze natural diamond producers and reshape the global luxury trade.",
-        "publisher": "Globalbankingandfinance",
-        "publisherDomain": "globalbankingandfinance.com",
-        "publishedAt": "2026-12-26T21:29:35.000Z",
-        "url": "https://www.globalbankingandfinance.com/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global",
-        "imageUrl": "https://www.globalbankingandfinance.com/i/cloud-f772bdaf-17f9-4876-bef7-c46f48ce898c/width=1200,height=630,quality=80,format=auto,fit=cover/",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-a1d3521b-73e3-5979-a3fc-cb6ef0811c40",
-        "title": "Out of December and back to the future with zircon: A Taste of Birthstones",
-        "description": "Zircon is a birthstone with an even deeper history than turquoise that can transport us into the next year and beyond.",
-        "publisher": "Mining",
-        "publisherDomain": "mining.com.au",
-        "publishedAt": "2026-12-26T21:10:20.000Z",
-        "url": "https://mining.com.au/out-of-december-and-back-to-the-future-with-zircon-a-taste-of-birthstones",
-        "imageUrl": "https://mining.com.au/wp-content/uploads/2026/11/December-_ZIRCON-1024x576.png",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-b70d1db5-77ce-5096-b7dc-92f821b828c2",
-        "title": "Goldman Sachs Names Carnival and Sphere Among Its 2027 Stock Picks - Goldman Sachs Group (NYSE:GS), Carni",
-        "description": "Goldman Sachs analysts are broadly bullish on the stock market heading into 2027 and has named Sphere and Carnival as top picks",
-        "publisher": "Benzinga",
-        "publisherDomain": "benzinga.com",
-        "publishedAt": "2026-12-26T21:10:05.000Z",
-        "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64441970/goldman-sachs-names-carnival-and-sphere-among-its-2027-stock-picks",
-        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/26/Lawyer-Blames-Drink-Package-Culture.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-34fa107a-8add-5297-b35c-e3197b730cd8",
-        "title": "HOOD, COIN, MSTR Vs. Bitcoin, ETH, XRP: Which Bets Paid in 2026?",
-        "description": "Robinhood rose 33% in 2026 as diversification cushioned crypto weakness, while Bitcoin, Ethereum, Coinbase, XRP and Strategy suffered steep losses.",
-        "publisher": "Benzinga",
-        "publisherDomain": "benzinga.com",
-        "publishedAt": "2026-12-26T21:00:05.000Z",
-        "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64441957/hood-coin-mstr-vs-bitcoin-eth-xrp-which-bets-paid-in-2026",
-        "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/26/Top-Crypto-Related-Stocks.jpg",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-6c565c61-a325-5fe1-838c-0b432eb986e9",
-        "title": "The NBA Moved Its Cup Final To A College Arena. Do Players Like It?",
-        "description": "The NBA Cup Final was played at a college arena this year in Hinkle Fieldhouse. Was that a welcome change? Will it stick?",
-        "publisher": "Forbes",
-        "publisherDomain": "forbes.com",
-        "publishedAt": "2026-12-26T22:07:38.000Z",
-        "url": "https://www.forbes.com/sites/tonyeast/2026/12/26/the-nba-moved-its-cup-final-to-a-college-arena-do-players-like-it",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-62067cab-15c6-5eb1-b8e5-53dbd5a8f538",
-        "title": "Judge Blocks Trump’s Effort To Pause Ruling Against Transgender Troop Ban",
-        "description": "A judge will hear a lawsuit challenging the transgender troop ban at a bench trial in January.",
-        "publisher": "Forbes",
-        "publisherDomain": "forbes.com",
-        "publishedAt": "2026-12-26T22:07:19.000Z",
-        "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/judge-blocks-trumps-effort-to-pause-ruling-against-transgender-troop-ban",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-42e77d99-fff0-57f8-993e-4aeeb9e0ae25",
-        "title": "‘Harry Potter And The Philosopher’s Stone’ Lands Funko Pop! Line",
-        "description": "\"Harry Potter and the Philosopher’s Stone\" is getting Funko Pops! based on the core trio of characters.",
-        "publisher": "Forbes",
-        "publisherDomain": "forbes.com",
-        "publishedAt": "2026-12-26T21:56:43.000Z",
-        "url": "https://www.forbes.com/sites/timlammers/2026/12/26/harry-potter-and-the-philosophers-stone-lands-funko-funko-pop-line",
-        "categories": [
-          "Top",
-          "Business"
-        ]
-      },
-      {
-        "id": "currents-cc032b78-bb57-5694-8224-8e180013a3f6",
-        "title": "Is Nicolas Jackson Currently The Best Striker In The Premier League",
-        "description": "Nicolas Jackson scored his 10th Premier League goal of the 2026/27 season in Aston Villa's 2-0 win over Leeds United.",
-        "publisher": "Forbes",
-        "publisherDomain": "forbes.com",
-        "publishedAt": "2026-12-26T21:27:36.000Z",
-        "url": "https://www.forbes.com/sites/grahamruthven/2026/12/26/is-nicolas-jackson-currently-the-best-striker-in-the-premier-league",
+        "id": "currents-16e23ccc-aea4-51c0-ad13-f7f802cf0cb4",
+        "title": "Netflix subscribers face a surprising $216 question",
+        "description": "Christmas Day football highlights an easily overlooked exception to Netflix's ad-free plans, with another NFL game coming in January.",
+        "publisher": "Thestreet",
+        "publisherDomain": "thestreet.com",
+        "publishedAt": "2026-12-27T01:17:00.000Z",
+        "url": "https://www.thestreet.com/investing/netflix-subscribers-face-a-surprising-216-question",
         "categories": [
           "Top",
           "Business"
@@ -941,14 +809,238 @@
     ],
     "Technology": [
       {
-        "id": "currents-51951919-7d55-5b21-a5eb-3151d9d50d0f",
-        "title": "Windows to finally get real NVMe support",
-        "description": "So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface…",
-        "publisher": "Osnews",
-        "publisherDomain": "osnews.com",
-        "publishedAt": "2026-12-26T22:38:20.000Z",
-        "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support",
-        "imageUrl": "https://www.osnews.com/wp-content/uploads/osnews-share-1200x630.png",
+        "id": "currents-304c5936-ed52-56e6-a31b-6732694020d6",
+        "title": "WAF Before vs After HTTP/2 Downgrade: Choosing the Boundary You Can Verify",
+        "description": "A request smuggling finding changes the question a security owner should ask about WAF placement....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:30.000Z",
+        "url": "https://dev.to/_eb0609572b9efcf27472066/waf-before-vs-after-http2-downgrade-choosing-the-boundary-you-can-verify-3c2i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjlesnsdyoh231jf9x92j.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-4b606990-7ad8-53b6-bff2-f7a322573782",
+        "title": "Shipping audio-pack-qc v0.2.0 and @prfabr_slopcheck_bot v2: Zero-Dependency Checks for Audio and Copy",
+        "description": "Most release mistakes are boring. A master clips by half a decibel, a 16:9 YouTube thumbnail sneaks...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/ameobius/shipping-audio-pack-qc-v020-and-prfabrslopcheckbot-v2-zero-dependency-checks-for-audio-and-2enf",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9c27annkavhuo3nhwyv.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-d7a2bf17-3caf-5d9d-bce7-e47c5b275995",
+        "title": "Signup CAPTCHA Explained in Go (Recovery-Aware Public Form Acceptance)",
+        "description": "A developer-tools signup must not create an account merely because a CAPTCHA widget appeared in the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/calderhayes9638/signup-captcha-explained-in-go-recovery-aware-public-form-acceptance-3j6n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxo6795pq9x08leu77fr7.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f09fa112-3f82-5563-b8f7-cd68a45d4398",
+        "title": "My dashboard quoted $1.28 for a plan that costs $0.45",
+        "description": "Two catalogs held the same prices. One of them was wrong, and it was the one customers read. ...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:47.000Z",
+        "url": "https://dev.to/mamalubitlal/my-dashboard-quoted-128-for-a-plan-that-costs-045-2mhe",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj797aua948v0jv8gvwec.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-bd67a930-d204-54db-9eb7-76e9aa3d7cfd",
+        "title": "How to Set Up a WAF Review of HTTP/2 Downgrade Risks After Request Smuggling Findings",
+        "description": "A request smuggling finding calls for a review of how every proxy in your application path interprets...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:29.000Z",
+        "url": "https://dev.to/lialiago/how-to-set-up-a-waf-review-of-http2-downgrade-risks-after-request-smuggling-findings-2dhh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfgdbjaagvfuecqyg618.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-7a95729f-20b1-5392-8710-5a7c6537b917",
+        "title": "Review a Codex Navigation Change on a Static Site",
+        "description": "A pull request adds a Tools link to a documentation homepage. The label looks right in the diff, but...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:07.000Z",
+        "url": "https://dev.to/lingwei_zheng_297dc7de04d/review-a-codex-navigation-change-on-a-static-site-2aca",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fol96nywmws5a1npgtqq1.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-83d51ab8-1238-5520-a852-88b09326a20c",
+        "title": "A 90% Eval Gate Passed Every Bad Prompt: Pydantic's Zero-Tolerance CI Lesson",
+        "description": "Most teams adding evals to CI start with a pass-rate threshold. It feels reasonable: require 90% or...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:40.000Z",
+        "url": "https://dev.to/peng_zhou_502d2d972ff7418/a-90-eval-gate-passed-every-bad-prompt-pydantics-zero-tolerance-ci-lesson-1gi",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flfhqljgwgs0l9haetx8f.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-68291f40-fd7f-5f13-8a23-35788170a97f",
+        "title": "545 Akaunting title matches help find finance portals, not vulnerable .env writers",
+        "description": "Interpreting 545 Akaunting title matches and .env review requirements for CVE-2026-159176.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:29.000Z",
+        "url": "https://dev.to/bianliang/545-akaunting-title-matches-help-find-finance-portals-not-vulnerable-env-writers-3lfn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2z69tlwvxu06z9llmnpm.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-77e827d0-a123-5617-85d9-6cb5887c0fd6",
+        "title": "Roundelay: a balloon puzzle flown by your breath and your own recorded ghost",
+        "description": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:18.000Z",
+        "url": "https://dev.to/vincentt/roundelay-a-balloon-puzzle-flown-by-your-breath-and-your-own-recorded-ghost-571n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0dsb63mw3rzkcwv6ru7l.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-0fb5de2f-e039-5d42-87cc-6bbc7ceedaac",
+        "title": "Vybase Remote MCP and AI for Apps: Connect Cursor, Claude, and ChatGPT",
+        "description": "Vybase has two separate AI features. The Remote MCP Server lets a developer's AI client, such as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:13.000Z",
+        "url": "https://dev.to/vybase/vybase-remote-mcp-and-ai-for-apps-connect-cursor-claude-and-chatgpt-2joa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3dvk4ghec7c00k0aks21.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6f01fed8-e96e-52f6-a784-7a6af37d0d1a",
+        "title": "Why We Built 20 Browser-Only Calculators for Japanese Construction Estimates",
+        "description": "When you stand in a Japanese hardware store with a pile of blueprints, the question is rarely about...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:12.000Z",
+        "url": "https://dev.to/lee_anleey_f40d230a3da751/why-we-built-20-browser-only-calculators-for-japanese-construction-estimates-2aok",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0hf5uszmyhp1114fy5lp.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-a4451d99-f388-5c6f-af64-5cc8a0d5f9dc",
+        "title": "Why a one-character bug gets through a Codex diff review, traced with git and osFoundry",
+        "description": "A customer brings a kayak back exactly 15 minutes late. The shop's rule says the first 15 minutes are...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:17:55.000Z",
+        "url": "https://dev.to/bbt_c84feb0f535/why-a-one-character-bug-gets-through-a-codex-diff-review-traced-with-git-and-osfoundry-34b5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvq68m707z4sysmor9m06.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-183c2921-0665-5aa2-b4d1-697ad5687b16",
+        "title": "Your dictionary is a port, not a product",
+        "description": "I have been thinking about why lexical tools lose trust even when their word count grows. A product...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:11:12.000Z",
+        "url": "https://dev.to/danielenglish1996/your-dictionary-is-a-port-not-a-product-4hfk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flytrf3zxf8nom81qm2av.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-77044c14-266c-5ec1-822c-823a7f8dde4e",
+        "title": "The Visitor Never Said \"Red Star\" and Still Got the Umbrella",
+        "description": "This is a submission for the Sentry Agent Tracing Challenge. A simulated visitor asks my...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:36.000Z",
+        "url": "https://dev.to/luan-sudo/the-visitor-never-said-red-star-and-still-got-the-umbrella-15ck",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FBuildwithLuan%2FEchoKit%2Fbf052d363e26f81fadeb5e5aa096245ec6c514d8%2Fmedia%2Fcover.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-0ef1a458-fc16-5db6-ad41-ba18d0e1652c",
+        "title": "Reconciling Stripe Payouts Against Bank Deposits with Python: Fees, Refunds and Timing Gaps",
+        "description": "An online store's Stripe balance and its bank account rarely tell the same story on the same day....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:35.000Z",
+        "url": "https://dev.to/jessdevtools/reconciling-stripe-payouts-against-bank-deposits-with-python-fees-refunds-and-timing-gaps-19j6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3lbyf02q882geipix2qs.png",
         "categories": [
           "Top",
           "U.S.",
@@ -957,28 +1049,14 @@
         ]
       },
       {
-        "id": "currents-7f48cd9a-27c7-5975-853d-7c16f908de89",
-        "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-        "description": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800Here are mine:Technical skills:- (ported over fro...",
-        "publisher": "Ycombinator",
-        "publisherDomain": "news.ycombinator.com",
-        "publishedAt": "2026-12-26T22:31:58.000Z",
-        "url": "https://news.ycombinator.com/item?id=51067587",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Technology",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-66124b9d-3f4c-5be5-9789-bf1ddd6f79f5",
-        "title": "Ask HN: Is your 3D printer worth the time and money for you?",
-        "description": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints?I am thinking to get one for my 6 year old for next year.so what do you think? are 3D printers still a novelty gadgets ? Comments UR...",
-        "publisher": "Ycombinator",
-        "publisherDomain": "news.ycombinator.com",
-        "publishedAt": "2026-12-26T22:31:45.000Z",
-        "url": "https://news.ycombinator.com/item?id=51067585",
+        "id": "currents-d4168588-170d-56c3-a20f-5740413da0ea",
+        "title": "Excel #SPILL! Error: 7 Causes and the Fix for Each (FILTER, UNIQUE, VLOOKUP)",
+        "description": "A planner typed =UNIQUE(Orders[Customer]) in an empty column and pressed Enter. Instead of a list she...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:27.000Z",
+        "url": "https://dev.to/worktoolkitlab/excel-spill-error-7-causes-and-the-fix-for-each-filter-unique-vlookup-joc",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqjemmo9csxzb1eoh32w9.png",
         "categories": [
           "Top",
           "U.S.",
@@ -989,14 +1067,238 @@
     ],
     "Science": [
       {
-        "id": "currents-51951919-7d55-5b21-a5eb-3151d9d50d0f",
-        "title": "Windows to finally get real NVMe support",
-        "description": "So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface…",
-        "publisher": "Osnews",
-        "publisherDomain": "osnews.com",
-        "publishedAt": "2026-12-26T22:38:20.000Z",
-        "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support",
-        "imageUrl": "https://www.osnews.com/wp-content/uploads/osnews-share-1200x630.png",
+        "id": "currents-304c5936-ed52-56e6-a31b-6732694020d6",
+        "title": "WAF Before vs After HTTP/2 Downgrade: Choosing the Boundary You Can Verify",
+        "description": "A request smuggling finding changes the question a security owner should ask about WAF placement....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:30.000Z",
+        "url": "https://dev.to/_eb0609572b9efcf27472066/waf-before-vs-after-http2-downgrade-choosing-the-boundary-you-can-verify-3c2i",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjlesnsdyoh231jf9x92j.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-4b606990-7ad8-53b6-bff2-f7a322573782",
+        "title": "Shipping audio-pack-qc v0.2.0 and @prfabr_slopcheck_bot v2: Zero-Dependency Checks for Audio and Copy",
+        "description": "Most release mistakes are boring. A master clips by half a decibel, a 16:9 YouTube thumbnail sneaks...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/ameobius/shipping-audio-pack-qc-v020-and-prfabrslopcheckbot-v2-zero-dependency-checks-for-audio-and-2enf",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9c27annkavhuo3nhwyv.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-d7a2bf17-3caf-5d9d-bce7-e47c5b275995",
+        "title": "Signup CAPTCHA Explained in Go (Recovery-Aware Public Form Acceptance)",
+        "description": "A developer-tools signup must not create an account merely because a CAPTCHA widget appeared in the...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:21:08.000Z",
+        "url": "https://dev.to/calderhayes9638/signup-captcha-explained-in-go-recovery-aware-public-form-acceptance-3j6n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxo6795pq9x08leu77fr7.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-f09fa112-3f82-5563-b8f7-cd68a45d4398",
+        "title": "My dashboard quoted $1.28 for a plan that costs $0.45",
+        "description": "Two catalogs held the same prices. One of them was wrong, and it was the one customers read. ...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:47.000Z",
+        "url": "https://dev.to/mamalubitlal/my-dashboard-quoted-128-for-a-plan-that-costs-045-2mhe",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj797aua948v0jv8gvwec.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-bd67a930-d204-54db-9eb7-76e9aa3d7cfd",
+        "title": "How to Set Up a WAF Review of HTTP/2 Downgrade Risks After Request Smuggling Findings",
+        "description": "A request smuggling finding calls for a review of how every proxy in your application path interprets...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:29.000Z",
+        "url": "https://dev.to/lialiago/how-to-set-up-a-waf-review-of-http2-downgrade-risks-after-request-smuggling-findings-2dhh",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfgdbjaagvfuecqyg618.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-7a95729f-20b1-5392-8710-5a7c6537b917",
+        "title": "Review a Codex Navigation Change on a Static Site",
+        "description": "A pull request adds a Tools link to a documentation homepage. The label looks right in the diff, but...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:20:07.000Z",
+        "url": "https://dev.to/lingwei_zheng_297dc7de04d/review-a-codex-navigation-change-on-a-static-site-2aca",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fol96nywmws5a1npgtqq1.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-83d51ab8-1238-5520-a852-88b09326a20c",
+        "title": "A 90% Eval Gate Passed Every Bad Prompt: Pydantic's Zero-Tolerance CI Lesson",
+        "description": "Most teams adding evals to CI start with a pass-rate threshold. It feels reasonable: require 90% or...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:40.000Z",
+        "url": "https://dev.to/peng_zhou_502d2d972ff7418/a-90-eval-gate-passed-every-bad-prompt-pydantics-zero-tolerance-ci-lesson-1gi",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flfhqljgwgs0l9haetx8f.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-68291f40-fd7f-5f13-8a23-35788170a97f",
+        "title": "545 Akaunting title matches help find finance portals, not vulnerable .env writers",
+        "description": "Interpreting 545 Akaunting title matches and .env review requirements for CVE-2026-159176.",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:19:29.000Z",
+        "url": "https://dev.to/bianliang/545-akaunting-title-matches-help-find-finance-portals-not-vulnerable-env-writers-3lfn",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2z69tlwvxu06z9llmnpm.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-77e827d0-a123-5617-85d9-6cb5887c0fd6",
+        "title": "Roundelay: a balloon puzzle flown by your breath and your own recorded ghost",
+        "description": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:18.000Z",
+        "url": "https://dev.to/vincentt/roundelay-a-balloon-puzzle-flown-by-your-breath-and-your-own-recorded-ghost-571n",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0dsb63mw3rzkcwv6ru7l.jpg",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-0fb5de2f-e039-5d42-87cc-6bbc7ceedaac",
+        "title": "Vybase Remote MCP and AI for Apps: Connect Cursor, Claude, and ChatGPT",
+        "description": "Vybase has two separate AI features. The Remote MCP Server lets a developer's AI client, such as...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:13.000Z",
+        "url": "https://dev.to/vybase/vybase-remote-mcp-and-ai-for-apps-connect-cursor-claude-and-chatgpt-2joa",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3dvk4ghec7c00k0aks21.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-6f01fed8-e96e-52f6-a784-7a6af37d0d1a",
+        "title": "Why We Built 20 Browser-Only Calculators for Japanese Construction Estimates",
+        "description": "When you stand in a Japanese hardware store with a pile of blueprints, the question is rarely about...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:18:12.000Z",
+        "url": "https://dev.to/lee_anleey_f40d230a3da751/why-we-built-20-browser-only-calculators-for-japanese-construction-estimates-2aok",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0hf5uszmyhp1114fy5lp.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-a4451d99-f388-5c6f-af64-5cc8a0d5f9dc",
+        "title": "Why a one-character bug gets through a Codex diff review, traced with git and osFoundry",
+        "description": "A customer brings a kayak back exactly 15 minutes late. The shop's rule says the first 15 minutes are...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:17:55.000Z",
+        "url": "https://dev.to/bbt_c84feb0f535/why-a-one-character-bug-gets-through-a-codex-diff-review-traced-with-git-and-osfoundry-34b5",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvq68m707z4sysmor9m06.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-183c2921-0665-5aa2-b4d1-697ad5687b16",
+        "title": "Your dictionary is a port, not a product",
+        "description": "I have been thinking about why lexical tools lose trust even when their word count grows. A product...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:11:12.000Z",
+        "url": "https://dev.to/danielenglish1996/your-dictionary-is-a-port-not-a-product-4hfk",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flytrf3zxf8nom81qm2av.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-77044c14-266c-5ec1-822c-823a7f8dde4e",
+        "title": "The Visitor Never Said \"Red Star\" and Still Got the Umbrella",
+        "description": "This is a submission for the Sentry Agent Tracing Challenge. A simulated visitor asks my...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:36.000Z",
+        "url": "https://dev.to/luan-sudo/the-visitor-never-said-red-star-and-still-got-the-umbrella-15ck",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FBuildwithLuan%2FEchoKit%2Fbf052d363e26f81fadeb5e5aa096245ec6c514d8%2Fmedia%2Fcover.png",
+        "categories": [
+          "Top",
+          "Technology",
+          "Science",
+          "U.S."
+        ]
+      },
+      {
+        "id": "currents-0ef1a458-fc16-5db6-ad41-ba18d0e1652c",
+        "title": "Reconciling Stripe Payouts Against Bank Deposits with Python: Fees, Refunds and Timing Gaps",
+        "description": "An online store's Stripe balance and its bank account rarely tell the same story on the same day....",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:35.000Z",
+        "url": "https://dev.to/jessdevtools/reconciling-stripe-payouts-against-bank-deposits-with-python-fees-refunds-and-timing-gaps-19j6",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3lbyf02q882geipix2qs.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1005,28 +1307,14 @@
         ]
       },
       {
-        "id": "currents-7f48cd9a-27c7-5975-853d-7c16f908de89",
-        "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-        "description": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800Here are mine:Technical skills:- (ported over fro...",
-        "publisher": "Ycombinator",
-        "publisherDomain": "news.ycombinator.com",
-        "publishedAt": "2026-12-26T22:31:58.000Z",
-        "url": "https://news.ycombinator.com/item?id=51067587",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Technology",
-          "Science"
-        ]
-      },
-      {
-        "id": "currents-66124b9d-3f4c-5be5-9789-bf1ddd6f79f5",
-        "title": "Ask HN: Is your 3D printer worth the time and money for you?",
-        "description": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints?I am thinking to get one for my 6 year old for next year.so what do you think? are 3D printers still a novelty gadgets ? Comments UR...",
-        "publisher": "Ycombinator",
-        "publisherDomain": "news.ycombinator.com",
-        "publishedAt": "2026-12-26T22:31:45.000Z",
-        "url": "https://news.ycombinator.com/item?id=51067585",
+        "id": "currents-d4168588-170d-56c3-a20f-5740413da0ea",
+        "title": "Excel #SPILL! Error: 7 Causes and the Fix for Each (FILTER, UNIQUE, VLOOKUP)",
+        "description": "A planner typed =UNIQUE(Orders[Customer]) in an empty column and pressed Enter. Instead of a list she...",
+        "publisher": "Dev",
+        "publisherDomain": "dev.to",
+        "publishedAt": "2026-12-27T02:10:27.000Z",
+        "url": "https://dev.to/worktoolkitlab/excel-spill-error-7-causes-and-the-fix-for-each-filter-unique-vlookup-joc",
+        "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqjemmo9csxzb1eoh32w9.png",
         "categories": [
           "Top",
           "U.S.",
@@ -1037,211 +1325,209 @@
     ],
     "Sports": [
       {
-        "id": "currents-607c3341-e04b-58fa-a96c-0630a1e61575",
-        "title": "Contentious Hull equaliser earns draw with Liverpool",
-        "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-26T22:37:30.000Z",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-b0499c16-7afd-5841-b2da-5ee7afcb0447",
-        "title": "Chelsea's 'good energy' plan! Xabi Alonso has his players smiling",
-        "description": "Xabi Alonso told his Chelsea players not to report to the training ground on Christmas Day, with the Blues boss trusting they will repay his rare gift by bringing 'good energy' to Coventry.",
+        "id": "currents-ba932fe2-a490-59fd-afcd-350a0e5c2899",
+        "title": "NBA star Ball paid for funeral of police chief shot dead outside home",
+        "description": "NBA superstar LaMelo Ball's heartfelt gesture to pay for the funeral of local police officer Craig Bell has been made public. Bell was shot dead outside his home in Minneapolis on December 4.",
         "publisher": "Daily Mail",
         "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:30:49.000Z",
-        "url": "https://www.dailymail.com/sport/football/article-16394809/chelsea-xabi-alonso-malo-gusto.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/14/113286367-0-image-m-24_1798294889837.jpg",
+        "publishedAt": "2026-12-27T01:41:18.000Z",
+        "url": "https://www.dailymail.com/sport/nba/article-16395599/lamelo-ball-minnesota-police-chief-funeral.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/27/01/113292079-0-image-m-32_1798335055657.jpg",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-354b92b7-9ecf-5891-9818-4514b1b726d1",
-        "title": "Patriots injury report: TreVeyon Henderson ruled out, Christian Gonzalez questionable ahead of Jets game",
-        "description": "TreVeyon Henderson won't yet return, and a trio of Patriots were ruled questionable — including Christian Gonzalez — ahead of Sunday's game.",
-        "publisher": "Boston",
-        "publisherDomain": "boston.com",
-        "publishedAt": "2026-12-26T22:47:39.000Z",
-        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/26/patriots-jets-week-16-injury-report",
-        "imageUrl": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/JVROLCGS4TKGWUSCFFQR4T462I-6b303e7eeb258-768x432.jpg",
+        "id": "currents-8e1c3673-c8a9-5823-9377-5f4daae51f8a",
+        "title": "Tributes pour in for former Manitoba First Nations chief Lola Thunderchild",
+        "description": "A former First Nations chief in southwestern Manitoba is being remembered for her work in education, health and community advocacy following her death Thursday.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-27T01:32:41.000Z",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/12/26/tributes-pour-in-for-former-manitoba-first-nations-chief-lola-thunderchild",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/99a7ecca024dfbd0e26528bf28dc6b2f46b11dc4c1e3797d5ef170acb16a39b8.jpg?w=1600",
         "categories": [
-          "Sports",
-          "Top",
-          "U.S."
+          "Sports"
         ]
       },
       {
-        "id": "currents-791a11f6-39b5-51d8-a071-51fa5273a18c",
-        "title": "Celtics surge, Lakers and Knicks fall in Post’s NBA Power Rankings",
-        "description": "Each week, the California Post will power rank the NBA’s 30 teams. Records are as of Saturday morning: 1. Boston Celtics (23-8) Boston Celtics forward Jayson Tatum reacts after a three point basket…",
+        "id": "currents-6089a8e9-bdb1-553e-a02f-4b61414c71c6",
+        "title": "Does Dak Prescott Really Deserve The Blame For What Is Going Wrong With The Dallas Cowboys?",
+        "description": "James Washington believes the Dallas Cowboys have a bigger leadership problem than Dak Prescott's performances suggest, raising fresh questions about Brian Schottenheimer's role.",
+        "publisher": "Ndtv",
+        "publisherDomain": "sports.ndtv.com",
+        "publishedAt": "2026-12-27T02:07:00.000Z",
+        "url": "https://sports.ndtv.com/us/nfl/does-dak-prescott-really-deserve-the-blame-for-what-is-going-wrong-with-the-dallas-cowboys-12516598",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/scpuy6bec_dak-prescott_625x300_27_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-7b525c34-8a0d-59fa-86f2-1685efa20412",
+        "title": "Manchester City Cut Arsenal's Lead To 3 Points With 2-1 Win, Liverpool Held By Hull",
+        "description": "City overcame another high-profile error from goalkeeper Gianluigi Donnarumma to secure a first away league win since October thanks to goals from Erling Haaland and Jeremy Doku.",
+        "publisher": "News18",
+        "publisherDomain": "news18.com",
+        "publishedAt": "2026-12-27T02:06:44.000Z",
+        "url": "https://www.news18.com/sports/football/manchester-city-cut-arsenals-lead-to-3-points-with-2-1-win-liverpool-held-by-hull-ws-l-10484599.html",
+        "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/12/Manchester-City-beat-Newcastle-2-1-in-Premier-League-2026-12-59b9602b12ea71a0164c3167681fb19e-1200x675.jpg",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-0336c40f-7fe9-5e01-8a9b-fcdd9dfe4c7a",
+        "title": "TJ Lester powers Marshall to 41-24 victory over Central Michigan in 68 Ventures Bowl",
+        "description": "MOBILE, Ala. (AP) — TJ Lester rushed for 130 yards and three touchdowns — both career highs — and Marshall beat Central Michigan 41-24 on Saturday to win the 68 Ventures Bowl at Hancock Whitney Stadium.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-27T02:14:10.000Z",
+        "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/tj-lester-powers-marshall-to-41-24-victory-over-central-michigan-in-68-ventures-bowl",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-7893f726-4c03-52f4-ab79-db010324690b",
+        "title": "Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
+        "description": "NEW YORK (AP) — Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-27T02:08:19.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/basketball/2026/12/26/julius-randle-scores-33-leads-nets-to-113-110-win-over-pelicans",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b307306ad73e88e60dd916cjpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-2641498b-fb32-5974-88fe-0b98f5673a26",
+        "title": "Mitchell Starc Explains Injury Situation Ahead Of India Test Series",
+        "description": "Mitchell Starc missed out on the third Test against New Zealand due to a hamstring injury and isn't sure if he will return for the 4th Test, considering how important his fitness is for the upcoming India series.",
+        "publisher": "Ndtv",
+        "publisherDomain": "sports.ndtv.com",
+        "publishedAt": "2026-12-27T02:02:00.000Z",
+        "url": "https://sports.ndtv.com/cricket/mitchell-starc-explains-injury-situation-ahead-of-india-test-series-12516594",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/5ieziv8uk_mitchell-starc-getty_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-4e922f32-5410-597f-8046-3ca33d138ec9",
+        "title": "Panthers roll past Lightning 4-1 in another penalty-laden matchup between state rivals",
+        "description": "SUNRISE, Fla. (AP) — Carter Verhaeghe had a goal and an assist against his former team, Matthew Tkachuk had three assists and the Florida Panthers emerged from the Christmas break by rolling past the Tampa Bay Lightning 4-1 on Saturday night.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-27T01:53:19.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/26/panthers-roll-past-lightning-4-1-in-another-penalty-laden-matchup-between-state-rivals",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b306f819ed7d195d92f1625jpeg.jpg?w=1600",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-989672e7-c7cb-5c57-b6d0-68aa60da20f4",
+        "title": "Australia vs New Zealand 3rd Test Day 2, Live Score Updates",
+        "description": "Australia vs New Zealand 3rd Test Day 2, Live Score Updates: New Zealand ripped through the Australian innings to leave them tottering at 195-7 by lunch on day two of the third Test in Melbourne Sunday, with Pat Cummins offering the only real resistence.",
+        "publisher": "Ndtv",
+        "publisherDomain": "sports.ndtv.com",
+        "publishedAt": "2026-12-27T01:53:00.000Z",
+        "url": "https://sports.ndtv.com/cricket/australia-vs-new-zealand-3rd-test-day-2-live-score-updates-12516588",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/e7mf0geke_team-new-zealand-getty_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-648b840f-64a8-5f1a-ad49-785ad0592abf",
+        "title": "NFL Power Rankings: Two Quarterbacks Break Into The Top Five After Delivering Under Pressure",
+        "description": "Two quarterbacks have found their place among the NFL's five most clutch players. Their performances show why both the San Francisco 49ers and Carolina Panthers can trust them when games get tight.",
+        "publisher": "Ndtv",
+        "publisherDomain": "sports.ndtv.com",
+        "publishedAt": "2026-12-27T01:52:00.000Z",
+        "url": "https://sports.ndtv.com/us/nfl/nfl-power-rankings-two-quarterbacks-break-into-the-top-five-after-delivering-under-pressure-12516584",
+        "imageUrl": "https://c.ndtvimg.com/2026-12/w92dqhuqa_brock-purdy_625x300_27_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+        "categories": [
+          "Sports"
+        ]
+      },
+      {
+        "id": "currents-88aedbb5-3462-51b2-aca9-a70155c5b266",
+        "title": "Bill Belichick’s coy response when pressed about possible NFL return",
+        "description": "Bill Belichick brushed off questions about an NFL return after North Carolina fell 35-14 to Illinois in the Duke’s Mayo Bowl.",
         "publisher": "Nypost",
         "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:45:22.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/celtics-lakers-knicks-post-nba-rankings",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-bnlw8pejr-1798321937329.jpg?quality=75&strip=all&1798303954&w=1200",
-        "categories": [
-          "Sports",
-          "Top",
-          "U.S."
-        ]
-      },
-      {
-        "id": "currents-f6f01c84-b921-5e47-a7fc-d212161fc804",
-        "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-        "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-26T22:37:25.000Z",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-27T01:49:20.000Z",
+        "url": "https://nypost.com/2026/12/26/sports/bill-belichicks-coy-response-when-pressed-about-possible-nfl-return",
+        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42880082.jpg?quality=75&strip=all&w=1200",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-c1f729f4-97fc-5f6f-930b-f31be679fba2",
-        "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
-        "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-26T22:37:20.000Z",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+        "id": "currents-f6eedc59-9a95-5658-a885-5a1dc04d9374",
+        "title": "New Zealand reduce Australia to 195-7 at lunch in third test",
+        "description": "Australia in trouble as New Zealand strike in third Test Read more at straitstimes.com.",
+        "publisher": "Straitstimes",
+        "publisherDomain": "straitstimes.com",
+        "publishedAt": "2026-12-27T01:48:50.000Z",
+        "url": "https://www.straitstimes.com/sport/new-zealand-reduce-australia-to-195-7-at-lunch-in-third-test",
+        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/4e77bf2f50f582021268b732c0c75bc468d09bd4549f5672fd2ca6140ad0dada?t=og",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-02f6938e-280f-54b8-a0d9-61e4d768eb78",
-        "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-        "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-26T22:37:14.000Z",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+        "id": "currents-fda537c4-5e59-5507-8141-b9edc7838475",
+        "title": "Cootes has hat trick to help Canada open world junior play with a 7-3 victory over Switzerland",
+        "description": "EDMONTON, Alberta (AP) — Braeden Cootes had a hat trick and Canada beat Switzerland 7-3 on Saturday night to open Group B play in the world junior hockey championship.",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-27T01:47:05.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/26/cootes-has-hat-trick-to-help-canada-open-world-junior-play-with-a-7-3-victory-over-switzerland",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2022/11/fb-og-image.png",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-a79826a1-47d4-5e8f-99c3-f3a3d5ee58b7",
-        "title": "Sunderland win at Everton as pressure mounts on Moyes",
-        "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-26T22:37:09.000Z",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+        "id": "currents-1de6076e-bfda-5e02-b81c-4d074bf09759",
+        "title": "New York Knicks announce Karl-Anthony Towns’ contract extension",
+        "description": "He has reportedly agreed a four-year, US$220 million (S$285.8 million) deal. Read more at straitstimes.com.",
+        "publisher": "Straitstimes",
+        "publisherDomain": "straitstimes.com",
+        "publishedAt": "2026-12-27T01:47:00.000Z",
+        "url": "https://www.straitstimes.com/sport/basketball/new-york-knicks-announce-karl-anthony-towns-contract-extension",
+        "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/385497264cd8af890b6553aa00d24c4c8ba75c38796692337a75696d37514bc0?t=og",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-25604ce6-f4fb-5be7-a149-efa4a57a0e71",
-        "title": "Gruev howler condemns Leeds to defeat at Villa",
-        "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-        "publisher": "BBC News",
-        "publisherDomain": "bbc.co.uk",
-        "publishedAt": "2026-12-26T22:37:06.000Z",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+        "id": "currents-13e5e35a-c20e-5563-b2d9-75886e2140a3",
+        "title": "Fit-again Aussie star shares fresh details on ‘bulging disc’ issue",
+        "description": "The fast bowler is back in action after missing the first two Tests of the series.",
+        "publisher": "7news",
+        "publisherDomain": "7news.com.au",
+        "publishedAt": "2026-12-27T01:45:57.000Z",
+        "url": "https://7news.com.au/sport/cricket/fit-again-aussie-star-josh-hazlewood-shares-fresh-details-on-bulging-disc-issue-c-23343744",
+        "imageUrl": "https://images.7news.com.au/publication/C-23343744/3c3f53eeb40f17b2f3cdd31b824a30332ccb5d80-16x9-x0y2w1280h720.jpg?imwidth=1200",
         "categories": [
           "Sports"
         ]
       },
       {
-        "id": "currents-34dc4f79-9f6c-5bf8-92e2-25a4b1a6f9e2",
-        "title": "Mary Fowler and Nathan Cleary announce their engagement",
-        "description": "The Matildas star and NRL legend shared the big news two days after Christmas.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:39:44.000Z",
-        "url": "https://www.dailymail.com/news/article-16395411/Mary-Fowler-Nathan-Cleary-engaged-wedding.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/21/113290517-0-image-m-18_1798320941265.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-cf033c18-2eb5-5292-8bd7-77b812ef6526",
-        "title": "Mikel Arteta issues plea to Arsenal board to make signings in January",
-        "description": "Mikel Arteta insisted Arsenal must have the ambition to strengthen their squad in the January transfer window - if the right player becomes available.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:35:23.000Z",
-        "url": "https://www.dailymail.com/sport/football/article-16393235/We-need-ambition-Mikel-Arteta-issues-plea-Arsenal-board-make-signings-January-right-players-available-want-better-amid-links-Vinicius-Jr-Antonio-Nusa.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/24/18/113271191-0-image-m-21_1798135562231.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-6f0512a6-a266-5712-bef9-1d3e719ff519",
-        "title": "Donnarumma's howlers are as inevitable as Haaland's rescue acts",
-        "description": "CRAIG HOPE AT ST JAMES' PARK: Erling Haaland scoring goals and Gianluigi Donnarumma making errors leading to them. In a season that threatens much change, some things never do.",
-        "publisher": "Daily Mail",
-        "publisherDomain": "dailymail.com",
-        "publishedAt": "2026-12-26T22:34:36.000Z",
-        "url": "https://www.dailymail.com/sport/football/article-16388987/man-city-newcastle-donnarumma-erling-haaland-inevitable.html",
-        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/22/113290777-0-image-m-89_1798323088135.jpg",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-330f2620-8c24-53e2-b40a-2b783fe4f8fc",
-        "title": "Brian Schottenheimer reveals what college team really found amid Cowboys game plan drama",
-        "description": "Brian Schottenheimer was not worried after papers left behind by the Cowboys were discovered by members of the New Mexico staff.",
-        "publisher": "Nypost",
-        "publisherDomain": "nypost.com",
-        "publishedAt": "2026-12-26T22:36:17.000Z",
-        "url": "https://nypost.com/2026/12/26/sports/cowboys-brian-schottenheimer-reveals-what-college-team-found-in-locker-room",
-        "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42876608.jpg?quality=75&strip=all&w=1200",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-55aa81f1-ccb8-5b4c-a8f9-01cb5b905f22",
-        "title": "Cristiano Ronaldo outscores Lionel Messi in 2026 club goals, but remains far behind Ivan Toney",
-        "description": "Cristiano Ronaldo and Lionel Messi ended 2026 with trophies and plenty of goals, but neither is anywhere near the top of this list.",
-        "publisher": "Worldsoccertalk",
-        "publisherDomain": "worldsoccertalk.com",
-        "publishedAt": "2026-12-26T22:34:00.000Z",
-        "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-outscores-lionel-messi-in-2026-club-goals-but-remains-far-behind-ivan-toney",
-        "imageUrl": "https://media.worldsoccertalk.com/wp-content/uploads/sites/6/2026/12/26164212/messi-ronaldo-toney-1200x740.webp",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-a6e7d2c0-6ab2-5555-9267-4366135180aa",
-        "title": "Doku spares Donnarumma’s blushes as Man City win at Newcastle",
-        "description": "First-half goals from Erling Haaland and Jeremy Doku secured a 2-1 win despite another Donnarumma calamity",
-        "publisher": "Independent",
-        "publisherDomain": "independent.co.uk",
-        "publishedAt": "2026-12-26T22:32:55.000Z",
-        "url": "https://www.independent.co.uk/sport/football/newcastle-man-city-score-doku-donnaruma-murphy-haaland-b3108731.html",
-        "imageUrl": "https://static.independent.co.uk/2026/12/26/22/2311821488..?trim=70,0,70,0&width=1200&height=800&crop=1200:800",
-        "categories": [
-          "Sports"
-        ]
-      },
-      {
-        "id": "currents-331fa5cc-45fc-55f3-a3b8-a9389174f50f",
-        "title": "Alonso reveals latest on Fofana future in new Chelsea transfer update",
-        "description": "Xabi Alonso also delivers updates on Malo Gusto and Mike Penders",
-        "publisher": "Standard",
-        "publisherDomain": "standard.co.uk",
-        "publishedAt": "2026-12-26T22:30:47.000Z",
-        "url": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-fofana-alonso-gusto-b1310144.html",
-        "imageUrl": "https://static.standard.co.uk/2026/11/26/14/2292701370..?trim=56,0,2005,0&auto=webp&quality=75&width=1200",
+        "id": "currents-423141bf-7753-598c-89ab-001b028955e1",
+        "title": "Cootes registers hat trick, Canada cruises past Switzerland in world junior opener",
+        "description": "EDMONTON - Braeden Cootes registered a hat trick in his hometown as Canada cruised past Switzerland 7-3 in the countries",
+        "publisher": "Winnipegfreepress",
+        "publisherDomain": "winnipegfreepress.com",
+        "publishedAt": "2026-12-27T01:43:23.000Z",
+        "url": "https://www.winnipegfreepress.com/sports/hockey/2026/12/26/cootes-registers-hat-trick-canada-cruises-past-switzerland-in-world-junior-opener",
+        "imageUrl": "https://www.winnipegfreepress.com/wp-content/uploads/sites/2/2026/12/6b306704f94b587189bfaf77jpeg.jpg?w=1600",
         "categories": [
           "Sports"
         ]
@@ -1249,211 +1535,208 @@
     ],
     "Entertainment": [
       {
-        "id": "currents-52a74c64-501d-5296-a4d6-83a77bb34c31",
-        "title": "Ilhan Omar Investigation: Feds Issue 80 Subpoenas",
-        "description": "A whopping total of at least 80 subpoenas have been issued by the DOJ and the Department of Homeland Security as part of their investigation into Rep. Ilhan Omar.",
-        "publisher": "Tmz",
-        "publisherDomain": "tmz.com",
-        "publishedAt": "2026-12-26T21:45:47.000Z",
-        "url": "https://www.tmz.com/2026/12/26/ilhan-omar-investigation-subpoenas",
-        "imageUrl": "https://imagez.tmz.com/image/b0/16by9/2026/12/26/b0b360b9e9e5439e8949029eeb330e46_xl.jpg",
+        "id": "currents-e58fce19-20f9-5263-a154-558f365f6369",
+        "title": "Radio host Luisa Dal Din gets engaged to her partner Lachlan Smith",
+        "description": "Radio star Luisa Dal Din has confirmed her engagement to her boyfriend Lachlan Smith.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-27T01:47:39.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16395391/Radio-host-Luisa-Dal-Din-engaged.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/27/01/113291997-0-image-m-76_1798334152727.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-4f341ba0-40f2-5cb1-94e4-c3661c93111c",
-        "title": "'Zero logical case for war': El-Sayed says Trump's Cuba threats won't bring down grocery prices",
-        "description": "'How does this do anything to solve the affordability crisis here at home? How does it make gas or groceries more affordable? It doesn't', Abdul El-Sayed wrote",
-        "publisher": "Meaww",
-        "publisherDomain": "news.meaww.com",
-        "publishedAt": "2026-12-26T21:22:15.000Z",
-        "url": "https://news.meaww.com/zero-logical-case-for-war-el-sayed-says-trumps-cuba-threats-wont-bring-down-grocery-prices",
-        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1798315664772_14dc8ad94f4c.jpg_1200_630",
+        "id": "currents-7daf1374-6ed2-555d-8e0e-b7c01fd6f014",
+        "title": "December Advertisement Model Brand Reputation Rankings Announced",
+        "description": "The Korean Business Research Institute has revealed this month’s brand reputation rankings for advertisement models! The rankings were determined through an analysis of consumer behavior, using big data collected from November 3 to December 3. The Korean Business Research Institute evaluated the par...",
+        "publisher": "Soompi",
+        "publisherDomain": "soompi.com",
+        "publishedAt": "2026-12-27T01:35:19.000Z",
+        "url": "https://www.soompi.com/article/1900585wpp/december-advertisement-model-brand-reputation-rankings-announced-5",
+        "imageUrl": "https://0.soompi.io/wp-content/uploads/2026/12/27102809/RESCENE-BTS-Shin-Min-Ah-Kim-You-Jung.jpg",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-d83ce5c0-c9ef-5540-9992-dcbbc5199d29",
-        "title": "Jacob Elordi, Lewis Hamilton Just Reached a Major Kardashian-Jenner Boyfriend Milestone",
-        "description": "Jacob Elordi and Lewis Hamilton joined in on a sweet Kardashian-Jenner family tradition amid their respective romances with Kendall Jenner and Kim Kardashian.",
-        "publisher": "E! News",
-        "publisherDomain": "eonline.com",
-        "publishedAt": "2026-12-26T22:39:10.000Z",
-        "url": "https://www.eonline.com/news/1439108/jacob-elordi-lewis-hamilton-join-kardashian-gingerbread-house-tradition",
-        "imageUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/52e888bd-a111-4028-b5f2-181cebe847ad_1798323671.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-        "categories": [
-          "Top",
-          "U.S.",
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-970acd76-dc11-55d7-b060-603232f73ee4",
-        "title": "26 Things From Abercrombie That Frankly Belong In Your Cart",
-        "description": "Just don't leave them in your cart for too long — they belong in your closet, too.",
+        "id": "currents-d05ab103-9701-510f-8949-dd92abb6dd12",
+        "title": "Your Bathroom Is About To Become The Best Room In The House Thanks To These 27 Walmart Products",
+        "description": "You'll want nature to call more often, now that your bathroom is looking it's absolute best.",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-26T22:31:02.000Z",
-        "url": "https://www.buzzfeed.com/isabellasarlija/abercrombie-frankly-belong-in-your-cart",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/22/thumb/BnYxRA5s4.jpg?crop=3000:1571;0,211%26downsize=1250:*",
+        "publishedAt": "2026-12-27T02:01:02.000Z",
+        "url": "https://www.buzzfeed.com/courtneylynneh/your-bathroom-is-about-to-become-the-best-room-in-the-house",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/19/thumb/2-fZLlIU5.jpg?crop=1250:654;0,88%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-c7ea71de-626b-5c0e-963c-44cf312258ac",
-        "title": "J.K. Rowling slams original ‘Harry Potter’ films as new HBO series drops: ‘This time, we did it right’",
-        "description": "Rowling has fallen out with the original trio of actors from the film franchise over her transphobic views.",
-        "publisher": "Pagesix",
-        "publisherDomain": "pagesix.com",
-        "publishedAt": "2026-12-26T22:25:13.000Z",
-        "url": "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-slams-original-harry-potter-films-as-new-hbo-series-drops",
-        "imageUrl": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153105229.jpg?quality=75&strip=all&w=1200",
+        "id": "currents-5171d660-2785-58f5-a891-bd2906073e73",
+        "title": "Kate Middleton Re-Wears Signature Gianvito Rossi Brown Suede Boots for Christmas Day Celebration",
+        "description": "The Princess and her family dressed warmly for the celebration, breaking out practical but stylish footwear.",
+        "publisher": "Wwd",
+        "publisherDomain": "wwd.com",
+        "publishedAt": "2026-12-27T01:52:22.000Z",
+        "url": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-suede-boots-christmas-day-1239512482",
+        "imageUrl": "https://wwd.com/wp-content/uploads/2026/12/footwearnews-kate-middleton-suede-boots-feature.jpg?w=1000&h=563&crop=1",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-b91b2414-de61-5114-98ac-16f5bbb0151c",
-        "title": "20 Home Products From Etsy You’ll Probably Want Now That You’ve Learned They Exist",
-        "description": "The \"Birth of Miss Piggy\" wall art is a need, not a want.",
+        "id": "currents-b5fc3c53-7390-5362-ba83-984e605bb5f6",
+        "title": "Taylor Swift beaten by Olivia Rodrigo in 2026 Billboard 200 chart race",
+        "description": "Taylor Swift's career went from strength to strength this past year, but she's been bested in one hotly-contested race.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-27T01:38:12.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16395435/Taylor-Swift-Ella-Langley-defeated-olivia-rodrigo-chart-record.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/22/113290863-0-image-m-71_1798323734203.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-70ab0502-a3eb-5368-815d-0876c0afc6c6",
+        "title": "Willie Nelson reveals secret to longevity… ahead of his 94th birthday",
+        "description": "It comes as the country music sensation launches Willie's Restore, an extension of his wellness range that has created hemp and cannabis-free products.",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-27T01:23:39.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16395561/Willie-Nelson-secret-longevity-ahead-94th-birthday.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/27/00/113291577-0-image-m-92_1798330509294.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-646d8617-8938-59c6-8145-62c6a5d5dbd1",
+        "title": "Why the women Clint Eastwood loved NEVER got their happy ending",
+        "description": "When Clint Eastwood died last week he was lauded as a titan of cinema. But another conversation was being held among women in Hollywood, many of whom remember him as a notorious lothario",
+        "publisher": "Daily Mail",
+        "publisherDomain": "dailymail.com",
+        "publishedAt": "2026-12-27T01:09:38.000Z",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16394899/Clint-Eastwood-cheating-death-women-happy-ending.html",
+        "imageUrl": "https://i.dailymail.com/1s/2026/12/26/18/113287101-0-image-a-23_1798308435593.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-b9d5e907-9391-57ae-9c39-97f6de156601",
+        "title": "Anna Cathcart Says Goodbye to 'XO, Kitty' After 3 Seasons: 'I'm Really Gonna Miss You'",
+        "description": "Anna Cathcart shares an emotional farewell to \"XO, Kitty\" after Netflix cancels the series following three seasons, thanking fans, castmates and her character.",
+        "publisher": "Thewrap",
+        "publisherDomain": "thewrap.com",
+        "publishedAt": "2026-12-27T01:40:14.000Z",
+        "url": "https://www.thewrap.com/creative-content/tv-shows/anna-cathcart-xo-kitty-canceled-netflix-farewell",
+        "imageUrl": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-3-1.png",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-d109bce1-ff55-5316-89d7-3c25bc2a2824",
+        "title": "15 Affordable Hot Tools For At-Home Hairstyling",
+        "description": "It's getting scary expensive out here — for both hot tools and salons — but have no fear: everything here is under $40 and delivers immaculate results.",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-26T22:01:02.000Z",
-        "url": "https://www.buzzfeed.com/elizabethlilly/home-products-etsy-want-now-december-2026-an",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-06/15/14/thumb/Sq5dFV5N0.jpg?crop=1250:654;0,88%26downsize=1250:*",
+        "publishedAt": "2026-12-27T01:31:04.000Z",
+        "url": "https://www.buzzfeed.com/jordanagrigs/hot-tools-for-at-home-hairstyling-december-2026-an",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/14/01/thumb/HI1rd7Plv.jpg?crop=2999:1570;0,0%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-a2256eaf-8b19-51f3-9d50-6f1ac6ad4c24",
-        "title": "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game",
-        "description": "Black Label Society, Ozzy and Pantera man shreds US anthem at Christmas Day LA Rams v Seattle Seahawks game",
-        "publisher": "Loudersound",
-        "publisherDomain": "loudersound.com",
-        "publishedAt": "2026-12-26T22:00:00.000Z",
-        "url": "https://www.loudersound.com/bands-artists/watch-zakk-wylde-perform-us-national-anthem-the-star-spangled-banner-at-christmas-day-nfl-game-in-seattle",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/7sqNieRW67UyAikemwoML3-1600-80.png",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-cf95a8bc-5e54-50e2-992a-5496d1f5d4cb",
-        "title": "Ludwig review – You might be better off sticking to the classic murder mysteries",
-        "description": "The show’s neat conceit of constructing the crimes around puzzles is starting to feel a bit tired",
-        "publisher": "Independent",
-        "publisherDomain": "independent.co.uk",
-        "publishedAt": "2026-12-26T22:00:00.000Z",
-        "url": "https://www.independent.co.uk/arts-entertainment/tv/reviews/ludwig-christmas-special-review-bbc-b3106505.html",
-        "imageUrl": "https://static.independent.co.uk/2026/12/21/15/11/580427.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-aaa6da7a-8ef3-5cc3-bc23-5dc0d3a4337c",
-        "title": "Dominic McLaughlin Details 'Really Nice Chat' with Daniel Radcliffe About Playing Harry Potter",
-        "description": "The new Harry Potter got to meet the OG Harry Potter! At the world premiere of HBO's new TV series, Harry Potter and the Philosopher's Stone, last week in",
-        "publisher": "Justjared",
-        "publisherDomain": "justjared.com",
-        "publishedAt": "2026-12-26T21:59:14.000Z",
-        "url": "https://www.justjared.com/2026/12/26/dominic-mclaughlin-details-really-nice-chat-with-daniel-radcliffe-about-playing-harry-potter",
-        "imageUrl": "https://www.justjared.com/wp-content/uploads/2026/12/dominic-mclaughlin-met-daniel-radcliffe.jpg",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-8b230386-26d2-5375-aecb-3032c59225c7",
-        "title": "LA cops hunt female driver after brutal hit-and-run leaves 3 pedestrians hospitalized",
-        "description": "The scene of the accident also contained a damaged Toyota, debris and personal belongings scattered across the roadway",
-        "publisher": "Meaww",
-        "publisherDomain": "news.meaww.com",
-        "publishedAt": "2026-12-26T21:43:16.000Z",
-        "url": "https://news.meaww.com/la-cops-hunt-female-driver-after-brutal-hit-and-run-leaves-3-pedestrians-hospitalized",
-        "imageUrl": "https://media.pubninja.com/articles/brand-6/covers/1798317355742_4532ba4dfa81.jpg_1200_630",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-4bca5586-a347-5613-8492-ab7dc5a609d0",
-        "title": "‘Disney’s Oswald’ Series: Release Date, Cast, Plot & Trailer",
-        "description": "Walt Disney’s long-lost rabbit is headed to Disney+ with a very funny cast! Here’s when you can watch and who’s in it.",
-        "publisher": "Hollywoodlife",
-        "publisherDomain": "hollywoodlife.com",
-        "publishedAt": "2026-12-26T21:39:05.000Z",
-        "url": "https://hollywoodlife.com/feature/disneys-oswald-series-release-date-cast-5592453",
-        "imageUrl": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/Screenshot-2026-12-26-at-3.58.14-PM-e1798319165112.jpg?resize=1200%2C675&quality=100&ssl=1",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-237525c9-52ec-5560-9ea0-e9a4044bb101",
-        "title": "Pope Leo Issued A Christmas \"Wake-Up\" Call Over AI And Global Wars",
-        "description": "Pope Leo sounded the alarm about artificial intelligence in a Christmas sermon.",
+        "id": "currents-937b13a2-58ea-53f0-847a-f063ba0ce9f2",
+        "title": "People Are Sharing The Things That Instantly Made Them Think A Family Was Loaded Growing Up",
+        "description": "\"I thought only the richest of the rich kids owned them.\"",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-26T21:12:03.000Z",
-        "url": "https://www.buzzfeed.com/reuters/pope-leo-ai-ukraine-gaza",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/21/thumb/95Nod9gTl.jpg?crop=3000:1571;0,0%26downsize=1250:*",
+        "publishedAt": "2026-12-27T01:31:03.000Z",
+        "url": "https://www.buzzfeed.com/michelelbird/rich-people-things-that-are-affordable",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/11/05/thumb/ZzG3mpmCx.jpg?crop=2999:1570;0,2%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-591572b3-272d-5099-b55b-30bb4b692513",
-        "title": "Lou Bega Saves Pop-Punk Parody Of ‘Mambo No. 5’ Following Copyright Dispute",
-        "description": "It's a Christmas miracle!",
-        "publisher": "Musicfeeds",
-        "publisherDomain": "musicfeeds.com.au",
-        "publishedAt": "2026-12-26T22:39:17.000Z",
-        "url": "https://musicfeeds.com.au/news/lou-bega-saves-pop-punk-parody-of-mambo-no-5-following-copyright-dispute",
-        "imageUrl": "https://musicfeeds.com.au/wp-content/uploads/sites/7/2026/12/Feeds-55.png?resize=1200,630",
-        "categories": [
-          "Entertainment"
-        ]
-      },
-      {
-        "id": "currents-3194ac57-17a2-5fa8-806c-597552f1745c",
-        "title": "If You’re Ready To Make Your Bedroom A Cozy Hideaway, You Need These 36 Products",
-        "description": "Time to NEST! 📣🐦 📣🐦 📣🐦",
+        "id": "currents-877963d2-8da7-55a1-82b0-09d99716cdf4",
+        "title": "What Is Your Attachment Style In Relationships?",
+        "description": "\"I know what my problem is; I've taken an internet quiz.\"",
         "publisher": "Buzzfeed",
         "publisherDomain": "buzzfeed.com",
-        "publishedAt": "2026-12-26T21:31:03.000Z",
-        "url": "https://www.buzzfeed.com/bekoconnell/bedroom-cozy-hideaway-an",
-        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/21/15/thumb/EIKgJmfPQ.jpg",
+        "publishedAt": "2026-12-27T01:21:02.000Z",
+        "url": "https://www.buzzfeed.com/sparklypepper757/attachment-styles-quiz",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/19/thumb/UZ_Yq206-.jpg?crop=2999:1570;0,2%26downsize=1250:*",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-a5700bf9-2a67-50a0-bb83-70d37c37f03d",
-        "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
-        "description": "Jamie Dornan played Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role.",
-        "publisher": "Variety",
-        "publisherDomain": "variety.com",
-        "publishedAt": "2026-12-26T22:28:28.000Z",
-        "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634",
-        "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg?w=1000&h=563&crop=1",
+        "id": "currents-f9795979-b3ca-53e3-a3ca-c40efaac4779",
+        "title": "Lush’s Once-a-Year Boxing Day Sale Is Here With 50% Off Bathroom Luxuries",
+        "description": "If there's ever a time to be generous with your bath bomb budget, it's now.",
+        "publisher": "Wwd",
+        "publisherDomain": "wwd.com",
+        "publishedAt": "2026-12-27T01:21:00.000Z",
+        "url": "https://wwd.com/shop/shop-beauty/lush-boxing-day-sale-beauty-deals-discounts-1239512450",
+        "imageUrl": "https://wwd.com/wp-content/uploads/2026/12/Lush-Boxing-Day-2026.png?w=1000&h=563&crop=1",
         "categories": [
           "Entertainment"
         ]
       },
       {
-        "id": "currents-dd10a2e2-73ed-5ddb-b514-918f10c027f6",
-        "title": "Ludwig is a perfect fit for Christmas – but there are lessons to learn from another cosy crime favourite",
-        "description": "Here are some top tips for David Mitchell's comedic mystery, should it return for another festive outing.",
-        "publisher": "Radiotimes",
-        "publisherDomain": "radiotimes.com",
-        "publishedAt": "2026-12-26T22:00:43.000Z",
-        "url": "https://www.radiotimes.com/tv/comedy/ludwig-christmas-lessons-bookish-comment",
-        "imageUrl": "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Dipo-Ola-David-Mitchell-cac907c.jpg?resize=1200%2C630",
+        "id": "currents-a70f1cae-e82a-51a4-b7fe-1c5aaabdf1f3",
+        "title": "Gen X'ers Are Sharing The Historically Inaccurate Things Gen Z’ers Said To Them",
+        "description": "Again, it's just the generational circle of life.",
+        "publisher": "Buzzfeed",
+        "publisherDomain": "buzzfeed.com",
+        "publishedAt": "2026-12-27T01:16:02.000Z",
+        "url": "https://www.buzzfeed.com/briangalindo/gen-xers-are-sharing-wrong-facts-gen-z-told-them-fs",
+        "imageUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2024-01/31/19/enhanced/ac35af9e29c5/original-1181-1706728525-8.jpg?crop=1200:628;0,0%26downsize=1250:*",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-28a4ff24-165f-5fba-94b0-80aae84c1ba1",
+        "title": "Kevin & Eniko Hart Bring Their Fashion A-Game Courtside with Their Children at Los Angeles Lakers Game",
+        "description": "The couple went for flashy fashion, flaunting a Hermès Birkin that sat on Eniko's lap during the game.",
+        "publisher": "Wwd",
+        "publisherDomain": "wwd.com",
+        "publishedAt": "2026-12-27T01:14:48.000Z",
+        "url": "https://wwd.com/pop-culture/celebrity-news/kevin-eniko-hart-courtside-los-angeles-lakers-game-1239512447",
+        "imageUrl": "https://wwd.com/wp-content/uploads/2026/12/wwd-kevin-hart-family-feature.jpg?w=1000&h=563&crop=1",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-2c293b5d-73ab-538e-a939-ddd622f5e10d",
+        "title": "C&L's Late Nite Music Club: Mary Hopkin 'Those Were The Days'",
+        "description": "2026. We Thought It'd Never End.",
+        "publisher": "Crooksandliars",
+        "publisherDomain": "crooksandliars.com",
+        "publishedAt": "2026-12-27T01:12:30.000Z",
+        "url": "https://crooksandliars.com/2026/12/cls-late-nite-music-club-mary-hopkin-those",
+        "imageUrl": "https://crooksandliars.com/files/embeds/2026/12/72634.jpg",
+        "categories": [
+          "Entertainment"
+        ]
+      },
+      {
+        "id": "currents-0a7eb9a0-f39f-5369-b184-2b2698dd8aec",
+        "title": "Mehmood once slapped Rajesh Khanna on 'Janta Hawaldar' sets",
+        "description": "Hanif Zaveri recounted Mehmood allegedly slapped Rajesh Khanna while filming their 1979 movie Janta Hawaldar. Zaveri said Khanna reportedly arrived late, frustrating Mehmood, who directed and financed the film's production. Mehmood hosted cast and crew at his Bengaluru farmhouse to manage costs whil...",
+        "publisher": "Indiatimes",
+        "publisherDomain": "timesofindia.indiatimes.com",
+        "publishedAt": "2026-12-27T01:44:47.000Z",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mehmood-once-slapped-rajesh-khanna-on-janta-hawaldar-sets-hanif-zaveri-recalls-superstars-alleged-tantrums/articleshow/137073575.cms",
         "categories": [
           "Entertainment"
         ]
@@ -1465,6 +1748,6 @@
     "successfulRequests": 5,
     "failedRequests": 0,
     "articleCountBeforeDeduplication": 100,
-    "articleCountAfterDeduplication": 84
+    "articleCountAfterDeduplication": 85
   }
 }
